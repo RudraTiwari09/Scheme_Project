@@ -1,0 +1,103 @@
+{
+    "index_name": "77d80e62-46f2-4145-83ba-a12fdecbe06c",
+    "title": "Pattern of assistance for promotion of organic farming (From : Ministry of Agriculture & Farmers Welfare)",
+    "desc": "Pattern of assistance for promotion of organic farming (From : Ministry of Agriculture & Farmers Welfare)",
+    "org_type": "Central",
+    "org": [
+        "Rajya Sabha"
+    ],
+    "sector": [
+        "All"
+    ],
+    "source": "data.gov.in",
+    "catalog_uuid": "10450878-d1ac-4a62-9157-1582a863e449",
+    "visualizable": "1",
+    "active": "1",
+    "created": 1673661644,
+    "updated": 1673676831,
+    "created_date": "2023-01-14T03:00:44Z",
+    "updated_date": "2023-01-14T11:43:51Z",
+    "external_ws": 0,
+    "external_ws_url": "",
+    "target_bucket": {
+        "index": "api",
+        "type": "10450878-d1ac-4a62-9157-1582a863e449",
+        "field": "77d80e62-46f2-4145-83ba-a12fdecbe06c"
+    },
+    "field": [
+        {
+            "id": "particular",
+            "name": "Particular",
+            "type": "keyword"
+        },
+        {
+            "id": "component",
+            "name": "Component",
+            "type": "keyword"
+        },
+        {
+            "id": "pattern_of_assistance",
+            "name": "Pattern of assistance",
+            "type": "keyword"
+        }
+    ],
+    "message": "Resource lists",
+    "version": "2.2.0",
+    "status": "ok",
+    "total": 10,
+    "count": 10,
+    "limit": "100",
+    "offset": "0",
+    "records": [
+        {
+            "particular": "NMSA",
+            "component": "1. Setting up of mechanized Fruit\/Vegetable market waste\/ Agro waste compost production unit.",
+            "pattern_of_assistance": "100% Assistance to State Govt\/Govt. Agencies upto a maximum limit of Rs. 190.00 lakh \/unit and 33% of cost limited to Rs.63 lakh\/unit for individuals\/ private agencies through NABARD as capital investment for 3000 TPA production capacity"
+        },
+        {
+            "particular": "NMSA",
+            "component": "2.Setting up of State of art liquid\/ carrier based Biofertilizer\/ Biopesticide units",
+            "pattern_of_assistance": "100% Assistance to State Govt\/Govt. Agencies upto a maximum limit of Rs.160.00 lakh \/unit and 25% of cost limited to Rs.40 lakh\/unit for individuals\/ private agencies through NABARD as capital investment of 200 TPA production capacity"
+        },
+        {
+            "particular": "NMSA",
+            "component": "3. Setting up of Bio-fertilizer and Organic fertilizer testing Quality Control Laboratory (BOQCL) or Strengthening of existing Laboratory under FCO.",
+            "pattern_of_assistance": "Assistance up to maximum limit of Rs. 85 lakh for new laboratory and up to a maximum limit of Rs. 45 lakh for strengthening of existing infrastructure to State Government Laboratory under Agriculture or Horticulture Department."
+        },
+        {
+            "particular": "NMSA",
+            "component": "NA",
+            "pattern_of_assistance": "50 % of cost subject to a limit of Rs. 5000\/- per ha and Rs. 10,000 per beneficiary. Propose to cover 1 million ha area."
+        },
+        {
+            "particular": "NMSA",
+            "component": "5. Adoption of organic farming through cluster approach under Participatory Guarantee System (PGS) certification.",
+            "pattern_of_assistance": "Rs. 14.95 lakhs per cluster for three years."
+        },
+        {
+            "particular": "NMSA",
+            "component": "6.Support to research for development of organic package of practices specific to state and cropping system",
+            "pattern_of_assistance": "Against specific proposal"
+        },
+        {
+            "particular": "NMSA",
+            "component": "7.Setting up of separate Organic Agriculture Research and Teaching Department",
+            "pattern_of_assistance": "Against specific proposal"
+        },
+        {
+            "particular": "MIDH",
+            "component": "1. Adoption of Organic Farming.",
+            "pattern_of_assistance": "50% of cost limited to Rs. 10000\/ha for a maximum area of 4 ha. per beneficiary, spread over a period of 3 years involving an assistance of Rs.4000\/- in first year and Rs.3000\/- each in second & third year. The programme to be linked with certification."
+        },
+        {
+            "particular": "MIDH",
+            "component": "2. Organic Certification",
+            "pattern_of_assistance": "Rs. 5 lakh for a cluster of 50 ha which will include Rs. 1.50 lakh in first year, Rs. 1.50 lakh in second year and Rs. 2.00 lakh in third year."
+        },
+        {
+            "particular": "MIDH",
+            "component": "3. Vermi compost Units\/organic input production",
+            "pattern_of_assistance": "NA"
+        }
+    ]
+}

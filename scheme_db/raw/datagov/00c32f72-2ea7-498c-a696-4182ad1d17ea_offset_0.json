@@ -1,0 +1,91 @@
+{
+    "index_name": "00c32f72-2ea7-498c-a696-4182ad1d17ea",
+    "title": "Category-wise Eligibility and Cash Assistance under Janani Suraksha Yojana (JSY) (in reply to Unstarred Question on 14 December, 2021)",
+    "desc": "Category-wise Eligibility and Cash Assistance under Janani Suraksha Yojana (JSY) (in reply to Unstarred Question on 14 December, 2021)",
+    "org_type": "Central",
+    "org": [
+        "Rajya Sabha"
+    ],
+    "sector": [
+        "All"
+    ],
+    "source": "data.gov.in",
+    "catalog_uuid": "c985f76a-bd31-4309-a6f3-917cfa5d0d78",
+    "visualizable": "1",
+    "active": "1",
+    "created": 1658465796,
+    "updated": 1659075251,
+    "created_date": "2022-07-22T06:56:36Z",
+    "updated_date": "2022-07-29T11:44:11Z",
+    "external_ws": 0,
+    "external_ws_url": "",
+    "target_bucket": {
+        "index": "api",
+        "type": "c985f76a-bd31-4309-a6f3-917cfa5d0d78",
+        "field": "00c32f72-2ea7-498c-a696-4182ad1d17ea"
+    },
+    "field": [
+        {
+            "id": "category",
+            "name": "Category",
+            "type": "keyword"
+        },
+        {
+            "id": "sub_category",
+            "name": "Sub Category",
+            "type": "keyword"
+        },
+        {
+            "id": "rural_area__in_rs__",
+            "name": "Rural Area (In Rs.)",
+            "type": "double"
+        },
+        {
+            "id": "urban_area__in_rs__",
+            "name": "Urban Area (In Rs.)",
+            "type": "double"
+        },
+        {
+            "id": "eligibility",
+            "name": "Eligibility",
+            "type": "keyword"
+        }
+    ],
+    "message": "Resource lists",
+    "version": "2.2.0",
+    "status": "ok",
+    "total": 4,
+    "count": 4,
+    "limit": "100",
+    "offset": "0",
+    "records": [
+        {
+            "category": "Financial Assistance for Institutional Delivery",
+            "sub_category": "Low Performing States (LPS)",
+            "rural_area__in_rs__": 1400,
+            "urban_area__in_rs__": 1000,
+            "eligibility": "Available to all women regardless of age and number of children for delivery in government \/ private accredited health facilities."
+        },
+        {
+            "category": "Financial Assistance for Institutional Delivery",
+            "sub_category": "High Performing States (HPS)",
+            "rural_area__in_rs__": 700,
+            "urban_area__in_rs__": 600,
+            "eligibility": "Available only to BPL\/SC\/ST women regardless of age and number of children for delivery in government \/ private accredited health facilities."
+        },
+        {
+            "category": "Financial Assistance for Home Delivery",
+            "sub_category": "Low Performing States (LPS)",
+            "rural_area__in_rs__": 500,
+            "urban_area__in_rs__": 500,
+            "eligibility": "Available only to BPL women (regardless of age and number of children) who prefer to deliver at home."
+        },
+        {
+            "category": "Financial Assistance for Home Delivery",
+            "sub_category": "High Performing States (HPS)",
+            "rural_area__in_rs__": 500,
+            "urban_area__in_rs__": 500,
+            "eligibility": "Available only to BPL women (regardless of age and number of children) who prefer to deliver at home."
+        }
+    ]
+}

@@ -1,0 +1,280 @@
+{
+    "index_name": "4308a559-3ff1-42a2-ae79-c1f5535b515d",
+    "title": "Pattern of Financial Assistance for Oilseeds, Pulses and Maize Production Programme under Integrated Scheme of Oilseeds, Pulses, Oil Palm and Maize (ISOPOM) up to 2013-14 (From : Ministry of Agriculture & Farmers Welfare)",
+    "desc": "Pattern of Financial Assistance for Oilseeds, Pulses and Maize Production Programme under Integrated Scheme of Oilseeds, Pulses, Oil Palm and Maize (ISOPOM) up to 2013-14 (From : Ministry of Agriculture & Farmers Welfare)",
+    "org_type": "Central",
+    "org": [
+        "Rajya Sabha"
+    ],
+    "sector": [
+        "All"
+    ],
+    "source": "data.gov.in",
+    "catalog_uuid": "10450878-d1ac-4a62-9157-1582a863e449",
+    "visualizable": "1",
+    "active": "1",
+    "created": 1673662184,
+    "updated": 1673676844,
+    "created_date": "2023-01-14T03:09:44Z",
+    "updated_date": "2023-01-14T11:44:04Z",
+    "external_ws": 0,
+    "external_ws_url": "",
+    "target_bucket": {
+        "index": "api",
+        "type": "10450878-d1ac-4a62-9157-1582a863e449",
+        "field": "4308a559-3ff1-42a2-ae79-c1f5535b515d"
+    },
+    "field": [
+        {
+            "id": "type",
+            "name": "Type",
+            "type": "keyword"
+        },
+        {
+            "id": "component",
+            "name": "COMPONENT",
+            "type": "keyword"
+        },
+        {
+            "id": "pattern_of_assistance",
+            "name": "Pattern of assistance",
+            "type": "keyword"
+        },
+        {
+            "id": "__sharing_of_expenditure__central_share__state_share____central__",
+            "name": "% sharing of expenditure (Central share: State share) - Central %",
+            "type": "double"
+        },
+        {
+            "id": "__sharing_of_expenditure__central_share__state_share____state__",
+            "name": "% sharing of expenditure (Central share: State share) - State %",
+            "type": "double"
+        }
+    ],
+    "message": "Resource lists",
+    "version": "2.2.0",
+    "status": "ok",
+    "total": 31,
+    "count": 31,
+    "limit": "100",
+    "offset": "0",
+    "records": [
+        {
+            "type": "1. SEED",
+            "component": "i. Production of breeder seed of Oilseeds, pulses and maize",
+            "pattern_of_assistance": "Rs.175 lakh per year for 124 posts.",
+            "__sharing_of_expenditure__central_share__state_share____central__": 100,
+            "__sharing_of_expenditure__central_share__state_share____state__": "NA"
+        },
+        {
+            "type": "1. SEED",
+            "component": "ii) Purchase of breeder seed of Oilseeds, pulses and maize",
+            "pattern_of_assistance": "Full cost as per uniforma rates fixed by Seed Division, GOI",
+            "__sharing_of_expenditure__central_share__state_share____central__": 75,
+            "__sharing_of_expenditure__central_share__state_share____state__": 25
+        },
+        {
+            "type": "1. SEED",
+            "component": "iii. Production of Foundation seed of Oilseeds, pulses and maize",
+            "pattern_of_assistance": "Rs.1000\/- per qtl.",
+            "__sharing_of_expenditure__central_share__state_share____central__": 75,
+            "__sharing_of_expenditure__central_share__state_share____state__": 25
+        },
+        {
+            "type": "1. SEED",
+            "component": "iv. Production of certified seed of Oilseeds, pulses and maize (Seed Village Scheme)",
+            "pattern_of_assistance": "Rs.1000\/- per qtl.",
+            "__sharing_of_expenditure__central_share__state_share____central__": 75,
+            "__sharing_of_expenditure__central_share__state_share____state__": 25
+        },
+        {
+            "type": "1. SEED",
+            "component": "v. Distribution of certified seed of Oilseeds, pulses and maize.",
+            "pattern_of_assistance": "50% of the cost of certified seed of all crops or Rs.1200\/- per qtl. whichever is less",
+            "__sharing_of_expenditure__central_share__state_share____central__": 75,
+            "__sharing_of_expenditure__central_share__state_share____state__": 25
+        },
+        {
+            "type": "1. SEED",
+            "component": "vi. Distribution of Minikit (Varietal Diversification)",
+            "pattern_of_assistance": "Free of cost to the farmers",
+            "__sharing_of_expenditure__central_share__state_share____central__": 100,
+            "__sharing_of_expenditure__central_share__state_share____state__": "0"
+        },
+        {
+            "type": "1. SEED",
+            "component": "vii. Infrastructure Development",
+            "pattern_of_assistance": "Actual cost as per CPWD\/PWD rates.",
+            "__sharing_of_expenditure__central_share__state_share____central__": 50,
+            "__sharing_of_expenditure__central_share__state_share____state__": 50
+        },
+        {
+            "type": "2. DEMONSTRATIONS",
+            "component": "i. Block demonstrations",
+            "pattern_of_assistance": "50% of the cost of inputs with a maximum limit of Groundnut Rs.4000\/-, Soybean Rs. 3000\/-, Rapeseed & Mustard-Rs.2000\/- Sunflower -Rs. 2500\/-, Sesame, Safflower, Niger & Castor-Rs. 1500\/- & Linseed- Rs. 2000\/- Arhar, moong, urad, cowpea, moth, guar, horse gram(kulthi), lathyrus-Rs.2000\/- lentil Rs.2200\/-Gram & Field pea-Rs.2500\/- Rajmas-Rs.3500\/-maize-Rs.4000\/-",
+            "__sharing_of_expenditure__central_share__state_share____central__": 75,
+            "__sharing_of_expenditure__central_share__state_share____state__": 25
+        },
+        {
+            "type": "2. DEMONSTRATIONS",
+            "component": "ii) Block demonstrations of Polythene Mulch Technology in Groundnut.",
+            "pattern_of_assistance": "Rs. 8000\/- i.e. (Rs. 4000\/- + Rs. 4000\/-) per hectare",
+            "__sharing_of_expenditure__central_share__state_share____central__": 75,
+            "__sharing_of_expenditure__central_share__state_share____state__": 25
+        },
+        {
+            "type": "2. DEMONSTRATIONS",
+            "component": "iii) Integrated Pest Management (IPM)",
+            "pattern_of_assistance": "a) IPM demonstration (Farmers Field School (FFS) Rs. 22680\/- per demonstration. b) Bio-intensive at different stages of plant growth as mentioned below. i) Gram-TRICHODERMA, TRAP+LURE, NEEM 1500, LURE, NPV, LURE, B.T. with maximum ceiling of Rs.747.50\/- per ha ii) Arhar:-TRICHODERMA, TRAP+LURE, NEEM 1500, LURE, NPV, LURE, B.T. with maximum ceiling of Rs.1140\/- per ha iii) Mustard:- TRICHODERMA, NEEM 1500, NEEM 1500, CHRYSOPERLA, NEEM 1500, with maximum ceiling of Rs. 930\/- per ha. iv) Groundnut:- TRICHODERMA, CHRYSOPERLA, NPV SL, TRAP+LURE, NEEM 1500, NPV SL, LURE, BT with maximum ceiling of Rs. 1627.50\/- per ha. v) Soybean:- TRICHODERMA, NPV SL, TRAP+LURE, NEEM 1500, LURE with maximum ceiling of Rs. 428\/- per ha. v i) Sunflower:- TRICHODERMA, CHRYSOPERLA, NPV Ha., B.T. with maximum ceiling of Rs.1230\/- per ha. Vii) Maize:-Trichoderma, Chrysoperla, B.T. with a maximum ceiling of Rs.1480\/- per ha",
+            "__sharing_of_expenditure__central_share__state_share____central__": 75,
+            "__sharing_of_expenditure__central_share__state_share____state__": 25
+        },
+        {
+            "type": "2. DEMONSTRATIONS",
+            "component": "iv) (a) Frontline demonstrations (b) Frontline demonstration of Polythene Mulch",
+            "pattern_of_assistance": "Actual cost limited to Rs5000\/- per ha.",
+            "__sharing_of_expenditure__central_share__state_share____central__": 100,
+            "__sharing_of_expenditure__central_share__state_share____state__": "NA"
+        },
+        {
+            "type": "2. DEMONSTRATIONS",
+            "component": "iv) (b) Frontline demonstration of Polythene Mulch Technology in Groundnut",
+            "pattern_of_assistance": "Actual cost of demonstrations limited to Rs. 9000\/- per ha.",
+            "__sharing_of_expenditure__central_share__state_share____central__": 100,
+            "__sharing_of_expenditure__central_share__state_share____state__": "NA"
+        },
+        {
+            "type": "3. Plant protection Chemicals",
+            "component": "Plant protection Chemicals",
+            "pattern_of_assistance": "NA",
+            "__sharing_of_expenditure__central_share__state_share____central__": 75,
+            "__sharing_of_expenditure__central_share__state_share____state__": 25
+        },
+        {
+            "type": "4. Plant Protection Equipments",
+            "component": "Plant Protection Equipments",
+            "pattern_of_assistance": "i) Manually operated:- 50% of cost of equipment or Rs. 800\/- per PPE whichever is less. ii) Power operated:- 50% cost of equipment or Rs. 2000\/- per equipment whichever is less",
+            "__sharing_of_expenditure__central_share__state_share____central__": 75,
+            "__sharing_of_expenditure__central_share__state_share____state__": 25
+        },
+        {
+            "type": "5. Weedicides",
+            "component": "Weedicides",
+            "pattern_of_assistance": "50% of the cost of the chemical or Rs.500\/- per ha. whichever is less.",
+            "__sharing_of_expenditure__central_share__state_share____central__": 75,
+            "__sharing_of_expenditure__central_share__state_share____state__": 25
+        },
+        {
+            "type": "6. Nuclear Polyhedrosis Virus(NPV)",
+            "component": "Nuclear Polyhedrosis Virus(NPV)",
+            "pattern_of_assistance": "50% cost limited to Rs.250\/- per ha",
+            "__sharing_of_expenditure__central_share__state_share____central__": "NA",
+            "__sharing_of_expenditure__central_share__state_share____state__": "NA"
+        },
+        {
+            "type": "7. Supply of Rhyzobium culture\/Phospahate Solubilishing Bacteria",
+            "component": "Supply of Rhyzobium culture\/Phospahate Solubilishing Bacteria",
+            "pattern_of_assistance": "50% of the cost of the chemical or Rs.100\/- per ha. Whichever is less.",
+            "__sharing_of_expenditure__central_share__state_share____central__": 75,
+            "__sharing_of_expenditure__central_share__state_share____state__": 25
+        },
+        {
+            "type": "8. Distribution of gypsum\/pyrite\/liming\/dolomite",
+            "component": "Distribution of gypsum\/pyrite\/liming\/dolomite",
+            "pattern_of_assistance": "50% cost of the material + transportation limited to Rs. 750\/- per ha whichever is less.",
+            "__sharing_of_expenditure__central_share__state_share____central__": 75,
+            "__sharing_of_expenditure__central_share__state_share____state__": 25
+        },
+        {
+            "type": "9. Distribution of Sprinkler Sets",
+            "component": "Distribution of Sprinkler Sets",
+            "pattern_of_assistance": "50% of the cost of sprinkler set limited to Rs. 7500\/ha.",
+            "__sharing_of_expenditure__central_share__state_share____central__": 75,
+            "__sharing_of_expenditure__central_share__state_share____state__": 25
+        },
+        {
+            "type": "10. Farmers Training",
+            "component": "Farmers Training",
+            "pattern_of_assistance": "Rs. 15000\/- per training for a batch of 50 farmers.",
+            "__sharing_of_expenditure__central_share__state_share____central__": 75,
+            "__sharing_of_expenditure__central_share__state_share____state__": 25
+        },
+        {
+            "type": "11. Staff & Contingencies",
+            "component": "Staff & Contingencies",
+            "pattern_of_assistance": "As per sanctioned strength under TMOP scheme under VIII plan continued during IX plan will also be applicable during X Plan.",
+            "__sharing_of_expenditure__central_share__state_share____central__": 75,
+            "__sharing_of_expenditure__central_share__state_share____state__": 25
+        },
+        {
+            "type": "12. Evaluation of ISOPOM",
+            "component": "Evaluation of ISOPOM",
+            "pattern_of_assistance": "Actual cost basis",
+            "__sharing_of_expenditure__central_share__state_share____central__": 100,
+            "__sharing_of_expenditure__central_share__state_share____state__": "NA"
+        },
+        {
+            "type": "13. Pipes for carrying water from source to the field.",
+            "component": "Pipes for carrying water from source to the field.",
+            "pattern_of_assistance": "50% cost of the cost of Rs. 15000 for water carrying pipes upto 800 meters and all types of pipes i.e. PVC, HDPE etc. and all sizes as per the requirement of farmer.",
+            "__sharing_of_expenditure__central_share__state_share____central__": 75,
+            "__sharing_of_expenditure__central_share__state_share____state__": 25
+        },
+        {
+            "type": "14. Officers training",
+            "component": "Officers training",
+            "pattern_of_assistance": "Rs. 16000\/- for 30 Officers for 2 days training.",
+            "__sharing_of_expenditure__central_share__state_share____central__": 100,
+            "__sharing_of_expenditure__central_share__state_share____state__": "NA"
+        },
+        {
+            "type": "14. Officers training",
+            "component": "Officers training",
+            "pattern_of_assistance": "Rs. 16000\/- for 30 Officers for 2 days training.",
+            "__sharing_of_expenditure__central_share__state_share____central__": 75,
+            "__sharing_of_expenditure__central_share__state_share____state__": 25
+        },
+        {
+            "type": "15. Foreign training of officials",
+            "component": "Foreign training of officials",
+            "pattern_of_assistance": "Actual cost of expenses. A lump-sum provision of Rs. 2.50 crores is required for the entire plan period.",
+            "__sharing_of_expenditure__central_share__state_share____central__": 100,
+            "__sharing_of_expenditure__central_share__state_share____state__": "NA"
+        },
+        {
+            "type": "16. Publicity",
+            "component": "Publicity",
+            "pattern_of_assistance": "A lump-sum of Rs. 2.00 lakh per state.",
+            "__sharing_of_expenditure__central_share__state_share____central__": 100,
+            "__sharing_of_expenditure__central_share__state_share____state__": "NA"
+        },
+        {
+            "type": "17. Involvement of private sector in other activities",
+            "component": "Involvement of private sector in other activities",
+            "pattern_of_assistance": "A cap of 15% for each component.",
+            "__sharing_of_expenditure__central_share__state_share____central__": 75,
+            "__sharing_of_expenditure__central_share__state_share____state__": 25
+        },
+        {
+            "type": "18. Supply of Improved farm implements",
+            "component": "Supply of Improved farm implements",
+            "pattern_of_assistance": "50% of the cost or Rs. 2500 per implement for manual\/bullock drawn and @50% of the cost of Rs. 15000 per power driven implement, which ever is less.",
+            "__sharing_of_expenditure__central_share__state_share____central__": 75,
+            "__sharing_of_expenditure__central_share__state_share____state__": 25
+        },
+        {
+            "type": "19. Supply of micronutrients",
+            "component": "Supply of micronutrients",
+            "pattern_of_assistance": "50% of the cost or Rs. 500 per ha., which ever is less.",
+            "__sharing_of_expenditure__central_share__state_share____central__": 75,
+            "__sharing_of_expenditure__central_share__state_share____state__": 25
+        },
+        {
+            "type": "20.. Contract Research",
+            "component": "Contract Research",
+            "pattern_of_assistance": "Full Cost",
+            "__sharing_of_expenditure__central_share__state_share____central__": 100,
+            "__sharing_of_expenditure__central_share__state_share____state__": "NA"
+        }
+    ]
+}

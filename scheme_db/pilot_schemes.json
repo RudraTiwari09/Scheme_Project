@@ -1,0 +1,77 @@
+{
+  "pilot_version": 1,
+  "selected_at": "2026-12-17",
+  "selection_notes": "10 diverse pilot schemes from schemes.db (3 Central JSY schemes + 7 Meghalaya State Agriculture/Horticulture schemes) covering Central vs State filtering, BPL economic status, gender, SC/ST categories, conditional farmer land tenure & hectare thresholds, explicit OR (any_of), explicit exclusions (none_of), and vague_authority clauses.",
+  "schemes": [
+    {
+      "scheme_id": 48,
+      "level": "Central",
+      "state": null,
+      "name": "Janani Suraksha Yojana (JSY) - Financial Assistance for Institutional Delivery (Low Performing States (LPS))",
+      "why_picked": "Central gender-specific maternal health scheme with explicit OR facility type (government OR private accredited) and LPS state classification."
+    },
+    {
+      "scheme_id": 49,
+      "level": "Central",
+      "state": null,
+      "name": "Janani Suraksha Yojana (JSY) - Financial Assistance for Institutional Delivery (High Performing States (HPS))",
+      "why_picked": "Central scheme with explicit OR (any_of) across BPL / SC / ST categories, gender=female, facility type, and HPS state classification."
+    },
+    {
+      "scheme_id": 50,
+      "level": "Central",
+      "state": null,
+      "name": "Janani Suraksha Yojana (JSY) - Financial Assistance for Home Delivery (Low Performing States (LPS))",
+      "why_picked": "Central poverty-line (BPL) capped scheme for women delivering at home in Low Performing States."
+    },
+    {
+      "scheme_id": 3,
+      "level": "State",
+      "state": "Meghalaya",
+      "name": "Supply of Power Tillers Pumps etc",
+      "why_picked": "State scheme with conditional farmer occupation, >= 1.0 hectare boundary threshold, and OR (any_of) land tenure (owned OR leased)."
+    },
+    {
+      "scheme_id": 5,
+      "level": "State",
+      "state": "Meghalaya",
+      "name": "Special Development Programme for Areas Bordering Assam",
+      "why_picked": "State scheme combining farmer occupation, >= 0.025 hectare threshold, owned/leased land, small/marginal category, and Assam-bordering area requirement."
+    },
+    {
+      "scheme_id": 12,
+      "level": "State",
+      "state": "Meghalaya",
+      "name": "Organic Manures including Vermicompost and Compost Pit",
+      "why_picked": "State scheme combining >= 1.0 hectare land holding with conditional training prerequisite (trained in compost production)."
+    },
+    {
+      "scheme_id": 21,
+      "level": "State",
+      "state": "Meghalaya",
+      "name": "Land Reclamation",
+      "why_picked": "State scheme strictly requiring owned land (excludes leased-only land), contrasting with scheme_id 3."
+    },
+    {
+      "scheme_id": 22,
+      "level": "State",
+      "state": "Meghalaya",
+      "name": "Basic Agriculture Training Centre",
+      "why_picked": "State youth/employment scheme testing rural residence, unemployed status, farm-activity interest, owned/leased land, plus vague_authority for unquantified 'Educated ... youths'."
+    },
+    {
+      "scheme_id": 39,
+      "level": "State",
+      "state": "Meghalaya",
+      "name": "Indigenous Crops Development",
+      "why_picked": "State scheme with both an explicit exclusion (none_of: intending to resell subsidy inputs) and a vague_authority clause ('sufficient land to cultivate')."
+    },
+    {
+      "scheme_id": 41,
+      "level": "State",
+      "state": "Meghalaya",
+      "name": "Vegetable Development Scheme",
+      "why_picked": "State scheme with explicit OR (any_of) on farmer_category (small OR marginal)."
+    }
+  ]
+}

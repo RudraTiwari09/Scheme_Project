@@ -1,0 +1,449 @@
+{
+  "version": 2,
+  "extracted_at": "2026-12-17",
+  "notes": "Per-scheme, per-state document extraction from approved .gov.in sources (including OCR of UP & TN scanned PDFs). Empty lists indicate the official source did not publish a document list.",
+  "records": [
+    {
+      "scheme_id": 3,
+      "scheme_name": "Supply of Power Tillers Pumps etc",
+      "state": "Meghalaya",
+      "source_type": "scheme_page",
+      "required_documents": [],
+      "optional_documents": [],
+      "source_url": "https://meghalaya.gov.in/meghalaya/index.php/schemes/content/35904",
+      "department_contact": "Agriculture Development Officer of a CD Block / Agriculture Circle",
+      "evidence_snippet": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block/ Agriculture Circle",
+      "confidence": "medium",
+      "needs_review": true
+    },
+    {
+      "scheme_id": 5,
+      "scheme_name": "Special Development Programme for Areas Bordering Assam",
+      "state": "Meghalaya",
+      "source_type": "scheme_page",
+      "required_documents": [],
+      "optional_documents": [],
+      "source_url": "https://api.data.gov.in/resource/6cccc3b5-992a-4f00-846a-530209ea56f1",
+      "department_contact": "Agriculture Development Officer of respective CD Block / Agriculture Circle",
+      "evidence_snippet": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block/Agriculture Circle",
+      "confidence": "medium",
+      "needs_review": true
+    },
+    {
+      "scheme_id": 12,
+      "scheme_name": "Organic Manures including Vermicompost and Compost Pit",
+      "state": "Meghalaya",
+      "source_type": "scheme_page",
+      "required_documents": [],
+      "optional_documents": [],
+      "source_url": "https://meghalaya.gov.in/schemes/content/22714",
+      "department_contact": "Agriculture Development Officer of a CD Block / Horticulture",
+      "evidence_snippet": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block/ Horticulture.",
+      "confidence": "medium",
+      "needs_review": true
+    },
+    {
+      "scheme_id": 21,
+      "scheme_name": "Land Reclamation",
+      "state": "Meghalaya",
+      "source_type": "scheme_page",
+      "required_documents": [],
+      "optional_documents": [],
+      "source_url": "https://api.data.gov.in/resource/6cccc3b5-992a-4f00-846a-530209ea56f1",
+      "department_contact": "District Agriculture Officer / Sub-Divisional Agriculture Officer",
+      "evidence_snippet": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block/Agriculture Circle",
+      "confidence": "medium",
+      "needs_review": true
+    },
+    {
+      "scheme_id": 22,
+      "scheme_name": "Basic Agriculture Training Centre",
+      "state": "Meghalaya",
+      "source_type": "scheme_page",
+      "required_documents": [],
+      "optional_documents": [],
+      "source_url": "https://meghalaya.gov.in/meghalaya/index.php/schemes/content/35877",
+      "department_contact": "District Agriculture Officer / Sub-Divisional Agriculture Officer",
+      "evidence_snippet": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block/Agriculture Circle",
+      "confidence": "medium",
+      "needs_review": true
+    },
+    {
+      "scheme_id": 39,
+      "scheme_name": "Indigenous Crops Development",
+      "state": "Meghalaya",
+      "source_type": "scheme_page",
+      "required_documents": [],
+      "optional_documents": [],
+      "source_url": "https://api.data.gov.in/resource/6cccc3b5-992a-4f00-846a-530209ea56f1",
+      "department_contact": "Horticulture Development Officer of a CD Block / Horticulture Circle",
+      "evidence_snippet": "Bonafide farmers can apply in plain paper through the nearest Horticulture Development Officer of a CD Block/Horticulture Circle",
+      "confidence": "medium",
+      "needs_review": true
+    },
+    {
+      "scheme_id": 41,
+      "scheme_name": "Vegetable Development Scheme",
+      "state": "Meghalaya",
+      "source_type": "department_page",
+      "required_documents": [],
+      "optional_documents": [],
+      "source_url": "https://eastjaintiahills.gov.in/departments/horticulture-department/",
+      "department_contact": "Office of the District Horticulture Officer, Khliehriat",
+      "evidence_snippet": "",
+      "confidence": "low",
+      "needs_review": true
+    },
+    {
+      "scheme_id": 48,
+      "scheme_name": "Janani Suraksha Yojana (JSY) - Financial Assistance for Institutional Delivery (Low Performing States (LPS))",
+      "state": "Jammu & Kashmir",
+      "source_type": "scheme_page",
+      "required_documents": [],
+      "optional_documents": [],
+      "source_url": "https://jknhm.jk.gov.in/jsy.php",
+      "evidence_snippet": "",
+      "confidence": "low",
+      "needs_review": true
+    },
+    {
+      "scheme_id": 48,
+      "scheme_name": "Janani Suraksha Yojana (JSY) - Financial Assistance for Institutional Delivery (Low Performing States (LPS))",
+      "state": "Uttar Pradesh",
+      "source_type": "guidelines_pdf",
+      "supporting_documents": [
+        {
+          "name": "Jachcha-Bachcha Card / Mother and Child Protection Card",
+          "requirement": "required",
+          "condition": null
+        },
+        {
+          "name": "BPL Certificate (for accredited private nursing home / hospital delivery)",
+          "requirement": "conditional",
+          "condition": "for delivery at an accredited private nursing home / hospital (not required at government health centres)"
+        }
+      ],
+      "forms": [],
+      "identifiers": [],
+      "source_url": "https://upnrhm.gov.in/assets/site-files/gogl/JSY_guidelines.pdf",
+      "evidence_snippet": "लाभार्थी को Ga पर्ची तथा जच्चा-बच्चा कार्ड उपलब्ध कराया जायेगा",
+      "confidence": "medium",
+      "needs_review": true,
+      "notes": "Extracted from OCR text (eng+hin) of scanned UP JSY guidelines PDF; government facility institutional delivery waives BPL certificate."
+    },
+    {
+      "scheme_id": 49,
+      "scheme_name": "Janani Suraksha Yojana (JSY) - Financial Assistance for Institutional Delivery (High Performing States (HPS))",
+      "state": "Goa",
+      "source_type": "guidelines_pdf",
+      "required_documents": [
+        "Aadhar card",
+        "Prescribed form (enclosed in Goa JSY PDF)"
+      ],
+      "optional_documents": [
+        "Caste certificate (for SC/ST women)",
+        "Ration card (BPL) (for BPL families)"
+      ],
+      "source_url": "https://www.goa.gov.in/wp-content/uploads/2022/05/Janani-Suraksha-Yojana.pdf",
+      "evidence_snippet": "Requirement of Documents to avail the Scheme: Aadhar card, Caste certificate, Ration card (BPL).",
+      "confidence": "high",
+      "needs_review": false
+    },
+    {
+      "scheme_id": 49,
+      "scheme_name": "Janani Suraksha Yojana (JSY) - Financial Assistance for Institutional Delivery (High Performing States (HPS))",
+      "state": "Maharashtra",
+      "source_type": "scheme_page",
+      "required_documents": [
+        "JSY Card (issued by ANM/Staff Nurse)",
+        "Aadhar Card",
+        "Bank Account Number (Aadhaar-linked)",
+        "RCH Portal registration number"
+      ],
+      "optional_documents": [
+        "Caste details / certificate (for SC/ST)",
+        "BPL proof (for BPL families)"
+      ],
+      "source_url": "https://nhm.maharashtra.gov.in/en/scheme/rch-janani-suraksha-yojana-jsy/",
+      "evidence_snippet": "The bank account number , aadhar card Number, RCH Portal number and caste details are being mentioned on JSY Card",
+      "confidence": "high",
+      "needs_review": false
+    },
+    {
+      "scheme_id": 49,
+      "scheme_name": "Janani Suraksha Yojana (JSY) - Financial Assistance for Institutional Delivery (High Performing States (HPS))",
+      "state": "Tamil Nadu",
+      "source_type": "guidelines_pdf",
+      "supporting_documents": [
+        {
+          "name": "Aadhaar",
+          "requirement": "required",
+          "condition": null
+        },
+        {
+          "name": "Bank details",
+          "requirement": "required",
+          "condition": null
+        }
+      ],
+      "forms": [
+        "JSY application form"
+      ],
+      "identifiers": [
+        "RCH ID"
+      ],
+      "source_url": "https://nhm.tn.gov.in/wp-content/uploads/2026/Guidelines/Maternal%20health/JSY%20Guideline.pdf",
+      "evidence_snippet": "Details of the Beneficiaries (Name, Address, Contact Number, Aadhaar, RCH ID, bank details etc ...)has to be obtained",
+      "confidence": "medium",
+      "needs_review": true,
+      "notes": "Extracted from OCR text of scanned TN JSY DBT guideline PDF."
+    },
+    {
+      "scheme_id": 50,
+      "scheme_name": "Janani Suraksha Yojana (JSY) - Financial Assistance for Home Delivery (Low Performing States (LPS))",
+      "state": "Jammu & Kashmir",
+      "source_type": "scheme_page",
+      "required_documents": [],
+      "optional_documents": [],
+      "source_url": "https://jknhm.jk.gov.in/jsy.php",
+      "evidence_snippet": "",
+      "confidence": "low",
+      "needs_review": true
+    },
+    {
+      "scheme_id": 50,
+      "scheme_name": "Janani Suraksha Yojana (JSY) - Financial Assistance for Home Delivery (Low Performing States (LPS))",
+      "state": "Uttar Pradesh",
+      "source_type": "guidelines_pdf",
+      "supporting_documents": [
+        {
+          "name": "BPL Certificate / BPL Card",
+          "requirement": "required",
+          "condition": "for home delivery by BPL pregnant women (SDM/Tehsildar certificate, Gram Panchayat certificate on ASHA recommendation, or PDS BPL card)"
+        },
+        {
+          "name": "Age Proof (Ration Card / Immunization Card / Birth Certificate)",
+          "requirement": "required",
+          "condition": "to prove age 19 years or above for home delivery"
+        }
+      ],
+      "forms": [],
+      "identifiers": [],
+      "source_url": "https://upnrhm.gov.in/assets/site-files/gogl/JSY_guidelines.pdf",
+      "evidence_snippet": "गरीबी रेखा से नीचे जीवन यापन एवं आयु का प्रमाण-पत्र (राशन कार्ड / टीकाकरण कार्ड या जन्म प्रमाण पत्र) आवश्यक होगा",
+      "confidence": "medium",
+      "needs_review": true,
+      "notes": "Extracted from OCR text (eng+hin) of scanned UP JSY guidelines PDF; applies specifically to BPL home deliveries."
+    },
+    {
+      "scheme_id": 51,
+      "scheme_name": "Janani Suraksha Yojana (JSY) - Financial Assistance for Home Delivery (High Performing States (HPS))",
+      "state": "Maharashtra",
+      "applicant_level": "individual",
+      "source_type": "scheme_page",
+      "supporting_documents": [
+        {
+          "name": "BPL proof",
+          "requirement": "required",
+          "condition": "for home delivery by rural or urban Below Poverty Line pregnant mothers"
+        },
+        {
+          "name": "Aadhar Card",
+          "requirement": "required",
+          "condition": null
+        },
+        {
+          "name": "JSY Card",
+          "requirement": "required",
+          "condition": "issued by ANM/Staff Nurse at registration"
+        },
+        {
+          "name": "Caste details",
+          "requirement": "conditional",
+          "condition": "for SC/ST"
+        }
+      ],
+      "forms": [],
+      "identifiers": [
+        "Bank Account Number (Aadhaar-linked)",
+        "RCH Portal registration number"
+      ],
+      "source_url": "https://nhm.maharashtra.gov.in/en/scheme/rch-janani-suraksha-yojana-jsy/",
+      "evidence_snippet": "The eligible beneficiary is either from rural area or from urban area and belongs to Below Poverty Line family",
+      "evidence_page": null,
+      "confidence": "medium",
+      "needs_review": true,
+      "notes": "Home delivery eligibility is restricted to BPL mothers; general Process section on the same page lists Aadhaar, Aadhaar-linked bank account, RCH Portal number, JSY Card, and caste details."
+    },
+    {
+      "scheme_id": 52,
+      "scheme_name": "Promotion of Organic Farming (NMSA) - 1. Setting up of mechanized Fruit/Vegetable market waste/ Agro waste compost production unit.",
+      "state": "national",
+      "applicant_level": "unclear",
+      "source_type": "guidelines_pdf",
+      "supporting_documents": [],
+      "forms": [],
+      "identifiers": [],
+      "source_url": "https://www.nitiforstates.gov.in/public-assets/Policy/policy_files/GNC511A000075.pdf",
+      "evidence_snippet": "",
+      "evidence_page": null,
+      "confidence": "low",
+      "needs_review": true,
+      "notes": "Checked approved PDFs GNC511A000075.pdf (MOVCDNER) and NFCS_Operational_Guideline.pdf (PGS-India Natural Farming Certification); neither covers NMSA compost production unit."
+    },
+    {
+      "scheme_id": 53,
+      "scheme_name": "Promotion of Organic Farming (NMSA) - 2.Setting up of State of art liquid/ carrier based Biofertilizer/ Biopesticide units",
+      "state": "national",
+      "applicant_level": "unclear",
+      "source_type": "guidelines_pdf",
+      "supporting_documents": [],
+      "forms": [],
+      "identifiers": [],
+      "source_url": "https://www.nitiforstates.gov.in/public-assets/Policy/policy_files/GNC511A000075.pdf",
+      "evidence_snippet": "",
+      "evidence_page": null,
+      "confidence": "low",
+      "needs_review": true,
+      "notes": "Checked approved PDFs GNC511A000075.pdf (MOVCDNER) and NFCS_Operational_Guideline.pdf (PGS-India Natural Farming Certification); neither covers NMSA biofertilizer/biopesticide units."
+    },
+    {
+      "scheme_id": 56,
+      "scheme_name": "Promotion of Organic Farming (NMSA) - 5. Adoption of organic farming through cluster approach under Participatory Guarantee System (PGS) certification.",
+      "state": "national",
+      "applicant_level": "group_or_institution",
+      "source_type": "guidelines_pdf",
+      "supporting_documents": [
+        {
+          "name": "Signed PGS-India pledge",
+          "requirement": "required",
+          "condition": "for each farmer member in the Local Group file"
+        },
+        {
+          "name": "Individual member's farm history sheet",
+          "requirement": "required",
+          "condition": "for each farmer member (last one year input usage and management practices)"
+        },
+        {
+          "name": "Farm maps showing locations with GPS coordinates",
+          "requirement": "required",
+          "condition": "for each member in the Local Group file"
+        },
+        {
+          "name": "Endorsement from registered PGS group or State Agriculture/Horticulture Department",
+          "requirement": "required",
+          "condition": "at the time of Local Group registration"
+        },
+        {
+          "name": "Conversion plan",
+          "requirement": "conditional",
+          "condition": "if not converting entire land holding and animal husbandry to organic in one go"
+        }
+      ],
+      "forms": [
+        "Application form for entry into PGS Local Group (Format-6)",
+        "Agreement with Regional Council"
+      ],
+      "identifiers": [],
+      "source_url": "https://www.pgsindia-ncof.gov.in/uploads/operational_manuals/165217720544Revised_PGS_India_Guidlines.pdf",
+      "evidence_snippet": "Each group shall maintain such documents in a group file comprising of application form, signed pledge, signed agreement",
+      "evidence_page": 24,
+      "confidence": "medium",
+      "needs_review": true,
+      "notes": "Extracted from PGS-India Revised Operational Guidelines (page 24 & Format-5 page 61); cluster/Local Group registration requirement (group_or_institution)."
+    },
+    {
+      "scheme_id": 59,
+      "scheme_name": "Promotion of Organic Farming (MIDH) - 1. Adoption of Organic Farming.",
+      "state": "national",
+      "applicant_level": "individual",
+      "source_type": "guidelines_pdf",
+      "supporting_documents": [],
+      "forms": [],
+      "identifiers": [],
+      "source_url": "https://nhb.gov.in/writereaddata/082825102800MIDH%20Guideline%202025.pdf",
+      "evidence_snippet": "",
+      "evidence_page": null,
+      "confidence": "low",
+      "needs_review": true,
+      "notes": "MIDH Operational Guidelines 2025 (pages 20, 60) state assistance for adoption of organic farming is as per PKVY norms and do not list applicant documents."
+    },
+    {
+      "scheme_id": 60,
+      "scheme_name": "Promotion of Organic Farming (MIDH) - 2. Organic Certification",
+      "state": "national",
+      "applicant_level": "unclear",
+      "source_type": "guidelines_pdf",
+      "supporting_documents": [],
+      "forms": [],
+      "identifiers": [],
+      "source_url": "https://nhb.gov.in/writereaddata/082825102800MIDH%20Guideline%202025.pdf",
+      "evidence_snippet": "",
+      "evidence_page": null,
+      "confidence": "low",
+      "needs_review": true,
+      "notes": "MIDH Operational Guidelines 2025 (page 60) state assistance for organic certification is as per PKVY norms and do not list applicant documents."
+    },
+    {
+      "scheme_id": 72,
+      "scheme_name": "Paramparagat Krishi Vikas Yojana (PKVY) - Cluster formation",
+      "state": "national",
+      "applicant_level": "group_or_institution",
+      "source_type": "guidelines_pdf",
+      "supporting_documents": [
+        {
+          "name": "Endorsement by authorized District officer/scheme in-charge",
+          "requirement": "required",
+          "condition": "for groups constituted under Government Programme such as PKVY"
+        },
+        {
+          "name": "Aadhaar Card",
+          "requirement": "required",
+          "condition": "for PKVY farmers during physical inspection/portal entry"
+        }
+      ],
+      "forms": [],
+      "identifiers": [
+        "Mobile Number"
+      ],
+      "source_url": "https://www.pgsindia-ncof.gov.in/uploads/operational_manuals/165217720544Revised_PGS_India_Guidlines.pdf",
+      "evidence_snippet": "Groups constituted under some Government Programme (such as PKVY) endorsement of the group shall be done by",
+      "evidence_page": 24,
+      "confidence": "medium",
+      "needs_review": true,
+      "notes": "Extracted from PGS-India Revised Operational Guidelines (pages 24, 79). Approved GNC511A000075.pdf is MOVCDNER and does not cover PKVY."
+    },
+    {
+      "scheme_id": 119,
+      "scheme_name": "MOVCDNER - A.1.1. Clusters development and formation of Farmer producer Companies, as per SFAC norms. For 100 FPCs each comprising of 500 farmers @ Rs. 20.375 lakh/FPC",
+      "state": "national",
+      "applicant_level": "group_or_institution",
+      "source_type": "guidelines_pdf",
+      "supporting_documents": [],
+      "forms": [],
+      "identifiers": [],
+      "source_url": "https://nconf.dac.gov.in/uploads/news/NFCS_Operational_Guideline.pdf",
+      "evidence_snippet": "",
+      "evidence_page": null,
+      "confidence": "low",
+      "needs_review": true,
+      "notes": "Checked approved NFCS_Operational_Guideline.pdf; it covers PGS-India Natural Farming Certification and does not mention MOVCDNER."
+    },
+    {
+      "scheme_id": 125,
+      "scheme_name": "MOVCDNER - B.2.1 Financial assistance for setting up of integrated processing units With TFO of Rs. 800 lakh or more limited to75% to FPCs and 50% to private as credit linked back ended subsidy",
+      "state": "national",
+      "applicant_level": "group_or_institution",
+      "source_type": "guidelines_pdf",
+      "supporting_documents": [],
+      "forms": [],
+      "identifiers": [],
+      "source_url": "https://nconf.dac.gov.in/uploads/news/NFCS_Operational_Guideline.pdf",
+      "evidence_snippet": "",
+      "evidence_page": null,
+      "confidence": "low",
+      "needs_review": true,
+      "notes": "Checked approved NFCS_Operational_Guideline.pdf; it covers PGS-India Natural Farming Certification and does not mention MOVCDNER."
+    }
+  ]
+}

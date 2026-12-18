@@ -1,0 +1,422 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "case_id": "s48_clear_eligible_govt",
+      "scheme_id": 48,
+      "profile": {"state": "UP", "gender": "female", "jsy_state_tier": "LPS", "delivery_preference": "government_facility"},
+      "expected_status": "eligible",
+      "expected_reason_substring": "government_facility",
+      "guideline_rationale": "JSY LPS institutional delivery applies to all women delivering in a government facility."
+    },
+    {
+      "case_id": "s48_any_of_private_accredited",
+      "scheme_id": 48,
+      "profile": {"state": "UP", "gender": "female", "jsy_state_tier": "LPS", "delivery_preference": "private_accredited_facility"},
+      "expected_status": "eligible",
+      "expected_reason_substring": "private_accredited_facility",
+      "guideline_rationale": "Single-branch any_of pass for delivery in a private accredited health facility."
+    },
+    {
+      "case_id": "s48_not_eligible_male",
+      "scheme_id": 48,
+      "profile": {"state": "UP", "gender": "male", "jsy_state_tier": "LPS", "delivery_preference": "government_facility"},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "only for women",
+      "guideline_rationale": "Core gender mismatch: JSY is available only to women."
+    },
+    {
+      "case_id": "s48_not_eligible_hps_tier",
+      "scheme_id": 48,
+      "profile": {"state": "MH", "gender": "female", "jsy_state_tier": "HPS", "delivery_preference": "government_facility"},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "Low Performing States (LPS)",
+      "guideline_rationale": "LPS institutional delivery row does not apply to HPS states."
+    },
+    {
+      "case_id": "s48_prefer_not_to_say_tier",
+      "scheme_id": 48,
+      "profile": {"state": "ML", "gender": "female", "jsy_state_tier": "prefer_not_to_say", "delivery_preference": "government_facility"},
+      "expected_status": "possibly_eligible",
+      "expected_reason_substring": "Low Performing State (LPS)",
+      "guideline_rationale": "prefer_not_to_say on jsy_state_tier yields UNKNOWN -> possibly_eligible."
+    },
+
+    {
+      "case_id": "s49_any_of_bpl_only_general",
+      "scheme_id": 49,
+      "profile": {"state": "MH", "gender": "female", "jsy_state_tier": "HPS", "is_bpl": true, "social_category": "General", "delivery_preference": "government_facility"},
+      "expected_status": "eligible",
+      "expected_reason_substring": "is_bpl == True",
+      "guideline_rationale": "Single-branch any_of pass via BPL status even for General category in HPS."
+    },
+    {
+      "case_id": "s49_any_of_sc_non_bpl",
+      "scheme_id": 49,
+      "profile": {"state": "MH", "gender": "female", "jsy_state_tier": "HPS", "is_bpl": false, "social_category": "SC", "delivery_preference": "private_accredited_facility"},
+      "expected_status": "eligible",
+      "expected_reason_substring": "social_category in ['SC', 'ST']",
+      "guideline_rationale": "Single-branch any_of pass via SC social_category even when is_bpl is false."
+    },
+    {
+      "case_id": "s49_not_eligible_apl_general",
+      "scheme_id": 49,
+      "profile": {"state": "MH", "gender": "female", "jsy_state_tier": "HPS", "is_bpl": false, "social_category": "General", "delivery_preference": "government_facility"},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "requires BPL, SC, or ST status",
+      "guideline_rationale": "Both any_of branches (BPL and SC/ST) fail -> not_eligible."
+    },
+    {
+      "case_id": "s49_not_eligible_home_delivery",
+      "scheme_id": 49,
+      "profile": {"state": "MH", "gender": "female", "jsy_state_tier": "HPS", "is_bpl": true, "social_category": "ST", "delivery_preference": "home"},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "government or private accredited health facility",
+      "guideline_rationale": "Institutional delivery scheme rejects home delivery."
+    },
+    {
+      "case_id": "s49_prefer_not_to_say_bpl_with_failed_cat",
+      "scheme_id": 49,
+      "profile": {"state": "MH", "gender": "female", "jsy_state_tier": "HPS", "is_bpl": "prefer_not_to_say", "social_category": "OBC", "delivery_preference": "government_facility"},
+      "expected_status": "possibly_eligible",
+      "expected_reason_substring": "BPL household or SC/ST",
+      "guideline_rationale": "Kleene any_of(UNKNOWN, FAIL) -> UNKNOWN -> possibly_eligible."
+    },
+
+    {
+      "case_id": "s50_clear_eligible",
+      "scheme_id": 50,
+      "profile": {"state": "UP", "gender": "female", "is_bpl": true, "delivery_preference": "home", "jsy_state_tier": "LPS"},
+      "expected_status": "eligible",
+      "expected_reason_substring": "delivery_preference == home",
+      "guideline_rationale": "BPL woman delivering at home in an LPS state is eligible."
+    },
+    {
+      "case_id": "s50_not_eligible_non_bpl",
+      "scheme_id": 50,
+      "profile": {"state": "UP", "gender": "female", "is_bpl": false, "delivery_preference": "home", "jsy_state_tier": "LPS"},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "Below Poverty Line (BPL)",
+      "guideline_rationale": "JSY home delivery is restricted to BPL women."
+    },
+    {
+      "case_id": "s50_not_eligible_institutional",
+      "scheme_id": 50,
+      "profile": {"state": "UP", "gender": "female", "is_bpl": true, "delivery_preference": "government_facility", "jsy_state_tier": "LPS"},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "home deliveries only",
+      "guideline_rationale": "Home delivery tier does not cover facility delivery."
+    },
+    {
+      "case_id": "s50_not_eligible_male",
+      "scheme_id": 50,
+      "profile": {"state": "UP", "gender": "male", "is_bpl": true, "delivery_preference": "home", "jsy_state_tier": "LPS"},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "only for women",
+      "guideline_rationale": "Core gender mismatch."
+    },
+    {
+      "case_id": "s50_prefer_not_to_say_bpl",
+      "scheme_id": 50,
+      "profile": {"state": "UP", "gender": "female", "is_bpl": "prefer_not_to_say", "delivery_preference": "home", "jsy_state_tier": "LPS"},
+      "expected_status": "possibly_eligible",
+      "expected_reason_substring": "BPL status",
+      "guideline_rationale": "prefer_not_to_say on BPL yields UNKNOWN -> possibly_eligible."
+    },
+
+    {
+      "case_id": "s3_exact_boundary_1_0_ha_owned",
+      "scheme_id": 3,
+      "profile": {"state": "ML", "occupation": "farmer", "land_tenure": "owned", "land_holding_hectares": 1.0},
+      "expected_status": "eligible",
+      "expected_reason_substring": "land_holding_hectares >= 1.0",
+      "guideline_rationale": "Exact boundary threshold: 'at least 1(hectares) or more' passes at 1.0."
+    },
+    {
+      "case_id": "s3_any_of_leased_above_boundary",
+      "scheme_id": 3,
+      "profile": {"state": "ML", "occupation": "farmer", "land_tenure": "leased", "land_holding_hectares": 2.5},
+      "expected_status": "eligible",
+      "expected_reason_substring": "land_tenure == leased",
+      "guideline_rationale": "Single-branch any_of pass for leased land."
+    },
+    {
+      "case_id": "s3_just_below_boundary_0_99",
+      "scheme_id": 3,
+      "profile": {"state": "ML", "occupation": "farmer", "land_tenure": "owned", "land_holding_hectares": 0.99},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "at least 1.0 hectare",
+      "guideline_rationale": "Just below 1.0 hectare boundary fails."
+    },
+    {
+      "case_id": "s3_not_eligible_non_farmer",
+      "scheme_id": 3,
+      "profile": {"state": "ML", "occupation": "salaried", "land_tenure": "owned", "land_holding_hectares": 3.0},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "bonafide farmers",
+      "guideline_rationale": "Core occupation mismatch: non-farmer fails."
+    },
+    {
+      "case_id": "s3_prefer_not_to_say_land_size",
+      "scheme_id": 3,
+      "profile": {"state": "ML", "occupation": "farmer", "land_tenure": "owned", "land_holding_hectares": "prefer_not_to_say"},
+      "expected_status": "possibly_eligible",
+      "expected_reason_substring": "1.0-hectare minimum",
+      "guideline_rationale": "prefer_not_to_say land area yields UNKNOWN -> possibly_eligible."
+    },
+    {
+      "case_id": "s3_early_state_filter_excluded_dl",
+      "scheme_id": 3,
+      "profile": {"state": "DL", "occupation": "farmer", "land_tenure": "owned", "land_holding_hectares": 5.0},
+      "expected_status": "excluded_by_state",
+      "expected_reason_substring": "",
+      "guideline_rationale": "Delhi resident triggers early state filter excluding Meghalaya schemes."
+    },
+
+    {
+      "case_id": "s5_exact_boundary_0_025_ha",
+      "scheme_id": 5,
+      "profile": {"state": "ML", "occupation": "farmer", "lives_near_assam_border": true, "farmer_category": "marginal", "land_tenure": "leased", "land_holding_hectares": 0.025},
+      "expected_status": "eligible",
+      "expected_reason_substring": "land_holding_hectares >= 0.025",
+      "guideline_rationale": "Exact 0.025 hectare boundary with marginal farmer in Assam-bordering area."
+    },
+    {
+      "case_id": "s5_just_below_boundary_0_024",
+      "scheme_id": 5,
+      "profile": {"state": "ML", "occupation": "farmer", "lives_near_assam_border": true, "farmer_category": "small", "land_tenure": "owned", "land_holding_hectares": 0.024},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "0.025 hectares",
+      "guideline_rationale": "0.024 ha is strictly below 0.025 ha minimum."
+    },
+    {
+      "case_id": "s5_not_eligible_not_bordering_assam",
+      "scheme_id": 5,
+      "profile": {"state": "ML", "occupation": "farmer", "lives_near_assam_border": false, "farmer_category": "small", "land_tenure": "owned", "land_holding_hectares": 1.0},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "bordering Assam",
+      "guideline_rationale": "Must reside in Meghalaya areas bordering Assam."
+    },
+    {
+      "case_id": "s5_not_eligible_large_farmer",
+      "scheme_id": 5,
+      "profile": {"state": "ML", "occupation": "farmer", "lives_near_assam_border": true, "farmer_category": "medium_or_large", "land_tenure": "owned", "land_holding_hectares": 2.0},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "small and marginal farmers",
+      "guideline_rationale": "Programme targets small and marginal farmers only."
+    },
+    {
+      "case_id": "s5_prefer_not_to_say_border",
+      "scheme_id": 5,
+      "profile": {"state": "ML", "occupation": "farmer", "lives_near_assam_border": "prefer_not_to_say", "farmer_category": "small", "land_tenure": "owned", "land_holding_hectares": 0.5},
+      "expected_status": "possibly_eligible",
+      "expected_reason_substring": "bordering Assam",
+      "guideline_rationale": "Unknown border location yields possibly_eligible."
+    },
+
+    {
+      "case_id": "s12_exact_boundary_1_0_trained",
+      "scheme_id": 12,
+      "profile": {"state": "ML", "occupation": "farmer", "land_holding_hectares": 1.0, "trained_in_compost_production": true},
+      "expected_status": "eligible",
+      "expected_reason_substring": "trained_in_compost_production == True",
+      "guideline_rationale": "Exact 1.0 Ha boundary ('1-2 Ha or more') and compost training completed."
+    },
+    {
+      "case_id": "s12_not_eligible_untrained",
+      "scheme_id": 12,
+      "profile": {"state": "ML", "occupation": "farmer", "land_holding_hectares": 2.0, "trained_in_compost_production": false},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "training in compost production",
+      "guideline_rationale": "Missing required compost production training."
+    },
+    {
+      "case_id": "s12_not_eligible_below_1_ha",
+      "scheme_id": 12,
+      "profile": {"state": "ML", "occupation": "farmer", "land_holding_hectares": 0.8, "trained_in_compost_production": true},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "at least 1.0 hectare",
+      "guideline_rationale": "Below 1.0 hectare minimum."
+    },
+    {
+      "case_id": "s12_prefer_not_to_say_training",
+      "scheme_id": 12,
+      "profile": {"state": "ML", "occupation": "farmer", "land_holding_hectares": 1.5, "trained_in_compost_production": "prefer_not_to_say"},
+      "expected_status": "possibly_eligible",
+      "expected_reason_substring": "compost production",
+      "guideline_rationale": "prefer_not_to_say on training yields possibly_eligible."
+    },
+    {
+      "case_id": "s12_early_state_filter_ka",
+      "scheme_id": 12,
+      "profile": {"state": "KA", "occupation": "farmer", "land_holding_hectares": 2.0, "trained_in_compost_production": true},
+      "expected_status": "excluded_by_state",
+      "expected_reason_substring": "",
+      "guideline_rationale": "Karnataka resident excluded from Meghalaya state scheme."
+    },
+
+    {
+      "case_id": "s21_clear_eligible_owned",
+      "scheme_id": 21,
+      "profile": {"state": "ML", "occupation": "farmer", "land_tenure": "owned"},
+      "expected_status": "eligible",
+      "expected_reason_substring": "land_tenure == owned",
+      "guideline_rationale": "Farmer in Meghalaya possessing own land qualifies."
+    },
+    {
+      "case_id": "s21_not_eligible_leased_only",
+      "scheme_id": 21,
+      "profile": {"state": "ML", "occupation": "farmer", "land_tenure": "leased"},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "leased land does not qualify",
+      "guideline_rationale": "Land Reclamation requires possessing own land; leased land fails."
+    },
+    {
+      "case_id": "s21_not_eligible_no_land",
+      "scheme_id": 21,
+      "profile": {"state": "ML", "occupation": "farmer", "land_tenure": "none"},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "possessing your own land",
+      "guideline_rationale": "No land fails owned-land requirement."
+    },
+    {
+      "case_id": "s21_not_eligible_student",
+      "scheme_id": 21,
+      "profile": {"state": "ML", "occupation": "student", "land_tenure": "owned"},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "bonafide farmers",
+      "guideline_rationale": "Non-farmer fails farmer occupation rule."
+    },
+    {
+      "case_id": "s21_prefer_not_to_say_tenure",
+      "scheme_id": 21,
+      "profile": {"state": "ML", "occupation": "farmer", "land_tenure": "prefer_not_to_say"},
+      "expected_status": "possibly_eligible",
+      "expected_reason_substring": "own agricultural land",
+      "guideline_rationale": "Unknown land tenure yields possibly_eligible."
+    },
+
+    {
+      "case_id": "s22_vague_authority_possibly_eligible",
+      "scheme_id": 22,
+      "profile": {"state": "ML", "employment_status": "unemployed", "residence_area": "rural", "interested_in_farm_activities": true, "land_tenure": "leased"},
+      "expected_status": "possibly_eligible",
+      "expected_reason_substring": "Educated ... youths",
+      "guideline_rationale": "All evaluable criteria pass, while vague_authority clause ('Educated ... youths') keeps status possibly_eligible."
+    },
+    {
+      "case_id": "s22_not_eligible_urban",
+      "scheme_id": 22,
+      "profile": {"state": "ML", "employment_status": "unemployed", "residence_area": "urban", "interested_in_farm_activities": true, "land_tenure": "owned"},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "rural residents only",
+      "guideline_rationale": "Urban resident fails rural requirement even with vague_authority present."
+    },
+    {
+      "case_id": "s22_not_eligible_employed",
+      "scheme_id": 22,
+      "profile": {"state": "ML", "employment_status": "employed", "residence_area": "rural", "interested_in_farm_activities": true, "land_tenure": "owned"},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "unemployed applicants",
+      "guideline_rationale": "Employed applicant fails unemployed requirement."
+    },
+    {
+      "case_id": "s22_not_eligible_not_interested",
+      "scheme_id": 22,
+      "profile": {"state": "ML", "employment_status": "unemployed", "residence_area": "rural", "interested_in_farm_activities": false, "land_tenure": "owned"},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "farm-based activities",
+      "guideline_rationale": "Must be interested in starting farm-based activities."
+    },
+    {
+      "case_id": "s22_not_eligible_no_land",
+      "scheme_id": 22,
+      "profile": {"state": "ML", "employment_status": "unemployed", "residence_area": "rural", "interested_in_farm_activities": true, "land_tenure": "none"},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "owned or leased agricultural land",
+      "guideline_rationale": "Both any_of land tenure branches fail when land_tenure == 'none'."
+    },
+
+    {
+      "case_id": "s39_vague_authority_not_reselling",
+      "scheme_id": 39,
+      "profile": {"state": "ML", "occupation": "farmer", "intends_to_resell_subsidy_inputs": false},
+      "expected_status": "possibly_eligible",
+      "expected_reason_substring": "sufficient land to cultivate",
+      "guideline_rationale": "Passes farmer & none_of exclusion, held at possibly_eligible by vague_authority ('sufficient land')."
+    },
+    {
+      "case_id": "s39_none_of_exclusion_resell_true",
+      "scheme_id": 39,
+      "profile": {"state": "ML", "occupation": "farmer", "intends_to_resell_subsidy_inputs": true},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "resell government-subsidized inputs",
+      "guideline_rationale": "Positive-polarity none_of exclusion triggers not_eligible when applicant intends to resell inputs."
+    },
+    {
+      "case_id": "s39_not_eligible_non_farmer",
+      "scheme_id": 39,
+      "profile": {"state": "ML", "occupation": "homemaker", "intends_to_resell_subsidy_inputs": false},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "must be farmers",
+      "guideline_rationale": "Non-farmer fails core occupation rule."
+    },
+    {
+      "case_id": "s39_prefer_not_to_say_exclusion",
+      "scheme_id": 39,
+      "profile": {"state": "ML", "occupation": "farmer", "intends_to_resell_subsidy_inputs": "prefer_not_to_say"},
+      "expected_status": "possibly_eligible",
+      "expected_reason_substring": "will not resell",
+      "guideline_rationale": "Unknown exclusion status yields UNKNOWN -> possibly_eligible."
+    },
+    {
+      "case_id": "s39_early_state_filter_as",
+      "scheme_id": 39,
+      "profile": {"state": "AS", "occupation": "farmer", "intends_to_resell_subsidy_inputs": false},
+      "expected_status": "excluded_by_state",
+      "expected_reason_substring": "",
+      "guideline_rationale": "Assam resident excluded by early state filter from Meghalaya State Plan schemes."
+    },
+
+    {
+      "case_id": "s41_any_of_small_farmer",
+      "scheme_id": 41,
+      "profile": {"state": "ML", "occupation": "farmer", "farmer_category": "small"},
+      "expected_status": "eligible",
+      "expected_reason_substring": "farmer_category == small",
+      "guideline_rationale": "Top-level any_of passes on small farmer branch."
+    },
+    {
+      "case_id": "s41_any_of_marginal_farmer",
+      "scheme_id": 41,
+      "profile": {"state": "ML", "occupation": "farmer", "farmer_category": "marginal"},
+      "expected_status": "eligible",
+      "expected_reason_substring": "farmer_category == marginal",
+      "guideline_rationale": "Top-level any_of passes on marginal farmer branch."
+    },
+    {
+      "case_id": "s41_not_eligible_medium_or_large",
+      "scheme_id": 41,
+      "profile": {"state": "ML", "occupation": "farmer", "farmer_category": "medium_or_large"},
+      "expected_status": "not_eligible",
+      "expected_reason_substring": "small or marginal farmer",
+      "guideline_rationale": "All branches of top-level any_of fail for medium_or_large farmers."
+    },
+    {
+      "case_id": "s41_prefer_not_to_say_category",
+      "scheme_id": 41,
+      "profile": {"state": "ML", "occupation": "farmer", "farmer_category": "prefer_not_to_say"},
+      "expected_status": "possibly_eligible",
+      "expected_reason_substring": "small or marginal farmer",
+      "guideline_rationale": "Unknown farmer_category keeps top-level any_of at UNKNOWN."
+    },
+    {
+      "case_id": "s41_missing_state_possibly_eligible",
+      "scheme_id": 41,
+      "profile": {"occupation": "farmer", "farmer_category": "small"},
+      "expected_status": "possibly_eligible",
+      "expected_reason_substring": "state of residence",
+      "guideline_rationale": "Omitting state loads all pilot schemes and evaluates Meghalaya state rule to UNKNOWN."
+    }
+  ]
+}

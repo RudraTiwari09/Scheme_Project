@@ -1,0 +1,94 @@
+{
+  "source_id": 2,
+  "resources": {
+    "6cccc3b5-992a-4f00-846a-530209ea56f1": {
+      "title": "State Plan Schemes of the Department of Agriculture - Meghalaya (46 schemes with objective, pattern_of_assistance, eligibility, how_to_apply, criteria_of_selection, whom_to_contact)",
+      "expected": 46,
+      "inserted": 46,
+      "updated": 0,
+      "unchanged": 0,
+      "skipped_resume": 0,
+      "errors": 0
+    },
+    "00c32f72-2ea7-498c-a696-4182ad1d17ea": {
+      "title": "Category-wise Eligibility and Cash Assistance under Janani Suraksha Yojana (JSY) (4 category rows with verbatim eligibility and rural/urban cash assistance)",
+      "expected": 4,
+      "inserted": 4,
+      "updated": 0,
+      "unchanged": 0,
+      "skipped_resume": 0,
+      "errors": 0
+    },
+    "77d80e62-46f2-4145-83ba-a12fdecbe06c": {
+      "title": "Pattern of assistance for promotion of organic farming - NMSA (10 component rows with pattern_of_assistance)",
+      "expected": 10,
+      "inserted": 10,
+      "updated": 0,
+      "unchanged": 0,
+      "skipped_resume": 0,
+      "errors": 0
+    },
+    "5fa9764d-22f4-42e3-a36f-3ec42046c836": {
+      "title": "Pattern of assistance for promotion of organic farming 2016 - NMSA (10 component rows with pattern_of_assistance)",
+      "expected": 10,
+      "inserted": 10,
+      "updated": 0,
+      "unchanged": 0,
+      "skipped_resume": 0,
+      "errors": 0
+    },
+    "b4777ac5-0d64-4552-a8ba-d189033fb368": {
+      "title": "Paramparagat Krishi Vikas Yojana (PKVY) component norms (36 component rows with pattern_of_assistance_rs__)",
+      "expected": 36,
+      "inserted": 36,
+      "updated": 0,
+      "unchanged": 0,
+      "skipped_resume": 0,
+      "errors": 0
+    },
+    "4b5d8637-e7cc-4580-a302-b9b6ad8e41bf": {
+      "title": "Integrated Scheme of Oilseeds, Pulses, Oil Palm and Maize (ISOPOM) Subsidy Details and Norms (11 component rows with pattern_of_assistance)",
+      "expected": 11,
+      "inserted": 11,
+      "updated": 0,
+      "unchanged": 0,
+      "skipped_resume": 0,
+      "errors": 0
+    },
+    "da2368f1-c882-4a19-a4d4-711f897fce17": {
+      "title": "Mission Organic Value Chain Development for North Eastern Region (MOVCDNER) (17 component rows with pattern_of_assistance__rs__)",
+      "expected": 17,
+      "inserted": 17,
+      "updated": 0,
+      "unchanged": 0,
+      "skipped_resume": 0,
+      "errors": 0
+    },
+    "4308a559-3ff1-42a2-ae79-c1f5535b515d": {
+      "title": "Pattern of Financial Assistance for Oilseeds, Pulses and Maize Production Programme under ISOPOM (31 component rows with pattern_of_assistance)",
+      "expected": 31,
+      "inserted": 31,
+      "updated": 0,
+      "unchanged": 0,
+      "skipped_resume": 0,
+      "errors": 0
+    },
+    "f74301fd-8f97-4641-b51b-31b4f3e205b5": {
+      "title": "Details of assistance admissible to affected people as per extant items and norms - MHA (9 housing assistance norms)",
+      "expected": 9,
+      "inserted": 9,
+      "updated": 0,
+      "unchanged": 0,
+      "skipped_resume": 0,
+      "errors": 0
+    }
+  },
+  "totals": {
+    "expected": 174,
+    "inserted": 174,
+    "updated": 0,
+    "unchanged": 0,
+    "skipped_resume": 0,
+    "errors": 0
+  }
+}

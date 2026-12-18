@@ -1,0 +1,19 @@
+# Environment & secrets
+.env
+scheme_db/.env
+
+# Hand-pasted / scraped external scheme data
+scheme_db/import/raw_pastes.txt
+import/raw_pastes.txt
+schemes_list.jsonl
+schemes_eligibility.jsonl
+schemes_eligibility.json
+schemes_eligibility.csv
+failed_slugs.txt
+
+# Python & test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+scheme_db/.venv/

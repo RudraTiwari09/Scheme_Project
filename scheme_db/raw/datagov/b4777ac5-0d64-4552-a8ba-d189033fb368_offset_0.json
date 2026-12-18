@@ -1,0 +1,233 @@
+{
+    "index_name": "b4777ac5-0d64-4552-a8ba-d189033fb368",
+    "title": "Paramparagat Krishi Vikas Yojana (PKVY) from 2015-16 to 2017-18(From:Ministry of Agriculture & Farmers Welfare)",
+    "desc": "Paramparagat Krishi Vikas Yojana (PKVY) from 2015-16 to 2017-18(From:Ministry of Agriculture & Farmers Welfare)",
+    "org_type": "Central",
+    "org": [
+        "Rajya Sabha"
+    ],
+    "sector": [
+        "All"
+    ],
+    "source": "data.gov.in",
+    "catalog_uuid": "86086b4e-760e-4c56-a3c4-9aef5a38ab0a",
+    "visualizable": "1",
+    "active": "1",
+    "created": 1697819787,
+    "updated": 1698056860,
+    "created_date": "2023-10-20T18:36:27Z",
+    "updated_date": "2023-10-23T15:57:40Z",
+    "external_ws": 0,
+    "external_ws_url": "",
+    "target_bucket": {
+        "index": "api",
+        "type": "86086b4e-760e-4c56-a3c4-9aef5a38ab0a",
+        "field": "b4777ac5-0d64-4552-a8ba-d189033fb368"
+    },
+    "field": [
+        {
+            "id": "type",
+            "name": "Type",
+            "type": "keyword"
+        },
+        {
+            "id": "name_of_component",
+            "name": "Name of Component",
+            "type": "keyword"
+        },
+        {
+            "id": "pattern_of_assistance_rs__",
+            "name": "Pattern of assistance(Rs.)",
+            "type": "keyword"
+        }
+    ],
+    "message": "Resource lists",
+    "version": "2.2.0",
+    "status": "ok",
+    "total": 36,
+    "count": 36,
+    "limit": "100",
+    "offset": "0",
+    "records": [
+        {
+            "type": "A. Cluster Approach.",
+            "name_of_component": "Cluster formation",
+            "pattern_of_assistance_rs__": "One cluster 50 acres (20 ha) contiguous area. Assistance eligibility to farmer maximum one ha @ Rs. 20,000\/ - acre (Rs. 50,000\/- per ha) Total Rs. 10.00 lakhs for three years. Rs. 4.95 lakh for mobilization and PGS certification. Total Rs. 14.95 lakh per cluster."
+        },
+        {
+            "type": "A. Cluster Approach.",
+            "name_of_component": "Meetings and discussions of farmers.",
+            "pattern_of_assistance_rs__": "@ Rs. 200\/- per farmer ( Rs. 10,000\/- for 3 years)."
+        },
+        {
+            "type": "A. Cluster Approach.",
+            "name_of_component": "Exposure visit for farmer",
+            "pattern_of_assistance_rs__": "@ Rs. 200\/- per farmer (Rs. 10,000\/- for 3 years)."
+        },
+        {
+            "type": "A. Cluster Approach.",
+            "name_of_component": "Training of cluster member (3 Trainings)",
+            "pattern_of_assistance_rs__": "@ Rs. 20,000\/- per training (Total Rs. 60,000 for one cluster for 3 years)."
+        },
+        {
+            "type": "Total",
+            "name_of_component": "Total",
+            "pattern_of_assistance_rs__": "Rs. 80,000\/-"
+        },
+        {
+            "type": "B. PGS certification and quality control.",
+            "name_of_component": "Training on PGS certification (2 days)",
+            "pattern_of_assistance_rs__": "@Rs. 200\/- per Lead Resourceful Person (LRP) Total Rs. 400\/- for 3 years."
+        },
+        {
+            "type": "B. PGS certification and quality control.",
+            "name_of_component": "Training of Trainers (LRP) (3 days)",
+            "pattern_of_assistance_rs__": "@ Rs. 250\/- day (Total Rs. 750\/- for 3 years)."
+        },
+        {
+            "type": "B. PGS certification and quality control.",
+            "name_of_component": "Online Registration of farmer",
+            "pattern_of_assistance_rs__": "@ Rs. 100\/- per member (Total Rs. 10,000\/- for 2 years)."
+        },
+        {
+            "type": "B. PGS certification and quality control.",
+            "name_of_component": "Soil sample collection and testing (21 samples\/year\/cluster)",
+            "pattern_of_assistance_rs__": "@ Rs. 190\/- per sample (Total = 21X190 = Rs. 3990\/- per year). (Total Rs. 11970\/- for 3 years)."
+        },
+        {
+            "type": "B. PGS certification and quality control.",
+            "name_of_component": "NA",
+            "pattern_of_assistance_rs__": "@ Rs. 100\/- per member ( Total Rs. 5000\/- per year) (Total Rs. 15000\/- for 3 years)."
+        },
+        {
+            "type": "B. PGS certification and quality control.",
+            "name_of_component": "Inspection of cluster member fields (3 inspections)",
+            "pattern_of_assistance_rs__": "@ Rs. 400\/- per inspection (Total Rs. 1200\/- per year and Rs. 3600\/- for 3 years)."
+        },
+        {
+            "type": "B. PGS certification and quality control.",
+            "name_of_component": "Residue analysis of samples in NABL ( 8 Samples\/year\/cluster)",
+            "pattern_of_assistance_rs__": "@ Rs. 10,000\/- per sample ( Total Rs. 80,000\/- per year). (Total Rs. 160,000\/- for 2 years)."
+        },
+        {
+            "type": "B. PGS certification and quality control.",
+            "name_of_component": "Certification charges",
+            "pattern_of_assistance_rs__": "@ Rs. 2000\/- for 3 years."
+        },
+        {
+            "type": "B. PGS certification and quality control.",
+            "name_of_component": "Administrative expenses for certification.",
+            "pattern_of_assistance_rs__": "@ Rs. 59950\/- ( Salary & maintenance)- for 3 years"
+        },
+        {
+            "type": "Total",
+            "name_of_component": "Total",
+            "pattern_of_assistance_rs__": "Rs. 2,63,670\/-"
+        },
+        {
+            "type": "C. Adoption of organic village.",
+            "name_of_component": "Conversion of land to organic.",
+            "pattern_of_assistance_rs__": "NA"
+        },
+        {
+            "type": "C. Adoption of organic village.",
+            "name_of_component": "Organic seed\/nursery raising, procurement",
+            "pattern_of_assistance_rs__": "@Rs. 500\/ - per acre\/ (Total Rs. 25000\/- per year ( Total Rs. 75000\/- for 3 years).B20"
+        },
+        {
+            "type": "C. Adoption of organic village.",
+            "name_of_component": "Production Units i.e. Pachagavya\/ Beejamruth \/Jeevamruth etc.",
+            "pattern_of_assistance_rs__": "@ Rs. 1500\/ - per unit\/acre (Total Rs. 75000\/- for one cluster for 3 years)."
+        },
+        {
+            "type": "C. Adoption of organic village.",
+            "name_of_component": "Green Manuring\/ Biological Nitrogen Harvest Planting.",
+            "pattern_of_assistance_rs__": "@ Rs. 2000\/- per acre ( Total Rs. 1.00 lakh for 3 years)."
+        },
+        {
+            "type": "C. Adoption of organic village.",
+            "name_of_component": "Botanical extracts production units",
+            "pattern_of_assistance_rs__": "@ Rs. 1000\/- per unit\/acre (Total Rs. 50,000\/- for 3 years)."
+        },
+        {
+            "type": "Total",
+            "name_of_component": "Total",
+            "pattern_of_assistance_rs__": "Rs. 4,50,000\/-"
+        },
+        {
+            "type": "D. Integrated Manure Management.",
+            "name_of_component": "Liquid Bio- fertilizers",
+            "pattern_of_assistance_rs__": "@ Rs. 500\/- per acre ( Total Rs. 25000)- for one cluster for 3 years."
+        },
+        {
+            "type": "D. Integrated Manure Management.",
+            "name_of_component": "Liquid Bi- pesticides",
+            "pattern_of_assistance_rs__": "@ Rs. 500\/- per acre ( Total Rs. 25000\/- for one cluster for 3 years."
+        },
+        {
+            "type": "D. Integrated Manure Management.",
+            "name_of_component": "Natural Pest control mechanism",
+            "pattern_of_assistance_rs__": "@ Rs. 500\/- per acre ( Total Rs. 25000\/- for one cluster for 3 years)."
+        },
+        {
+            "type": "D. Integrated Manure Management.",
+            "name_of_component": "Phosphate Rich Organic Manure (PROM)",
+            "pattern_of_assistance_rs__": "@ Rs. 1000\/- per acre (Total Rs. 50,000\/- for one cluster for 3 years)."
+        },
+        {
+            "type": "D. Integrated Manure Management.",
+            "name_of_component": "NA",
+            "pattern_of_assistance_rs__": "@ Rs. 5000\/- per unit, 50 unit for one cluster (Total Rs. 2,50,000\/- for one cluster for 3 years)."
+        },
+        {
+            "type": "Total",
+            "name_of_component": "Total",
+            "pattern_of_assistance_rs__": "Rs. 3,75,000\/-"
+        },
+        {
+            "type": "E. Custom Hiring Centre ( CHC) Charges.",
+            "name_of_component": "Agriculture implements",
+            "pattern_of_assistance_rs__": "@ Rs. 15,000\/- per year ( Total Rs. 45,000\/- for 3 years)"
+        },
+        {
+            "type": "E. Custom Hiring Centre ( CHC) Charges.",
+            "name_of_component": "Walk in tunnels for Horticulture crops",
+            "pattern_of_assistance_rs__": "As per MIDH Guidelines."
+        },
+        {
+            "type": "E. Custom Hiring Centre ( CHC) Charges.",
+            "name_of_component": "Cattle shed\/Poultry\/Piggery for animal compost",
+            "pattern_of_assistance_rs__": "As per Gokhul guidelines."
+        },
+        {
+            "type": "Total",
+            "name_of_component": "Total",
+            "pattern_of_assistance_rs__": "Rs. 45000\/-"
+        },
+        {
+            "type": "F. Packing, Labelling and Branding.",
+            "name_of_component": "Packing material with PGS Logo +Hologram",
+            "pattern_of_assistance_rs__": "@ Rs. 2500\/- per acre ( Total Rs. 1,25,000\/- for 3 years) ."
+        },
+        {
+            "type": "F. Packing, Labelling and Branding.",
+            "name_of_component": "Transportation of organic products ( four Wheeler 1.5 Ton Capacity)",
+            "pattern_of_assistance_rs__": "@ Rs. 1,20,000\/- total for one cluster."
+        },
+        {
+            "type": "F. Packing, Labelling and Branding.",
+            "name_of_component": "Organic Fairs",
+            "pattern_of_assistance_rs__": "@ Rs. 36330\/- per cluster total for 3 years."
+        },
+        {
+            "type": "Total",
+            "name_of_component": "Total",
+            "pattern_of_assistance_rs__": "Rs. 281,330\/-"
+        },
+        {
+            "type": "Grand Total",
+            "name_of_component": "Grand Total",
+            "pattern_of_assistance_rs__": "Rs. 14,95,000\/-"
+        }
+    ]
+}

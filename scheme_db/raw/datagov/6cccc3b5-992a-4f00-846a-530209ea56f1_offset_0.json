@@ -1,0 +1,590 @@
+{
+    "index_name": "6cccc3b5-992a-4f00-846a-530209ea56f1",
+    "title": "State Plan Schemes of the Department of Agriculture - Meghalaya",
+    "desc": "State Plan Schemes of the Department of Agriculture - Meghalaya",
+    "org_type": "State",
+    "org": [
+        "Meghalaya",
+        " Agriculture Department, Meghalaya"
+    ],
+    "sector": [
+        "Agriculture"
+    ],
+    "source": "data.gov.in",
+    "catalog_uuid": "8050b8c4-d4dc-4167-8bf3-676a5b040b33",
+    "visualizable": "0",
+    "active": "1",
+    "created": 1770963593,
+    "updated": 1770963593,
+    "created_date": "2026-02-13T07:19:53Z",
+    "updated_date": "2026-02-13T07:19:53Z",
+    "external_ws": 0,
+    "external_ws_url": "",
+    "target_bucket": {
+        "index": "api",
+        "type": "8050b8c4-d4dc-4167-8bf3-676a5b040b33",
+        "field": "6cccc3b5-992a-4f00-846a-530209ea56f1"
+    },
+    "field": [
+        {
+            "id": "department_",
+            "name": "Department",
+            "type": "keyword"
+        },
+        {
+            "id": "scheme_type",
+            "name": "Scheme Type",
+            "type": "keyword"
+        },
+        {
+            "id": "schemename",
+            "name": "SchemeName",
+            "type": "keyword"
+        },
+        {
+            "id": "objective",
+            "name": "Objective",
+            "type": "keyword"
+        },
+        {
+            "id": "pattern_of_assistance",
+            "name": "Pattern Of Assistance",
+            "type": "keyword"
+        },
+        {
+            "id": "eligibility",
+            "name": "Eligibility",
+            "type": "keyword"
+        },
+        {
+            "id": "how_to_apply",
+            "name": "How To Apply",
+            "type": "keyword"
+        },
+        {
+            "id": "criteria_of_selection",
+            "name": "Criteria Of Selection",
+            "type": "keyword"
+        },
+        {
+            "id": "whom_to_contact",
+            "name": "Whom To Contact",
+            "type": "keyword"
+        }
+    ],
+    "message": "Resource lists",
+    "version": "2.2.0",
+    "status": "ok",
+    "total": 46,
+    "count": 46,
+    "limit": "100",
+    "offset": "0",
+    "records": [
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "Bio Control Laboratory",
+            "objective": "Aim to control pests and diseases including weeds and rodents through bio control agents.",
+            "pattern_of_assistance": "Supply of Bio control agents to farmers",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.025 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block\/Agriculture Circle",
+            "criteria_of_selection": "Bonafide farmers having sufficient available cultivable land on first come first serve basis.",
+            "whom_to_contact": "1. Agriculture Development Officer of respective CD Block\/ Agriculture circle.  2. Sub Divisional Agricultural Officer.  3. District Agricultural Officer"
+        },
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "Supply of Power Tillers Pumps etc",
+            "objective": "To provide subsided sale of power tillers and power pump set for farmers",
+            "pattern_of_assistance": "Sale of power tiller and power pump sets at 50 percent subsidy",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 1(hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block\/Agriculture Circle",
+            "criteria_of_selection": "Bonafide farmers having sufficient available cultivable land on first come first serve basis.",
+            "whom_to_contact": "1. Agriculture Development Officer of respective CD Block\/ Agriculture circle. 2. Sub Divisional Agricultural Officer.  3. District Agricultural Officer"
+        },
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "Implementation of e -Governance",
+            "objective": "To usher a conducive environment for transformation of the departments core services delivery systems and to facilitate better citizen friendly services",
+            "pattern_of_assistance": "Training, Awareness program, extension, Technology support",
+            "eligibility": "NA",
+            "how_to_apply": "NA",
+            "criteria_of_selection": "NA",
+            "whom_to_contact": "Agriculture Information officer, Directorate of Agriculture"
+        },
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "Special Development Programme for Areas Bordering Assam",
+            "objective": "To uplift small and marginal farmers residing in areas bodering Assam with suitable crop enterprises.",
+            "pattern_of_assistance": "Training, Awareness program, extension, Technology support, Subsidy on inputs",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.025 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block\/Agriculture Circle",
+            "criteria_of_selection": "Bonafide farmers having sufficient available cultivable land on first come first serve basis.",
+            "whom_to_contact": "1. Agriculture Development Officer of respective CD Block\/ Agriculture circle. 2. Sub Divisional Agricultural Officer.  3. District Agricultural Officer"
+        },
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "Seed Farm - Production of Cereals, Pulses, Oilseeds etc",
+            "objective": "Focused and high quality seed production of cereals, pulses and oilseeds etc.",
+            "pattern_of_assistance": "Supply of quality seeds to farmers for demonstration or for sale at 50percent subsidy.",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.025 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block\/Agriculture Circle",
+            "criteria_of_selection": "Bonafide farmers having sufficient available cultivable land on first come first serve basis.",
+            "whom_to_contact": "1. Agriculture Development Officer of respective CD Block\/ Agriculture circle. 2. Sub Divisional Agricultural Officer.  3. District Agricultural Officer"
+        },
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "State Rice Mission",
+            "objective": "Increase rice production and productivity in the state to meet the consumption requirement and to bridge the deficit between demand and availability to consumers.",
+            "pattern_of_assistance": "Training, Awareness program, extension, Technology support, Subsidy on inputs",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.2 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block\/Agriculture Circle",
+            "criteria_of_selection": "Bonafide farmers having sufficient available cultivable land on first come first serve basis",
+            "whom_to_contact": "1.   Agriculture Development Officer of respective CD Block\/ Agriculture circle. 2. Sub Divisional Agricultural Officer. 3. District Agricultural Officer"
+        },
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "Winter Cropping and Development of Cultivable Land",
+            "objective": "Aims at area expansion of Cereal, Pulses, oilseeds, and vegetables during Rabi season",
+            "pattern_of_assistance": "Training, extension, Technology support, Subsidy on inputs",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.025 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block\/Agriculture Circle",
+            "criteria_of_selection": "Bonafide farmers having sufficient available cultivable land on first come first serve basis.",
+            "whom_to_contact": "1.   Agriculture Development Officer of respective CD Block\/ Agriculture circle. 2. Sub Divisional Agricultural Officer. 3. District Agricultural Officer"
+        },
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "Seed Testing Lab and Seed Certification",
+            "objective": "To Provide seed testing services for farmers and establishment of seed certification lab.",
+            "pattern_of_assistance": "To Provide seed testing services for farmers free of cost including seed certification services.",
+            "eligibility": "Bonafide farmers engaged in Agriculture",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block\/Agriculture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis.",
+            "whom_to_contact": "1. Sectoral Officer, Directorate of Agriculture 2. District Agriculture Officer 3. Sub-Divisional Officer 4. Agriculture Development Officer"
+        },
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "Fertilizer Distribution",
+            "objective": "To improve soil nutrient potentiality in order to obtain higher crop productivity in the State. Transport Subsidy for ferrying fertilizers from Guwahati railhead to the district headquaters, is also made available for the farmers to releive them to a large extent.",
+            "pattern_of_assistance": "Subsidy @7% for Urea, 8% for DAP and 2.4% subsidy for MOP",
+            "eligibility": "Any farmers capable for purchasing",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block\/Agriculture Circle",
+            "criteria_of_selection": "Does not arise.",
+            "whom_to_contact": "1. Sectoral Officer, Directorate of Agriculture  2. District Agriculture Officer 3. Sub-Divisional Officer   4. Agriculture Development Officer"
+        },
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "Soil Testing Lab",
+            "objective": "For analysing soil samples preceding application of fertilizer in correct dosage in farmers field.",
+            "pattern_of_assistance": "To provide soil testing services for farmers free of cost.",
+            "eligibility": "Bonafide farmers engaged in Agriculture",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block\/Agriculture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis.",
+            "whom_to_contact": "1. Sectoral Officer, Directorate of Agriculture 2. District Agriculture Officer 3. Sub-Divisional Officer 4. Agriculture Development Officer"
+        },
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "Organic Manures including Vermicompost and Compost Pit",
+            "objective": "To affirm that Vermiculture, Vermicompost and composting of organic matters are viable alternative manures to chemical fertilisers and to motivate farmers in this line. Field trials of availability recycled organic manures are give priority.",
+            "pattern_of_assistance": "Financial assistance for establishment of composting unit",
+            "eligibility": "Farmers having land holding of 1-2 Ha or more and having trained in compost production",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block\/Agriculture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis.",
+            "whom_to_contact": "1. Sectoral Officer, Directorate of Agriculture 2. District Agriculture Officer 3. Sub-Divisional Officer 4. Agriculture Development Officer"
+        },
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "Plant Protection including IPM",
+            "objective": "Aim to Control Pests and diseases including weeds and dodents.",
+            "pattern_of_assistance": "Supply of pesticide and sprayers to farmers for sale at 50% subsidy. However, for endemic arears the same are supplied free of cost.",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.2(hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block\/Agriculture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis.",
+            "whom_to_contact": "1. Sectoral Officer, Directorate of Agriculture 2. District Agriculture Officer 3. Sub-Divisional Officer 4. Agriculture Development Officer"
+        },
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "Rice Development through Cluster Approach",
+            "objective": "To achieve notable increase in Rice production by adopting crop and location specific production technology.",
+            "pattern_of_assistance": "Some components - 100% assistance for demonstration programme. Some components - Sale of seeds at 50% subsidy",
+            "eligibility": "farmers having land holding of a minimum of 0.4 Ha",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block\/Agriculture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis.",
+            "whom_to_contact": "1. Sectoral Officer, Directorate of Agriculture 2. District Agriculture Officer 3. Sub-Divisional Officer 4. Agriculture Development Officer"
+        },
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "Maize Development through Cluster Approach",
+            "objective": "To achieve notable increase in Maize production by adopting crop and location specific production technology.",
+            "pattern_of_assistance": "Supply of quality seeds to farmers for demonstration or for sale at 50% subsidy.",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.2 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block\/Agriculture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis",
+            "whom_to_contact": "1. Sectoral Officer, Directorate of Agriculture 2. District Agriculture Officer 3. Sub-Divisional Officer 4. Agriculture Development Officer"
+        },
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "Agriculture Information Unit",
+            "objective": "To strengthen agriculture extension programme by disseminating news on the latest scientific and farmer friendly methods of cultivation.",
+            "pattern_of_assistance": "Free distribution of information leaflets, package of practices, booklets etc, including sponsoring Farmers Group, SHG to exposure programmes like trade fairs, expos, exhibitions in and outside the State.",
+            "eligibility": "Bonafide farmers engaged in Agriculture",
+            "how_to_apply": "Bonafide farmers can approach the nearest Agriculture Development Officer of a CD Block\/Agriculture Circle",
+            "criteria_of_selection": "Does not arise. All farmers can avail publication materials on first come first serve basis.",
+            "whom_to_contact": "1. Agriculture Information Officer, Directorate of Agriculture 2. District Agriculture Officer 3. Sub-Divisional Officer 4. Agriculture Development Officer"
+        },
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "Farmers Training Institute",
+            "objective": "FTI conduct specialised training in new arears where farmers were hitherto including exposure and field tours to agriculturally advanced States.",
+            "pattern_of_assistance": "Farmers are imparted specialised training at the center including in farmers field. Exposure programmes and field tours are also conducted for farmers group.",
+            "eligibility": "Bonafide farmers engaged in Agriculture",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block\/Agriculture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis",
+            "whom_to_contact": "1. Sectoral Officer, Directorate of Agriculture 2. District Agriculture Officer 3. Sub-Divisional Officer 4. Agriculture Development Officer"
+        },
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "Popularising of Improved Agriculture Implements etc.",
+            "objective": "To accelerate agro production, improved implements are given to the farming community at subsidised rates.",
+            "pattern_of_assistance": "Providing 50% subsidy for purchase of improved farm machinery and implements.",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.2 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block\/Agriculture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis.",
+            "whom_to_contact": "1. Sectoral Officer, Directorate of Agriculture 2. District Agriculture Officer 3. Sub-Divisional Officer  4. Agriculture Development Officer"
+        },
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "Corpus Fund on Crop Insurance",
+            "objective": "To provide insurance and financial aid to farmers for failure of notified crops following unforeseeable calamity, and acquaint farmers with latest technology to help stabilise farm income in critical years.",
+            "pattern_of_assistance": "Corpus fund for insurance scheme is provided through this scheme.",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.2 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block\/Agriculture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis",
+            "whom_to_contact": "1. Sectoral Officer, Directorate of Agriculture 2. District Agriculture Officer 3. Sub-Divisional Officer 4. Agriculture Development Officer"
+        },
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "Jute Technology Mission",
+            "objective": "To supply quality seeds to farmers at 50% subsidy and to take up demonstration programmes on jute",
+            "pattern_of_assistance": "50% subsidy on inputs",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.2 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block\/Agriculture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis.",
+            "whom_to_contact": "The District Agriculture Officer of the concerned district\/ Sub-Divisional Agriculture Officer"
+        },
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "Land Reclamation",
+            "objective": "To reclaim land waste land\/land development for cultivation of rice for small and marginal farmers",
+            "pattern_of_assistance": "One time lump sum assistance in the form of Grant in Aid",
+            "eligibility": "Bonafide farmers engaged in Agriculture and possessing own land",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block\/Agriculture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis.",
+            "whom_to_contact": "The District Agriculture Officer of the concerned district\/ Sub-Divisional Agriculture Officer"
+        },
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "Basic Agriculture Training Centre",
+            "objective": "To provide short term vocational training for educated unemployed youths in agriculture enterprises",
+            "pattern_of_assistance": "Free short term training to educated umemployed rural youths.",
+            "eligibility": "Educated unemployed rural youths who are interested in starting farm based activities and having owned or leased agriculture land",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block\/Agriculture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis.",
+            "whom_to_contact": "The District Agriculture Officer of the concerned district\/ Sub-Divisional Agriculture Officer"
+        },
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "Agriculture Engineering (Mechanical)",
+            "objective": "To provide hiring of power tillers and paddy reapers to farmers at 50% subsidy.",
+            "pattern_of_assistance": "Providing 50% subsidy for purchase of improved farm machinery and implements",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.2 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block\/Agriculture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis.",
+            "whom_to_contact": "The District Agriculture Officer of the concerned district\/ Sub-Divisional Agriculture Officer"
+        },
+        {
+            "department_": "Agriculture",
+            "scheme_type": "State Plan",
+            "schemename": "Integrated Farming in Micro Watershed",
+            "objective": "To promote integrated farming activities for improved livelihood in complementary manner",
+            "pattern_of_assistance": "Training, Awareness program, extension, Technology support, Subsidy on inputs",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.025 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Agriculture Development Officer of a CD Block\/Agriculture Circle",
+            "criteria_of_selection": "Bonafide farmers having sufficient available cultivable land on first come first serve basis.",
+            "whom_to_contact": "1. Agriculture Development Officer of respective CD Block\/ Agriculture circle. 2. Sub Divisional Agricultural Officer. 3. District Agricultural Officer"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Development of Micro Irrigation ( Drip Sprinklers) General Areas",
+            "objective": "To provide efficient micro irrigation facilities to farmers for optimal use of available water for high value crops",
+            "pattern_of_assistance": "Training, Awareness program, extension, Technology support, Subsidy on inputs",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possessing own or leased land of at least 0.2 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Horticulture Development Officer of a CD Block\/Horticulture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis",
+            "whom_to_contact": "1. Horticulture Development Officer of respective CD Block\/ Horticulture circle. 2. District Horticultural Officer"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Vegetable Garden Development Scheme",
+            "objective": "To make available nutritious crops to every household having available kitchen garden of more than 200 Sq. Metres area for cultivation of organic vegetables.",
+            "pattern_of_assistance": "Training, Awareness program, extension, Technology support, Subsidy on inputs",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possessing own or leased land of at least 0.02 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Horticulture Development Officer of a CD Block\/Horticulture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis",
+            "whom_to_contact": "1. Horticulture Development Officer of respective CD Block\/ Horticulture circle. 2. District Horticultural Officer"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Integrated Basin Development ( Horticulture)",
+            "objective": "To make available to the farmers good quality planting materials including other inputs with full package of practices, free of cost",
+            "pattern_of_assistance": "Training, Awareness program, extension, Technology support, Subsidy on inputs",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possessing own or leased land of at least 0.2 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Horticulture Development Officer of a CD Block\/Horticulture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis",
+            "whom_to_contact": "1. Horticulture Development Officer of respective CD Block\/ Horticulture circle. 2. District Horticultural Officer"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Development and Maintenance of Orchard cum Horti Nurseries",
+            "objective": "For production and multiplication of good, high yeilding, diseased free planting materials for distribution to farmers",
+            "pattern_of_assistance": "Training, Awareness program, extension, Technology support, Subsidy on inputs",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 200 sqms",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Horticulture Development Officer of a CD Block\/Horticulture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis",
+            "whom_to_contact": "1. Sectoral Officer, Department of Horticulture 2. District Horticulture Officer 3. Horticulture Development Officer"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Implementation of e -Governance",
+            "objective": "To usher a conducive environment for transformation of the departments core services delivery systems and to facilitate better citizen friendly services",
+            "pattern_of_assistance": "Training, Awareness program, extension, Technology support",
+            "eligibility": "NA",
+            "how_to_apply": "NA",
+            "criteria_of_selection": "NA",
+            "whom_to_contact": "1.   Assistant Director(PP) Directorate of Agriculture"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Grant in Aid to Agri and Horti Soceity",
+            "objective": "Promotion and popularisation of floriculture and other horticulture activities in the State",
+            "pattern_of_assistance": "Grant in aid to duly registered society for conducting exhibitions on floriculture including Marketing Support",
+            "eligibility": "Must be a duly registered society under the Societies Registration Act",
+            "how_to_apply": "NA",
+            "criteria_of_selection": "NA",
+            "whom_to_contact": "NA"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Fertiliser Distribution",
+            "objective": "To improve the soil nutrient potentially in order to obtain higher crop productivity in the state. Transport subsidy for ferrying fertilisers from Guwahati railhead to the district headquaters, is also made available for the farmers to releive them to a large extent.",
+            "pattern_of_assistance": "Provide subsidy at the rate 7percent for Urea, 8percent for DAP and 2.4percent for MOP",
+            "eligibility": "Any farmers capable for purchasing",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest  Horticulture Development Officer of a CD Block\/Horticulture Circle",
+            "criteria_of_selection": "Does not arise",
+            "whom_to_contact": "1. Sectoral Officer, Department of Horticulture 2. District Horticulture Officer 3. Horticulture Development Officer"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Organic Manures including Vermicompost and Compost Pit",
+            "objective": "To affirm that Vermiculture, Vermicompost and composting of organic matters are viable alternative manures to chemical fertilisers and to motivate farmers in this line. Field trials of availability recycled organic manures are give priority.",
+            "pattern_of_assistance": "Establishing Vermicompost units free of cost for farmers including supply of bio-fertilizers at 50% sussidy.",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.2 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest  Horticulture Development Officer of a CD Block\/Horticulture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis",
+            "whom_to_contact": "1. Sectoral Officer, Department of Horticulture 2. District Horticulture Officer 3. Horticulture Development Officer"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Plant Protection including IPM",
+            "objective": "Aim to Control Pests and diseases including weeds and rodents of horticultural crops by distribution of pesticides and equiptments at 50percent subsidy.",
+            "pattern_of_assistance": "Supply of pesticide and sprayers to farmers for sale at 50percent subsidy. However, for endemic arears the same are supplied free of cost.",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.2 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest  Horticulture Development Officer of a CD Block\/Horticulture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis",
+            "whom_to_contact": "1. Sectoral Officer, Department of Horticulture 2. District Horticulture Officer 3. Horticulture Development Officer"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Plantation Development (Areacanut, Cashewnut, Coconut)",
+            "objective": "To provide financial assistance to the farmers, 33percent subsidy for purchasing of planting materials, polypipes.Financial assistance at 50percentsubsidy for construction of Arercanut bookage tank",
+            "pattern_of_assistance": "One year assistance",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.2 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest Horticulture Development Officer of a CD Block\/Horticulture Circle",
+            "criteria_of_selection": "first come first serve babsis on their application and feasibility of land",
+            "whom_to_contact": "1. Sectoral Officer, Department of Horticulture 2. District Horticulture Officer 3. Horticulture Development Officer"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Spices Development - Ginger, Tumeric, Black Pepper, Cardamon, Coriander, Cinnamon and Chillies",
+            "objective": "To assist Spice growers by distribution of quality planting materials, plant protection chemicals including tools and implements at 50% subsidy.",
+            "pattern_of_assistance": "Subsidy of inputs and implements to farmers for sale at 50percent subsidy.",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.2 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest  Horticulture Development Officer of a CD Block\/Horticulture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis",
+            "whom_to_contact": "1. Sectoral Officer, Department of Horticulture 2. District Horticulture Officer 3. Horticulture Development Officer"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Tuber Crops Development - Potato, Tapioca, Colocasia",
+            "objective": "To boost up production of Potato by providing quality HYV seeds, chemicals and equiptments at 50% subsidy. The Scheme also aims to popularised and encourage cultivation of tapioca, colocesia, sweet potato etc.",
+            "pattern_of_assistance": "Supply of HYV seeds, pesticides and sprayes to farmers for sale at 33% subsidy. Assistance of Rs 3300 \/- for an area of 0.2 Ha is also provided.",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.2 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest  Horticulture Development Officer of a CD Block\/Horticulture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis",
+            "whom_to_contact": "1. Sectoral Officer, Department of Horticulture 2. District Horticulture Officer 3. Horticulture Development Officer"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Mushroom Development",
+            "objective": "To train farmers in the method of mushroom cultivation, to supply quality spawn and pasteurised compost to farmers.",
+            "pattern_of_assistance": "Supply of spawns at 50% subsidy and compost at 30% subsidy.",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.2 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest  Horticulture Development Officer of a CD Block\/Horticulture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis",
+            "whom_to_contact": "1. Sectoral Officer, Department of Horticulture 2. District Horticulture Officer 3. Horticulture Development Officer"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Tea Development",
+            "objective": "To continue experimental plantation of tea and to find the possibility of growing tea economically as well as in commercial scale. Seedlings are raised in the experimental station and distributed free to farmers.",
+            "pattern_of_assistance": "Seedlings are offered for sale at the rate Re.1.00 per tea seedling and one time financial assistance at the rate Rs.10,000 per hectare.PP chemicals, equipments, brush cutters, harvesters etc on sale at the rate 50percent subsidy.",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.2 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest  Horticulture Development Officer of a CD Block\/Horticulture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis",
+            "whom_to_contact": "1. Sectoral Officer, Department of Horticulture 2. District Horticulture Officer 3. Horticulture Development Officer"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Indigenous Crops Development",
+            "objective": "To identify and document indigenous plants and the areas where potential species of commercially viable varieties are abundant, domesticating and raising them in selected cultivators land or in Government run farms for research and multiplication programme.",
+            "pattern_of_assistance": "Free distribution of planting materials, fertilisers, micro nutrients and other inputs.",
+            "eligibility": "All categories of farmers who have sufficient land to cultivate and not resell the subsidy inputs provided by the Government",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest  Horticulture Development Officer of a CD Block\/Horticulture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis",
+            "whom_to_contact": "1. Sectoral Officer, Department of Horticulture 2. District Horticulture Officer 3. Horticulture Development Officer"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Horticulture Information Scheme",
+            "objective": "To provide support to horticulture extension programmes through different media.",
+            "pattern_of_assistance": "Printing of leaflets, package of practices and conducting publicity campaign, exhibitions, festivals etc.",
+            "eligibility": "All farmers",
+            "how_to_apply": "Bonafide farmers can approach the nearest  Horticulture Development Officer of a CD Block\/Horticulture Circle",
+            "criteria_of_selection": "Does not arise. Farmers can avail publications on first come first serve basis",
+            "whom_to_contact": "1. Agriculture Information Officer, Directorate of Agriculture 2. District Horticulture Officer 3. Nearest Horticulture Development Officer"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Vegetable Development Scheme",
+            "objective": "To promote vegetable production through HYV seeds and seedlings, including demonstration in farmers field.",
+            "pattern_of_assistance": "Supply of seeds\/seedlings and garden tools at 33percent subsidy. Demonstration on improved method of vegetable cultivation at the rate Rs 2600 per farmer is provisioned",
+            "eligibility": "Bonafide Small and marginal farmers",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest  Horticulture Development Officer of a CD Block\/Horticulture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis",
+            "whom_to_contact": "1. Sectoral Officer, Department of Horticulture 2. District Horticulture Officer 3. Horticulture Development Officer"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Fruit Development Scheme",
+            "objective": "To boost the area and production of fruits through new plantation.",
+            "pattern_of_assistance": "1st. Year - Rs. 15,000 per farmer\/Ha<br>2nd. Year - Rs. 10,000 per farmer\/Ha<br>3rd. Year - Rs. 9,000 per farmer\/Ha<br>4th. Year - Rs. 8,500 per farmer\/Ha<br>5th. Year - Rs. 8,000 per farmer\/Ha",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.2 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest  Horticulture Development Officer of a CD Block\/Horticulture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis",
+            "whom_to_contact": "1. Sectoral Officer, Department of Horticulture 2. District Horticulture Officer 3. Horticulture Development Officer"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Floriculture Development Scheme",
+            "objective": "To motivate the farmers to take up floriculture as a commercial venture through distribution of planting materials and other inputs.",
+            "pattern_of_assistance": "By providing good quality flower planting material at 50percent subsidy and low cost polyhouse free of cost",
+            "eligibility": "All Bonafide Farmers",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest  Horticulture Development Officer of a CD Block\/Horticulture Circle",
+            "criteria_of_selection": "Bonafide farmers having minimum area of 0.2 Ha, willing to invest for future expansion in terms of planting materials, infrastructures etc",
+            "whom_to_contact": "1. Sectoral Officer, Department of Horticulture 2. District Horticulture Officer 3. Horticulture Development Officer"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Development of Strawberry Cultivation",
+            "objective": "To provide farmers with quality and improved varieties of strawberry planting materials so as to encourage area expansion under this crop such that commercialisation horticulture under this crop is achieved.",
+            "pattern_of_assistance": "Assistance to the selected govt run farm and also a sale of 33percent subsidies to the strawberry spokes",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.5 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest  Horticulture Development Officer of a CD Block\/Horticulture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis",
+            "whom_to_contact": "1. Sectoral Officer, Department of Horticulture 2. District Horticulture Officer 3. Horticulture Development Officer"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Post Harvest Marketing",
+            "objective": "Creation of post harvest marketing infrastructure.",
+            "pattern_of_assistance": "Creation of Infrastructural facilities for post harvest marketing like Phytosanitary Laboratory, Grading Units etc.",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.2 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest  Horticulture Development Officer of a CD Block\/Horticulture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis",
+            "whom_to_contact": "1. Sectoral Officer, Department of Horticulture 2. District Horticulture Officer 3. Horticulture Development Officer"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Fruit Processing",
+            "objective": "For utilisation of surplus fruit and vegetables and conversion of the same to marketable processed products like jam, jelly, squashes, thereby creating a market for fruit growers.",
+            "pattern_of_assistance": "Procurement of surplus fruits and vegetables from farmers and conversion of the same to value added products.",
+            "eligibility": "Bonafide farmers engaged in Agriculture, possesing own or leased land of at least 0.2 (hectares) or more",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest  Horticulture Development Officer of a CD Block\/Horticulture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis",
+            "whom_to_contact": "1. Sectoral Officer, Department of Horticulture 2. District Horticulture Officer 3. Horticulture Development Officer"
+        },
+        {
+            "department_": "Horticulture",
+            "scheme_type": "State Plan",
+            "schemename": "Integrated Tribal Development",
+            "objective": "Orange orchard(Bri Soh) project being implemented in Ri-Bhoi district which is funded by NABARD, implemented by RRTC Umran and participated by the Department through transfer of technology,and funding upto 20% of the cost of project",
+            "pattern_of_assistance": "Participation in the project through State share",
+            "eligibility": "NA",
+            "how_to_apply": "Bonafide farmers can apply in plain paper through the nearest  Horticulture Development Officer of a CD Block\/Horticulture Circle",
+            "criteria_of_selection": "Bonafide farmers on first come first serve basis",
+            "whom_to_contact": "The District Horticulture Officer of the concerned district."
+        }
+    ]
+}

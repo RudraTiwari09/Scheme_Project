@@ -1,0 +1,112 @@
+{
+    "index_name": "f74301fd-8f97-4641-b51b-31b4f3e205b5",
+    "title": "Details of assistance admissible to affected people as per extant items and norms (From : Ministry of Home Affairs)",
+    "desc": "Details of assistance admissible to affected people as per extant items and norms (From : Ministry of Home Affairs)",
+    "org_type": "Central",
+    "org": [
+        "Rajya Sabha"
+    ],
+    "sector": [
+        "All"
+    ],
+    "source": "data.gov.in",
+    "catalog_uuid": "10450878-d1ac-4a62-9157-1582a863e449",
+    "visualizable": "1",
+    "active": "1",
+    "created": 1673666701,
+    "updated": 1673676965,
+    "created_date": "2023-01-14T04:25:01Z",
+    "updated_date": "2023-01-14T11:46:05Z",
+    "external_ws": 0,
+    "external_ws_url": "",
+    "target_bucket": {
+        "index": "api",
+        "type": "10450878-d1ac-4a62-9157-1582a863e449",
+        "field": "f74301fd-8f97-4641-b51b-31b4f3e205b5"
+    },
+    "field": [
+        {
+            "id": "sl__no",
+            "name": "Sl. No",
+            "type": "keyword"
+        },
+        {
+            "id": "assistance_to_housing_sector_for",
+            "name": "Assistance to housing sector for",
+            "type": "keyword"
+        },
+        {
+            "id": "item",
+            "name": "Item",
+            "type": "keyword"
+        },
+        {
+            "id": "norms_of_assistance",
+            "name": "Norms of Assistance",
+            "type": "keyword"
+        }
+    ],
+    "message": "Resource lists",
+    "version": "2.2.0",
+    "status": "ok",
+    "total": 9,
+    "count": 9,
+    "limit": "100",
+    "offset": "0",
+    "records": [
+        {
+            "sl__no": "a)",
+            "assistance_to_housing_sector_for": "Fully damaged\/ destroyed houses",
+            "item": "i) Pucca house",
+            "norms_of_assistance": "Rs. 70,000\/- per house, in plain areas."
+        },
+        {
+            "sl__no": "a)",
+            "assistance_to_housing_sector_for": "Fully damaged\/ destroyed houses",
+            "item": "i) Pucca house",
+            "norms_of_assistance": "Rs. 75,000\/- per house, in hilly areas including Integrated Action Plan (IAP) districts."
+        },
+        {
+            "sl__no": "a)",
+            "assistance_to_housing_sector_for": "Fully damaged\/ destroyed houses",
+            "item": "ii) Kutcha House",
+            "norms_of_assistance": "Rs. 17,600\/- per house"
+        },
+        {
+            "sl__no": "b)",
+            "assistance_to_housing_sector_for": "Severely damaged houses",
+            "item": "i) Pucca House",
+            "norms_of_assistance": "Rs. 12,600\/- per house"
+        },
+        {
+            "sl__no": "b)",
+            "assistance_to_housing_sector_for": "Severely damaged houses",
+            "item": "ii) Kutcha House",
+            "norms_of_assistance": "Rs. 3,800\/- per house"
+        },
+        {
+            "sl__no": "c)",
+            "assistance_to_housing_sector_for": "NA",
+            "item": "i) Pucca (other than huts) where the damage is at least 15 %",
+            "norms_of_assistance": "Rs. 3,800\/- per house"
+        },
+        {
+            "sl__no": "c)",
+            "assistance_to_housing_sector_for": "NA",
+            "item": "ii) Kutcha (other than huts) where the damage is at least 15 %",
+            "norms_of_assistance": "Rs. 2,300\/- per house"
+        },
+        {
+            "sl__no": "d)",
+            "assistance_to_housing_sector_for": "Damaged\/ destroyed huts:",
+            "item": "Damaged\/ destroyed huts:",
+            "norms_of_assistance": "Rs. 3,000\/- per hut,(Hut means temporary, make shift unit, inferior to Kutcha house, made of thatch, mud, plastic sheets etc. traditionally recognized as hut by the State\/ District authorities.)"
+        },
+        {
+            "sl__no": "e)",
+            "assistance_to_housing_sector_for": "Cattle shed attached with house",
+            "item": "Cattle shed attached with house",
+            "norms_of_assistance": "Rs.1,500\/- per shed."
+        }
+    ]
+}

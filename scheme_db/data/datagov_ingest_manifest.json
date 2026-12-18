@@ -1,0 +1,585 @@
+[
+  {
+    "resource_id": "6cccc3b5-992a-4f00-846a-530209ea56f1",
+    "note": "State Plan Schemes of the Department of Agriculture - Meghalaya (46 schemes with objective, pattern_of_assistance, eligibility, how_to_apply, criteria_of_selection, whom_to_contact)",
+    "record": {
+      "index_name": "6cccc3b5-992a-4f00-846a-530209ea56f1",
+      "title": "State Plan Schemes of the Department of Agriculture - Meghalaya",
+      "desc": "State Plan Schemes of the Department of Agriculture - Meghalaya",
+      "org_type": "State",
+      "org": [
+        "Meghalaya",
+        " Agriculture Department, Meghalaya"
+      ],
+      "sector": [
+        "Agriculture"
+      ],
+      "source": "data.gov.in",
+      "catalog_uuid": "8050b8c4-d4dc-4167-8bf3-676a5b040b33",
+      "visualizable": "0",
+      "active": "1",
+      "created": 1770963593,
+      "updated": 1770963593,
+      "created_date": "2026-02-13T07:19:53Z",
+      "updated_date": "2026-02-13T07:19:53Z",
+      "external_ws": 0,
+      "external_ws_url": "",
+      "target_bucket": {
+        "index": "api",
+        "type": "8050b8c4-d4dc-4167-8bf3-676a5b040b33",
+        "field": "6cccc3b5-992a-4f00-846a-530209ea56f1"
+      },
+      "field": [
+        {
+          "id": "document_id",
+          "name": "document_id",
+          "type": "double"
+        },
+        {
+          "id": "department_",
+          "name": "Department",
+          "type": "keyword"
+        },
+        {
+          "id": "scheme_type",
+          "name": "Scheme Type",
+          "type": "keyword"
+        },
+        {
+          "id": "schemename",
+          "name": "SchemeName",
+          "type": "keyword"
+        },
+        {
+          "id": "objective",
+          "name": "Objective",
+          "type": "keyword"
+        },
+        {
+          "id": "pattern_of_assistance",
+          "name": "Pattern Of Assistance",
+          "type": "keyword"
+        },
+        {
+          "id": "eligibility",
+          "name": "Eligibility",
+          "type": "keyword"
+        },
+        {
+          "id": "how_to_apply",
+          "name": "How To Apply",
+          "type": "keyword"
+        },
+        {
+          "id": "criteria_of_selection",
+          "name": "Criteria Of Selection",
+          "type": "keyword"
+        },
+        {
+          "id": "whom_to_contact",
+          "name": "Whom To Contact",
+          "type": "keyword"
+        },
+        {
+          "id": "resource_uuid",
+          "name": "resource_uuid",
+          "type": "keyword"
+        }
+      ]
+    }
+  },
+  {
+    "resource_id": "00c32f72-2ea7-498c-a696-4182ad1d17ea",
+    "note": "Category-wise Eligibility and Cash Assistance under Janani Suraksha Yojana (JSY) (4 category rows with verbatim eligibility and rural/urban cash assistance)",
+    "record": {
+      "index_name": "00c32f72-2ea7-498c-a696-4182ad1d17ea",
+      "title": "Category-wise Eligibility and Cash Assistance under Janani Suraksha Yojana (JSY) (in reply to Unstarred Question on 14 December, 2021)",
+      "desc": "Category-wise Eligibility and Cash Assistance under Janani Suraksha Yojana (JSY) (in reply to Unstarred Question on 14 December, 2021)",
+      "org_type": "Central",
+      "org": [
+        "Rajya Sabha"
+      ],
+      "sector": [
+        "All"
+      ],
+      "source": "data.gov.in",
+      "catalog_uuid": "c985f76a-bd31-4309-a6f3-917cfa5d0d78",
+      "visualizable": "1",
+      "active": "1",
+      "created": 1658465796,
+      "updated": 1659075251,
+      "created_date": "2022-07-22T06:56:36Z",
+      "updated_date": "2022-07-29T11:44:11Z",
+      "external_ws": 0,
+      "external_ws_url": "",
+      "target_bucket": {
+        "index": "api",
+        "type": "c985f76a-bd31-4309-a6f3-917cfa5d0d78",
+        "field": "00c32f72-2ea7-498c-a696-4182ad1d17ea"
+      },
+      "field": [
+        {
+          "id": "document_id",
+          "name": "document_id",
+          "type": "double"
+        },
+        {
+          "id": "category",
+          "name": "Category",
+          "type": "keyword"
+        },
+        {
+          "id": "sub_category",
+          "name": "Sub Category",
+          "type": "keyword"
+        },
+        {
+          "id": "rural_area__in_rs__",
+          "name": "Rural Area (In Rs.)",
+          "type": "double"
+        },
+        {
+          "id": "urban_area__in_rs__",
+          "name": "Urban Area (In Rs.)",
+          "type": "double"
+        },
+        {
+          "id": "eligibility",
+          "name": "Eligibility",
+          "type": "keyword"
+        },
+        {
+          "id": "resource_uuid",
+          "name": "resource_uuid",
+          "type": "keyword"
+        }
+      ]
+    }
+  },
+  {
+    "resource_id": "77d80e62-46f2-4145-83ba-a12fdecbe06c",
+    "note": "Pattern of assistance for promotion of organic farming - NMSA (10 component rows with pattern_of_assistance)",
+    "record": {
+      "index_name": "77d80e62-46f2-4145-83ba-a12fdecbe06c",
+      "title": "Pattern of assistance for promotion of organic farming (From : Ministry of Agriculture & Farmers Welfare)",
+      "desc": "Pattern of assistance for promotion of organic farming (From : Ministry of Agriculture & Farmers Welfare)",
+      "org_type": "Central",
+      "org": [
+        "Rajya Sabha"
+      ],
+      "sector": [
+        "All"
+      ],
+      "source": "data.gov.in",
+      "catalog_uuid": "10450878-d1ac-4a62-9157-1582a863e449",
+      "visualizable": "1",
+      "active": "1",
+      "created": 1673661644,
+      "updated": 1673676831,
+      "created_date": "2023-01-14T03:00:44Z",
+      "updated_date": "2023-01-14T11:43:51Z",
+      "external_ws": 0,
+      "external_ws_url": "",
+      "target_bucket": {
+        "index": "api",
+        "type": "10450878-d1ac-4a62-9157-1582a863e449",
+        "field": "77d80e62-46f2-4145-83ba-a12fdecbe06c"
+      },
+      "field": [
+        {
+          "id": "document_id",
+          "name": "document_id",
+          "type": "double"
+        },
+        {
+          "id": "particular",
+          "name": "Particular",
+          "type": "keyword"
+        },
+        {
+          "id": "component",
+          "name": "Component",
+          "type": "keyword"
+        },
+        {
+          "id": "pattern_of_assistance",
+          "name": "Pattern of assistance",
+          "type": "keyword"
+        },
+        {
+          "id": "resource_uuid",
+          "name": "resource_uuid",
+          "type": "keyword"
+        }
+      ]
+    }
+  },
+  {
+    "resource_id": "5fa9764d-22f4-42e3-a36f-3ec42046c836",
+    "note": "Pattern of assistance for promotion of organic farming 2016 - NMSA (10 component rows with pattern_of_assistance)",
+    "record": {
+      "index_name": "5fa9764d-22f4-42e3-a36f-3ec42046c836",
+      "title": "Pattern of assistance for promotion of organic farming (answered on February, 2016) (From: Ministry of Agriculture and Farmers Welfare)",
+      "desc": "Pattern of assistance for promotion of organic farming (answered on February, 2016) (From: Ministry of Agriculture and Farmers Welfare)",
+      "org_type": "Central",
+      "org": [
+        "Rajya Sabha"
+      ],
+      "sector": [
+        "All"
+      ],
+      "source": "data.gov.in",
+      "catalog_uuid": "3970c55b-9cbd-441e-bc72-2daa8acec587",
+      "visualizable": "1",
+      "active": "1",
+      "created": 1701236973,
+      "updated": 1701751425,
+      "created_date": "2023-11-29T06:49:33Z",
+      "updated_date": "2023-12-05T10:13:45Z",
+      "external_ws": 0,
+      "external_ws_url": "",
+      "target_bucket": {
+        "index": "api",
+        "type": "3970c55b-9cbd-441e-bc72-2daa8acec587",
+        "field": "5fa9764d-22f4-42e3-a36f-3ec42046c836"
+      },
+      "field": [
+        {
+          "id": "document_id",
+          "name": "document_id",
+          "type": "double"
+        },
+        {
+          "id": "assistance",
+          "name": "Assistance",
+          "type": "keyword"
+        },
+        {
+          "id": "component",
+          "name": "Component",
+          "type": "keyword"
+        },
+        {
+          "id": "pattern_of_assistance",
+          "name": "Pattern of assistance",
+          "type": "keyword"
+        },
+        {
+          "id": "resource_uuid",
+          "name": "resource_uuid",
+          "type": "keyword"
+        }
+      ]
+    }
+  },
+  {
+    "resource_id": "b4777ac5-0d64-4552-a8ba-d189033fb368",
+    "note": "Paramparagat Krishi Vikas Yojana (PKVY) component norms (36 component rows with pattern_of_assistance_rs__)",
+    "record": {
+      "index_name": "b4777ac5-0d64-4552-a8ba-d189033fb368",
+      "title": "Paramparagat Krishi Vikas Yojana (PKVY) from 2015-16 to 2017-18(From:Ministry of Agriculture & Farmers Welfare)",
+      "desc": "Paramparagat Krishi Vikas Yojana (PKVY) from 2015-16 to 2017-18(From:Ministry of Agriculture & Farmers Welfare)",
+      "org_type": "Central",
+      "org": [
+        "Rajya Sabha"
+      ],
+      "sector": [
+        "All"
+      ],
+      "source": "data.gov.in",
+      "catalog_uuid": "86086b4e-760e-4c56-a3c4-9aef5a38ab0a",
+      "visualizable": "1",
+      "active": "1",
+      "created": 1697819787,
+      "updated": 1698056860,
+      "created_date": "2023-10-20T18:36:27Z",
+      "updated_date": "2023-10-23T15:57:40Z",
+      "external_ws": 0,
+      "external_ws_url": "",
+      "target_bucket": {
+        "index": "api",
+        "type": "86086b4e-760e-4c56-a3c4-9aef5a38ab0a",
+        "field": "b4777ac5-0d64-4552-a8ba-d189033fb368"
+      },
+      "field": [
+        {
+          "id": "document_id",
+          "name": "document_id",
+          "type": "double"
+        },
+        {
+          "id": "type",
+          "name": "Type",
+          "type": "keyword"
+        },
+        {
+          "id": "name_of_component",
+          "name": "Name of Component",
+          "type": "keyword"
+        },
+        {
+          "id": "pattern_of_assistance_rs__",
+          "name": "Pattern of assistance(Rs.)",
+          "type": "keyword"
+        },
+        {
+          "id": "resource_uuid",
+          "name": "resource_uuid",
+          "type": "keyword"
+        }
+      ]
+    }
+  },
+  {
+    "resource_id": "4b5d8637-e7cc-4580-a302-b9b6ad8e41bf",
+    "note": "Integrated Scheme of Oilseeds, Pulses, Oil Palm and Maize (ISOPOM) Subsidy Details and Norms (11 component rows with pattern_of_assistance)",
+    "record": {
+      "index_name": "4b5d8637-e7cc-4580-a302-b9b6ad8e41bf",
+      "title": "Details and Norms of the Subsidy Under Integrated Scheme of Oilseeds, Pulses, Oil Palm and Maize (ISOPOM) up to 2013-14 (From : Ministry of Agriculture & Farmers Welfare)",
+      "desc": "Details and Norms of the Subsidy Under Integrated Scheme of Oilseeds, Pulses, Oil Palm and Maize (ISOPOM) up to 2013-14 (From : Ministry of Agriculture & Farmers Welfare)",
+      "org_type": "Central",
+      "org": [
+        "Rajya Sabha"
+      ],
+      "sector": [
+        "All"
+      ],
+      "source": "data.gov.in",
+      "catalog_uuid": "10450878-d1ac-4a62-9157-1582a863e449",
+      "visualizable": "1",
+      "active": "1",
+      "created": 1673662577,
+      "updated": 1673676854,
+      "created_date": "2023-01-14T03:16:17Z",
+      "updated_date": "2023-01-14T11:44:14Z",
+      "external_ws": 0,
+      "external_ws_url": "",
+      "target_bucket": {
+        "index": "api",
+        "type": "10450878-d1ac-4a62-9157-1582a863e449",
+        "field": "4b5d8637-e7cc-4580-a302-b9b6ad8e41bf"
+      },
+      "field": [
+        {
+          "id": "document_id",
+          "name": "document_id",
+          "type": "double"
+        },
+        {
+          "id": "inputs",
+          "name": "Inputs",
+          "type": "keyword"
+        },
+        {
+          "id": "components",
+          "name": "Components",
+          "type": "keyword"
+        },
+        {
+          "id": "pattern_of_assistance",
+          "name": "Pattern of assistance",
+          "type": "keyword"
+        },
+        {
+          "id": "resource_uuid",
+          "name": "resource_uuid",
+          "type": "keyword"
+        }
+      ]
+    }
+  },
+  {
+    "resource_id": "da2368f1-c882-4a19-a4d4-711f897fce17",
+    "note": "Mission Organic Value Chain Development for North Eastern Region (MOVCDNER) (17 component rows with pattern_of_assistance__rs__)",
+    "record": {
+      "index_name": "da2368f1-c882-4a19-a4d4-711f897fce17",
+      "title": "Mission Organic Value Chain Development for North Eastern Region (MOVCDNER) (in reply to unstarred question on 18-11-2016)(From:Ministry of Agriculture & Farmers Welfare)",
+      "desc": "Mission Organic Value Chain Development for North Eastern Region (MOVCDNER) (in reply to unstarred question on 18-11-2016)(From:Ministry of Agriculture & Farmers Welfare)",
+      "org_type": "Central",
+      "org": [
+        "Rajya Sabha"
+      ],
+      "sector": [
+        "All"
+      ],
+      "source": "data.gov.in",
+      "catalog_uuid": "86086b4e-760e-4c56-a3c4-9aef5a38ab0a",
+      "visualizable": "1",
+      "active": "1",
+      "created": 1697817999,
+      "updated": 1698056803,
+      "created_date": "2023-10-20T18:06:39Z",
+      "updated_date": "2023-10-23T15:56:43Z",
+      "external_ws": 0,
+      "external_ws_url": "",
+      "target_bucket": {
+        "index": "api",
+        "type": "86086b4e-760e-4c56-a3c4-9aef5a38ab0a",
+        "field": "da2368f1-c882-4a19-a4d4-711f897fce17"
+      },
+      "field": [
+        {
+          "id": "document_id",
+          "name": "document_id",
+          "type": "double"
+        },
+        {
+          "id": "type_of_value_chain",
+          "name": "Type of Value Chain",
+          "type": "keyword"
+        },
+        {
+          "id": "sub_type_of_value_chain",
+          "name": "Sub-Type of Value Chain",
+          "type": "keyword"
+        },
+        {
+          "id": "components",
+          "name": "COMPONENTS",
+          "type": "keyword"
+        },
+        {
+          "id": "pattern_of_assistance__rs__",
+          "name": "Pattern of assistance (Rs.)",
+          "type": "keyword"
+        },
+        {
+          "id": "resource_uuid",
+          "name": "resource_uuid",
+          "type": "keyword"
+        }
+      ]
+    }
+  },
+  {
+    "resource_id": "4308a559-3ff1-42a2-ae79-c1f5535b515d",
+    "note": "Pattern of Financial Assistance for Oilseeds, Pulses and Maize Production Programme under ISOPOM (31 component rows with pattern_of_assistance)",
+    "record": {
+      "index_name": "4308a559-3ff1-42a2-ae79-c1f5535b515d",
+      "title": "Pattern of Financial Assistance for Oilseeds, Pulses and Maize Production Programme under Integrated Scheme of Oilseeds, Pulses, Oil Palm and Maize (ISOPOM) up to 2013-14 (From : Ministry of Agriculture & Farmers Welfare)",
+      "desc": "Pattern of Financial Assistance for Oilseeds, Pulses and Maize Production Programme under Integrated Scheme of Oilseeds, Pulses, Oil Palm and Maize (ISOPOM) up to 2013-14 (From : Ministry of Agriculture & Farmers Welfare)",
+      "org_type": "Central",
+      "org": [
+        "Rajya Sabha"
+      ],
+      "sector": [
+        "All"
+      ],
+      "source": "data.gov.in",
+      "catalog_uuid": "10450878-d1ac-4a62-9157-1582a863e449",
+      "visualizable": "1",
+      "active": "1",
+      "created": 1673662184,
+      "updated": 1673676844,
+      "created_date": "2023-01-14T03:09:44Z",
+      "updated_date": "2023-01-14T11:44:04Z",
+      "external_ws": 0,
+      "external_ws_url": "",
+      "target_bucket": {
+        "index": "api",
+        "type": "10450878-d1ac-4a62-9157-1582a863e449",
+        "field": "4308a559-3ff1-42a2-ae79-c1f5535b515d"
+      },
+      "field": [
+        {
+          "id": "document_id",
+          "name": "document_id",
+          "type": "double"
+        },
+        {
+          "id": "type",
+          "name": "Type",
+          "type": "keyword"
+        },
+        {
+          "id": "component",
+          "name": "COMPONENT",
+          "type": "keyword"
+        },
+        {
+          "id": "pattern_of_assistance",
+          "name": "Pattern of assistance",
+          "type": "keyword"
+        },
+        {
+          "id": "__sharing_of_expenditure__central_share__state_share____central__",
+          "name": "% sharing of expenditure (Central share: State share) - Central %",
+          "type": "double"
+        },
+        {
+          "id": "__sharing_of_expenditure__central_share__state_share____state__",
+          "name": "% sharing of expenditure (Central share: State share) - State %",
+          "type": "double"
+        },
+        {
+          "id": "resource_uuid",
+          "name": "resource_uuid",
+          "type": "keyword"
+        }
+      ]
+    }
+  },
+  {
+    "resource_id": "f74301fd-8f97-4641-b51b-31b4f3e205b5",
+    "note": "Details of assistance admissible to affected people as per extant items and norms - MHA (9 housing assistance norms)",
+    "record": {
+      "index_name": "f74301fd-8f97-4641-b51b-31b4f3e205b5",
+      "title": "Details of assistance admissible to affected people as per extant items and norms (From : Ministry of Home Affairs)",
+      "desc": "Details of assistance admissible to affected people as per extant items and norms (From : Ministry of Home Affairs)",
+      "org_type": "Central",
+      "org": [
+        "Rajya Sabha"
+      ],
+      "sector": [
+        "All"
+      ],
+      "source": "data.gov.in",
+      "catalog_uuid": "10450878-d1ac-4a62-9157-1582a863e449",
+      "visualizable": "1",
+      "active": "1",
+      "created": 1673666701,
+      "updated": 1673676965,
+      "created_date": "2023-01-14T04:25:01Z",
+      "updated_date": "2023-01-14T11:46:05Z",
+      "external_ws": 0,
+      "external_ws_url": "",
+      "target_bucket": {
+        "index": "api",
+        "type": "10450878-d1ac-4a62-9157-1582a863e449",
+        "field": "f74301fd-8f97-4641-b51b-31b4f3e205b5"
+      },
+      "field": [
+        {
+          "id": "document_id",
+          "name": "document_id",
+          "type": "double"
+        },
+        {
+          "id": "sl__no",
+          "name": "Sl. No",
+          "type": "keyword"
+        },
+        {
+          "id": "assistance_to_housing_sector_for",
+          "name": "Assistance to housing sector for",
+          "type": "keyword"
+        },
+        {
+          "id": "item",
+          "name": "Item",
+          "type": "keyword"
+        },
+        {
+          "id": "norms_of_assistance",
+          "name": "Norms of Assistance",
+          "type": "keyword"
+        },
+        {
+          "id": "resource_uuid",
+          "name": "resource_uuid",
+          "type": "keyword"
+        }
+      ]
+    }
+  }
+]

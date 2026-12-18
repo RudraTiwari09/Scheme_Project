@@ -1,0 +1,108 @@
+{
+    "index_name": "4b5d8637-e7cc-4580-a302-b9b6ad8e41bf",
+    "title": "Details and Norms of the Subsidy Under Integrated Scheme of Oilseeds, Pulses, Oil Palm and Maize (ISOPOM) up to 2013-14 (From : Ministry of Agriculture & Farmers Welfare)",
+    "desc": "Details and Norms of the Subsidy Under Integrated Scheme of Oilseeds, Pulses, Oil Palm and Maize (ISOPOM) up to 2013-14 (From : Ministry of Agriculture & Farmers Welfare)",
+    "org_type": "Central",
+    "org": [
+        "Rajya Sabha"
+    ],
+    "sector": [
+        "All"
+    ],
+    "source": "data.gov.in",
+    "catalog_uuid": "10450878-d1ac-4a62-9157-1582a863e449",
+    "visualizable": "1",
+    "active": "1",
+    "created": 1673662577,
+    "updated": 1673676854,
+    "created_date": "2023-01-14T03:16:17Z",
+    "updated_date": "2023-01-14T11:44:14Z",
+    "external_ws": 0,
+    "external_ws_url": "",
+    "target_bucket": {
+        "index": "api",
+        "type": "10450878-d1ac-4a62-9157-1582a863e449",
+        "field": "4b5d8637-e7cc-4580-a302-b9b6ad8e41bf"
+    },
+    "field": [
+        {
+            "id": "inputs",
+            "name": "Inputs",
+            "type": "keyword"
+        },
+        {
+            "id": "components",
+            "name": "Components",
+            "type": "keyword"
+        },
+        {
+            "id": "pattern_of_assistance",
+            "name": "Pattern of assistance",
+            "type": "keyword"
+        }
+    ],
+    "message": "Resource lists",
+    "version": "2.2.0",
+    "status": "ok",
+    "total": 11,
+    "count": 11,
+    "limit": "100",
+    "offset": "0",
+    "records": [
+        {
+            "inputs": "Area Expansion Inputs",
+            "components": "Planting material",
+            "pattern_of_assistance": "75% of the cost with a ceiling of Rs. 7500\/- ha for inter land holding of the farmer."
+        },
+        {
+            "inputs": "Area Expansion Inputs",
+            "components": "Cultivation cost",
+            "pattern_of_assistance": "50% of the cost during the gestation period of 4 years with a ceiling of Rs. 15,500\/- per ha. up to 15 ha. for individual farmer."
+        },
+        {
+            "inputs": "Area Expansion Inputs",
+            "components": "Development of waste land",
+            "pattern_of_assistance": "15% of fund allocated for development of waste land owned by farmers of Government lands\/waste land owned by corporations of the State & Central Government or Cooperatives. Out of this 15%, 25% funds for infrastructure, irrigation facilities of wasteland."
+        },
+        {
+            "inputs": "Production Inputs",
+            "components": "Drip-irrigation",
+            "pattern_of_assistance": "35% cost limited to Rs. 5,200\/- to 6,500\/- ha. for general category farmer. 50% cost limited to Rs. 7,400\/- to 9,300\/- ha. for SC\/ST\/small\/ marginal\/women farmer up to 4 ha. per beneficiaries."
+        },
+        {
+            "inputs": "Production Inputs",
+            "components": "Distribution of pump-sets",
+            "pattern_of_assistance": "50% of the cost subject to a maximum of Rs. 10,000\/- for installation for diesel pump-sets to those farmers who take up 5 ha. and more of oil palm plantation."
+        },
+        {
+            "inputs": "Production Inputs",
+            "components": "Establishment of seed garden",
+            "pattern_of_assistance": "Need base support is being provided under ISOPOM for existing seed gardens."
+        },
+        {
+            "inputs": "Transfer of technology inputs",
+            "components": "NA",
+            "pattern_of_assistance": "Need base support under OPDP of ISOPOM."
+        },
+        {
+            "inputs": "Transfer of technology inputs",
+            "components": "Training of Extension worker\/ officers\/inputs dealers",
+            "pattern_of_assistance": "Need base support under OPDP of ISOPOM."
+        },
+        {
+            "inputs": "Transfer of technology inputs",
+            "components": "Demonstration",
+            "pattern_of_assistance": "In block where new oil plantation of 500 ha. or above are being taken up farmers field, 20 demonstrations of 1 ha. each will be taken up with a view to demonstrate cultivation and management practices, plant protection measures and potential yield of oil palm to the farmers. Under oil palm demonstrations entire expenditure subject to the maximum of Rs. 10,000\/- per ha. for planting material and maximum of Rs. 30,950\/- per ha. for cultivation during gestation period of 4-5 years. Balance cost, if any, on planting material, cultivation and other expenditures may be met either by the farmer or State Government."
+        },
+        {
+            "inputs": "Transfer of technology inputs",
+            "components": "Research & Development (R&D) Schemes",
+            "pattern_of_assistance": "Need base support for ongoing schemes of ICAR\/Seed gardens of the State."
+        },
+        {
+            "inputs": "Transfer of technology inputs",
+            "components": "Local initiative, contingency including monitoring & evaluation and operational costs including consultant services",
+            "pattern_of_assistance": "For publicity: A lump-sum of Rs. 2.00 lakhs per State. For Staff & contingency: As per sanctioned strength under TMOP scheme during VIIIth Plan continued during IXth Plan will also be applicable during Xth Plan. Need based support under OPDP of ISOPOM. Innovative Measures\/Local initiatives: up to 10% of AAPs."
+        }
+    ]
+}

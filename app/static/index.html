@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Indian Government Scheme Eligibility Checker</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div>
+        <h1>Indian Government Scheme Eligibility Checker</h1>
+        <p class="subtitle">Deterministic rule matching &amp; document readiness &bull; Pilot Edition</p>
+      </div>
+      <nav class="breadcrumb" id="topBreadcrumb" aria-label="Navigation"></nav>
+    </div>
+  </header>
+
+  <main class="container layout">
+    <!-- SCREEN 0: PROFILE INPUT FORM -->
+    <section id="viewForm" class="card form-card" aria-labelledby="form-heading">
+      <h2 id="form-heading">1. Enter Your Profile Details</h2>
+      <p class="hint-banner">
+        Skipping a question won't disqualify you—matching schemes will appear under <strong>Possibly Eligible</strong>.
+      </p>
+
+      <form id="eligibilityForm" novalidate>
+        <div id="coreFields" class="field-grid"></div>
+
+        <div id="conditionalSection" class="conditional-card hidden">
+          <h3>2. Additional Questions Relevant to Your Profile</h3>
+          <p class="section-note">Shown based on your answers above. Hidden questions are automatically cleared.</p>
+          <div id="conditionalFields" class="field-grid"></div>
+        </div>
+
+        <div id="formError" class="error-banner hidden" role="alert"></div>
+
+        <div class="actions">
+          <button type="submit" id="submitBtn" class="btn-primary">Check Eligible Schemes</button>
+          <button type="button" id="clearBtn" class="btn-secondary">Clear My Answers</button>
+        </div>
+        <p class="privacy-note">
+          Your answers are never saved, logged, or tracked—they stay in this browser tab only.
+        </p>
+      </form>
+    </section>
+
+    <!-- SCREEN 1: DEDICATED ELIGIBILITY RESULTS -->
+    <section id="viewResults" class="results-area hidden" aria-live="polite">
+      <div class="card criteria-summary-card">
+        <div class="criteria-head">
+          <div>
+            <h2>Eligibility Check Results</h2>
+            <p class="section-note">Evaluated using your current in-tab answers (not saved to disk or server).</p>
+          </div>
+          <div class="criteria-actions">
+            <button type="button" id="editDetailsBtn" class="btn-secondary">Edit Details</button>
+            <button type="button" id="startOverBtn" class="btn-secondary">Start Over</button>
+          </div>
+        </div>
+        <div id="submittedCriteriaChips" class="criteria-chips"></div>
+      </div>
+
+      <div id="disclaimerBanner" class="disclaimer-banner"></div>
+      <div id="coverageBanner" class="coverage-banner hidden"></div>
+      <div id="summaryStrip" class="summary-strip"></div>
+
+      <div class="outcome-tabs" role="tablist">
+        <button type="button" class="tab-btn active" data-view="actionable">Eligible &amp; Possibly Eligible</button>
+        <button type="button" class="tab-btn" data-view="eligible">Eligible (<span id="cntEligible">0</span>)</button>
+        <button type="button" class="tab-btn" data-view="possibly_eligible">Possibly Eligible (<span id="cntPossibly">0</span>)</button>
+        <button type="button" class="tab-btn" data-view="not_eligible">Not Eligible (<span id="cntNot">0</span>)</button>
+      </div>
+
+      <div id="groupEligible" class="outcome-group">
+        <h3 class="group-heading eligible-heading">Eligible</h3>
+        <div id="listEligible" class="cards-grid"></div>
+      </div>
+
+      <div id="groupPossibly" class="outcome-group">
+        <h3 class="group-heading possibly-heading">Possibly Eligible</h3>
+        <div id="listPossibly" class="cards-grid"></div>
+      </div>
+
+      <div id="groupNot" class="outcome-group hidden">
+        <h3 class="group-heading not-heading">Not Eligible</h3>
+        <div id="listNot" class="cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- SCREEN 2: DEDICATED REQUIRED & SUPPORTING DOCUMENTS -->
+    <section id="viewDocuments" class="docs-area hidden" aria-live="polite">
+      <div class="docs-nav-bar">
+        <button type="button" id="backToResultsBtn" class="btn-secondary">&larr; Back to Results</button>
+        <button type="button" id="docsHomeBtn" class="btn-secondary">Check Another Profile / Home</button>
+      </div>
+
+      <div id="docLoading" class="card hidden">Loading scheme document information...</div>
+      <div id="docError" class="error-banner hidden" role="alert"></div>
+
+      <div id="docContent" class="hidden">
+        <div class="card doc-header-card">
+          <div class="card-header">
+            <h2 id="docSchemeName">Scheme Name</h2>
+            <div id="docHeaderBadges" class="badges"></div>
+          </div>
+          <div id="docMetaGrid" class="doc-meta-grid"></div>
+          <div id="docLinksRow" class="doc-links-row"></div>
+        </div>
+
+        <div id="docGapBanner" class="gap-banner"></div>
+
+        <div class="card doc-list-card">
+          <h3>Required &amp; Supporting Documents</h3>
+          <div id="docItemsContainer"></div>
+        </div>
+
+        <div id="sourceDocsCard" class="card doc-list-card hidden">
+          <h3>Attached Guideline / Source Excerpts</h3>
+          <div id="sourceDocsContainer"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

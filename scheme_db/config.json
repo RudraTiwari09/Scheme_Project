@@ -2,5 +2,16 @@
   "user_agent": "scheme-db-builder/1.0 (contact: portgas0902286@gmail.com)",
   "myscheme_authorised": false,
   "authorisation_ref": "",
-  "request_delay_seconds": 2.0
+  "request_delay_seconds": 2.0,
+  "auto_rules_mode": "off",
+  "gate_precision_strong": 0.9,
+  "gate_false_exclusion": 0.02,
+  "gold_size": 100,
+  "extraction_provider": "ollama",
+  "extraction_model": "qwen2.5:3b",
+  "max_spend_usd": 0.0,
+  "ml_rules_mode": "off",
+  "conservative_rules_mode": "preview",
+  "ml_gate_precision_strong": 0.9,
+  "ml_gate_false_exclusion": 0.02
 }

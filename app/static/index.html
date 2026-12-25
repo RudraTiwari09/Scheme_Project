@@ -4,16 +4,52 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Indian Government Scheme Eligibility Checker</title>
-  <link rel="stylesheet" href="/static/styles.css" />
+  <link rel="stylesheet" href="/static/styles.css?v=5" />
+  <style>
+    html[lang="hi"], html[lang="hi"] body {
+      font-family: 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Nirmala UI', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+    }
+    .lang-switch { display: inline-flex; gap: 4px; align-items: center; margin-left: 8px; }
+    .lang-btn { background: transparent; color: inherit; border: 1px solid rgba(148,163,184,0.45); border-radius: 6px; padding: 4px 10px; font-size: 0.85rem; cursor: pointer; }
+    .lang-btn.active { background: #facc15; color: #0f172a; border-color: #facc15; font-weight: 700; }
+    .mt-note { font-size: 0.8rem; opacity: 0.85; margin: 6px 0; }
+    .mt-toggle { background: none; border: 1px solid rgba(148,163,184,0.45); color: inherit; border-radius: 6px; padding: 2px 8px; font-size: 0.8rem; cursor: pointer; margin-left: 8px; }
+    .feature-panel { border: 1px solid rgba(148,163,184,0.3); border-radius: 10px; padding: 14px; margin-bottom: 16px; }
+    .doc-check-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 8px; margin-bottom: 10px; }
+    .doc-check-label { display: inline-flex; align-items: center; gap: 8px; cursor: pointer; min-height: 36px; }
+    .doc-htg { font-size: 0.85rem; margin-left: 24px; opacity: 0.9; }
+    .doc-missing-chip { border: 1px solid #f59e0b; padding: 2px 8px; border-radius: 999px; font-size: 0.82rem; }
+    .doc-gap-note { font-size: 0.85rem; color: #fbbf24; margin: 4px 0; }
+    .doc-card-foot { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 8px; }
+    .doc-official-link { color: #38bdf8; text-decoration: underline; }
+    .voice-confirm-table { width: 100%; border-collapse: collapse; margin: 10px 0; }
+    .voice-confirm-table th, .voice-confirm-table td { border-bottom: 1px solid rgba(148,163,184,0.25); padding: 8px 6px; text-align: left; vertical-align: top; }
+    .voice-conf-high { background: #14532d; color: #bbf7d0; }
+    .voice-conf-medium { background: #713f12; color: #fde68a; }
+    .voice-diff-warn { color: #fbbf24; font-size: 0.82rem; margin-top: 4px; }
+    .voice-radio-opt { display: block; margin: 4px 0; cursor: pointer; }
+    #voiceMicBtn.listening { background: #dc2626; color: #fff; }
+  </style>
 </head>
 <body>
-  <header class="topbar">
+  <header class="topbar" id="mainHeader">
     <div class="container topbar-inner">
       <div>
         <h1>Indian Government Scheme Eligibility Checker</h1>
-        <p class="subtitle">Deterministic rule matching &amp; document readiness &bull; Pilot Edition</p>
+        <p class="subtitle" id="headerSubtitle">Deterministic rule matching &amp; document readiness &bull; Loading schemes...</p>
       </div>
-      <nav class="breadcrumb" id="topBreadcrumb" aria-label="Navigation"></nav>
+      <div class="header-right">
+        <div class="nav-modes" role="navigation" aria-label="App mode">
+          <button type="button" id="navModeChecker" class="mode-btn active">Eligibility Checker</button>
+          <button type="button" id="navModeCatalog" class="mode-btn">Browse All Schemes</button>
+          <div class="lang-switch" role="group" aria-label="Language switch">
+            <button type="button" id="langBtnEn" class="lang-btn active">EN</button>
+            <button type="button" id="langBtnHi" class="lang-btn">हिंदी</button>
+          </div>
+        </div>
+        <nav class="breadcrumb" id="topBreadcrumb" aria-label="Navigation"></nav>
+      </div>
     </div>
   </header>
 
@@ -21,9 +57,31 @@
     <!-- SCREEN 0: PROFILE INPUT FORM -->
     <section id="viewForm" class="card form-card" aria-labelledby="form-heading">
       <h2 id="form-heading">1. Enter Your Profile Details</h2>
-      <p class="hint-banner">
-        Skipping a question won't disqualify you—matching schemes will appear under <strong>Possibly Eligible</strong>.
-      </p>
+
+      <!-- PART B: Voice / typed input panel (never submits automatically) -->
+      <div id="voicePanel" class="feature-panel">
+        <h3 id="voicePanelTitle" style="margin-top:0;">Speak to fill the form</h3>
+        <div class="actions" style="flex-wrap:wrap;gap:8px;align-items:center;">
+          <button type="button" id="voiceMicBtn" class="btn-primary" aria-pressed="false">Start speaking</button>
+          <label for="voiceLangSelect" id="voiceLangLabel">Speech language</label>
+          <select id="voiceLangSelect" aria-label="Speech language">
+            <option value="hi-IN">Hindi / Hinglish (hi-IN)</option>
+            <option value="en-IN">English (en-IN)</option>
+          </select>
+        </div>
+        <p id="voiceNoSrNote" class="section-note hidden"></p>
+        <div id="voiceNoticeBox" class="hint-banner hidden" role="dialog" aria-live="polite"></div>
+        <div id="voiceLiveRegion" class="sr-only" aria-live="polite" style="position:absolute;left:-9999px;"></div>
+        <label for="voiceTranscript" id="voiceTranscriptLabel" style="display:block;margin-top:8px;">What I heard / you can also type here</label>
+        <textarea id="voiceTranscript" rows="2" maxlength="1000" style="width:100%;margin-top:4px;"></textarea>
+        <div class="actions" style="margin-top:8px;">
+          <button type="button" id="voiceUnderstandBtn" class="btn-forward">Understand</button>
+          <button type="button" id="voiceClearBtn" class="btn-secondary">Clear</button>
+        </div>
+        <div id="voiceError" class="error-banner hidden" role="alert"></div>
+        <div id="voiceFilledBanner" class="hint-banner hidden" role="status"></div>
+        <div id="voiceConfirmArea" class="hidden"></div>
+      </div>
 
       <form id="eligibilityForm" novalidate>
         <div id="coreFields" class="field-grid"></div>
@@ -42,21 +100,130 @@
         </div>
         <p class="privacy-note">
           Your answers are never saved, logged, or tracked—they stay in this browser tab only.
+          <span id="voicePrivacyAdd"></span>
+        </p>
+        <p class="hint-banner" style="margin: 16px 0 0;">
+          Fields marked with <span class="req-star">*</span> are required. Optional skipped fields may appear under <strong>Possibly Eligible</strong>.
         </p>
       </form>
     </section>
 
-    <!-- SCREEN 1: DEDICATED ELIGIBILITY RESULTS -->
+    <!-- SCREEN 1: ELIGIBILITY RESULTS (Exact requested order: toggle -> full-width list -> summary -> bottom buttons) -->
     <section id="viewResults" class="results-area hidden" aria-live="polite">
+      <div id="refineSection" class="card hidden">
+        <h3>Refine Results (Verified Rule Sets)</h3>
+        <p class="section-note">Additional questions shown only when schemes with verified rule sets appear in your results.</p>
+        <div id="refineFields" class="field-grid"></div>
+      </div>
+
+      <!-- (a) Existing toggle stays at top -->
+      <div class="outcome-tabs" role="tablist">
+        <button type="button" class="tab-btn active" data-view="actionable">Likely &amp; Possibly Eligible (<span id="cntPossibly">0</span>)</button>
+        <button type="button" class="tab-btn" data-view="likely_eligible">Likely Eligible (<span id="cntLikely">0</span>)</button>
+        <button type="button" class="tab-btn" data-view="eligible">Eligible (<span id="cntEligible">0</span>)</button>
+        <button type="button" id="toggleWhyNotBtn" class="tab-btn" data-view="not_eligible">Show why not (<span id="cntNot">0</span>)</button>
+        <button type="button" id="openDocUnlockBtn" class="tab-btn" aria-expanded="false" aria-controls="docUnlockPanel">My documents</button>
+      </div>
+
+      <!-- PART A: Document unlock checklist panel -->
+      <div id="docUnlockPanel" class="card hidden" aria-live="polite">
+        <div class="criteria-head">
+          <div>
+            <h3 id="docUnlockTitle">My Documents — Unlock Checklist</h3>
+            <p class="section-note" id="docUnlockNote"></p>
+          </div>
+          <div class="actions" style="margin:0;">
+            <button type="button" id="docQuickBasicBtn" class="btn-secondary">Aadhaar + bank account</button>
+            <button type="button" id="docQuickClearBtn" class="btn-back">Clear all</button>
+          </div>
+        </div>
+        <label style="display:inline-flex;align-items:center;gap:8px;margin:8px 0;cursor:pointer;">
+          <input type="checkbox" id="docStrongOnly" />
+          <span id="docStrongOnlyLabel">Only schemes marked Eligible/Likely</span>
+        </label>
+        <div id="docUnlockChecklist"></div>
+        <p id="docUnlockStatus" class="section-note"></p>
+        <div id="docUnlockSuggest" class="feature-panel"></div>
+        <div id="docUnlockChips" class="outcome-tabs" role="tablist"></div>
+        <div id="docUnlockOutput" class="cards-stack"></div>
+      </div>
+
+      <!-- Narrow down results & inspect ranking -->
+      <div class="card" id="resultsFilterBar">
+        <div class="criteria-head">
+          <div>
+            <h3>Filter &amp; Narrow Results</h3>
+            <p class="section-note">Results are ranked highest-relevance &amp; most-advantageous first based on your profile and published benefits.</p>
+          </div>
+          <button type="button" id="resResetBtn" class="btn-back">Reset Filters</button>
+        </div>
+        <div id="quickGoalPills" class="outcome-tabs" role="group" aria-label="Quick topic filters" style="margin:8px 0;">
+          <button type="button" class="tab-btn active" data-goal="" id="goalAll">All</button>
+          <button type="button" class="tab-btn" data-goal="scholarship" data-btype="scholarship" id="goalEdu">Education</button>
+          <button type="button" class="tab-btn" data-goal="farmer" id="goalFarm">Farming</button>
+          <button type="button" class="tab-btn" data-goal="pension" data-btype="pension" id="goalPension">Pension</button>
+          <button type="button" class="tab-btn" data-goal="women" id="goalWomen">Women &amp; Child</button>
+          <button type="button" class="tab-btn" data-goal="insurance" data-btype="insurance" id="goalHealth">Health &amp; Insurance</button>
+          <button type="button" class="tab-btn" data-goal="housing" data-btype="housing" id="goalHousing">Housing</button>
+          <button type="button" class="tab-btn" data-goal="loan" data-btype="loan" id="goalLoan">Business &amp; Loan</button>
+          <button type="button" class="tab-btn" data-goal="training" data-btype="training_skill" id="goalSkill">Skills &amp; Jobs</button>
+        </div>
+        <div class="catalog-filters">
+          <input type="search" id="resSearch" placeholder="Filter by keyword (name, eligibility, benefit)..." />
+          <select id="resTier">
+            <option value="">All Match Tiers</option>
+            <option value="Top match">Top match (70+)</option>
+            <option value="Strong match">Strong match (52–69)</option>
+            <option value="Good match">Good match (36–51)</option>
+            <option value="General match">General match (&lt;36)</option>
+          </select>
+          <select id="resCategory"><option value="">All Categories</option></select>
+          <select id="resLevel"><option value="">All Levels</option></select>
+          <select id="resMinistry"><option value="">All Ministries</option></select>
+          <select id="resBenefitType">
+            <option value="">All Benefit Types</option>
+            <option value="scholarship">Scholarship / Fellowship</option>
+            <option value="subsidy_grant">Subsidy / Grant / DBT</option>
+            <option value="pension">Pension / Allowance</option>
+            <option value="loan">Loan / Credit</option>
+            <option value="insurance">Insurance / Health Cover</option>
+            <option value="housing">Housing / Shelter</option>
+            <option value="training_skill">Training / Skill / Employment</option>
+          </select>
+        </div>
+        <label style="display:inline-flex;align-items:center;gap:8px;margin-top:8px;font-size:0.9rem;cursor:pointer;">
+          <input type="checkbox" id="resHasDocs" />
+          Only show schemes with published documents list
+        </label>
+      </div>
+
+      <!-- (b) Scheme list: ONE scheme per row, full available width -->
+      <div id="groupEligible" class="outcome-group">
+        <h3 class="group-heading eligible-heading">Eligible (Verified Rules)</h3>
+        <div id="listEligible" class="cards-stack"></div>
+      </div>
+
+      <div id="groupLikely" class="outcome-group">
+        <h3 class="group-heading eligible-heading">Likely Eligible (Auto-extracted rules, not yet verified)</h3>
+        <div id="listLikely" class="cards-stack"></div>
+      </div>
+
+      <div id="groupPossibly" class="outcome-group">
+        <h3 class="group-heading possibly-heading">Possibly Eligible</h3>
+        <div id="listPossibly" class="cards-stack"></div>
+      </div>
+
+      <div id="groupNot" class="outcome-group hidden">
+        <h3 class="group-heading not-heading">Not Eligible</h3>
+        <div id="listNot" class="cards-stack"></div>
+      </div>
+
+      <!-- (c) Eligibility check results summary moved BELOW scheme list -->
       <div class="card criteria-summary-card">
         <div class="criteria-head">
           <div>
             <h2>Eligibility Check Results</h2>
             <p class="section-note">Evaluated using your current in-tab answers (not saved to disk or server).</p>
-          </div>
-          <div class="criteria-actions">
-            <button type="button" id="editDetailsBtn" class="btn-secondary">Edit Details</button>
-            <button type="button" id="startOverBtn" class="btn-secondary">Start Over</button>
           </div>
         </div>
         <div id="submittedCriteriaChips" class="criteria-chips"></div>
@@ -66,34 +233,18 @@
       <div id="coverageBanner" class="coverage-banner hidden"></div>
       <div id="summaryStrip" class="summary-strip"></div>
 
-      <div class="outcome-tabs" role="tablist">
-        <button type="button" class="tab-btn active" data-view="actionable">Eligible &amp; Possibly Eligible</button>
-        <button type="button" class="tab-btn" data-view="eligible">Eligible (<span id="cntEligible">0</span>)</button>
-        <button type="button" class="tab-btn" data-view="possibly_eligible">Possibly Eligible (<span id="cntPossibly">0</span>)</button>
-        <button type="button" class="tab-btn" data-view="not_eligible">Not Eligible (<span id="cntNot">0</span>)</button>
-      </div>
-
-      <div id="groupEligible" class="outcome-group">
-        <h3 class="group-heading eligible-heading">Eligible</h3>
-        <div id="listEligible" class="cards-grid"></div>
-      </div>
-
-      <div id="groupPossibly" class="outcome-group">
-        <h3 class="group-heading possibly-heading">Possibly Eligible</h3>
-        <div id="listPossibly" class="cards-grid"></div>
-      </div>
-
-      <div id="groupNot" class="outcome-group hidden">
-        <h3 class="group-heading not-heading">Not Eligible</h3>
-        <div id="listNot" class="cards-grid"></div>
+      <!-- (d) Action buttons at the very bottom: Edit details (green) and Start over (red) -->
+      <div class="bottom-actions-bar">
+        <button type="button" id="editDetailsBtn" class="btn-forward">Edit details</button>
+        <button type="button" id="startOverBtn" class="btn-back">Start over</button>
       </div>
     </section>
 
-    <!-- SCREEN 2: DEDICATED REQUIRED & SUPPORTING DOCUMENTS -->
+    <!-- SCREEN 2: SUPPORTING & REQUIRED DOCUMENTS -->
     <section id="viewDocuments" class="docs-area hidden" aria-live="polite">
       <div class="docs-nav-bar">
-        <button type="button" id="backToResultsBtn" class="btn-secondary">&larr; Back to Results</button>
-        <button type="button" id="docsHomeBtn" class="btn-secondary">Check Another Profile / Home</button>
+        <button type="button" id="backToResultsBtn" class="btn-back">&larr; Back to Results</button>
+        <button type="button" id="docsHomeBtn" class="btn-back">Check Another Profile / Home</button>
       </div>
 
       <div id="docLoading" class="card hidden">Loading scheme document information...</div>
@@ -109,8 +260,6 @@
           <div id="docLinksRow" class="doc-links-row"></div>
         </div>
 
-        <div id="docGapBanner" class="gap-banner"></div>
-
         <div class="card doc-list-card">
           <h3>Required &amp; Supporting Documents</h3>
           <div id="docItemsContainer"></div>
@@ -120,10 +269,114 @@
           <h3>Attached Guideline / Source Excerpts</h3>
           <div id="sourceDocsContainer"></div>
         </div>
+
+        <div class="bottom-actions-bar">
+          <button type="button" id="openDocChecklistBtn" class="btn-forward">Checklist</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 3: BROWSE ALL SCHEMES CATALOG -->
+    <section id="viewCatalog" class="catalog-area hidden" aria-live="polite">
+      <div class="card">
+        <div class="criteria-head">
+          <div>
+            <h2>Browse All Government Schemes</h2>
+            <p class="section-note" id="catalogStatsNote">Search and filter across collected myScheme records (20 per page).</p>
+          </div>
+          <button type="button" id="catalogResetBtn" class="btn-back">Reset Filters</button>
+        </div>
+
+        <div class="catalog-filters">
+          <input type="search" id="catSearch" placeholder="Search scheme name, eligibility, ministry, tags..." />
+          <select id="catState"><option value="">All States / UTs</option></select>
+          <select id="catCategory"><option value="">All Categories</option></select>
+          <select id="catLevel"><option value="">All Levels</option></select>
+          <select id="catMinistry"><option value="">All Ministries</option></select>
+        </div>
+
+        <details class="docs-filter-box" id="catDocsBox">
+          <summary>What documents do I have? (Optional approximate guide)</summary>
+          <p class="section-note" style="margin-top:6px;">
+            Tick documents you hold to show schemes whose tagged documents are all covered. Tags are approximate—always verify on the official page.
+          </p>
+          <div id="catDocsChecklist" class="docs-checklist"></div>
+        </details>
+      </div>
+
+      <div class="catalog-legend" aria-label="Government level color legend">
+        <span class="legend-item"><span class="legend-swatch state-swatch"></span>State Government</span>
+        <span class="legend-item"><span class="legend-swatch central-swatch"></span>Central Government</span>
+      </div>
+
+      <div id="catalogStatusBar" class="summary-strip"></div>
+      <div id="catalogList" class="cards-grid"></div>
+
+      <div id="catalogPagination" class="pagination-bar hidden">
+        <button type="button" id="catPrevBtn" class="btn-back">&larr; Previous</button>
+        <span id="catPageInfo" class="page-info"></span>
+        <button type="button" id="catNextBtn" class="btn-forward">Next &rarr;</button>
+      </div>
+    </section>
+
+    <!-- SCREEN 4: CATALOG SCHEME DETAIL -->
+    <section id="viewCatalogDetail" class="docs-area hidden" aria-live="polite">
+      <div class="docs-nav-bar">
+        <button type="button" id="backToCatalogBtn" class="btn-back">&larr; Back to Scheme Catalog</button>
+      </div>
+
+      <div id="catDetailLoading" class="card hidden">Loading scheme details...</div>
+      <div id="catDetailError" class="error-banner hidden" role="alert"></div>
+
+      <div id="catDetailContent" class="hidden">
+        <div class="card doc-header-card">
+          <div class="card-header">
+            <h2 id="catDetailName">Scheme Name</h2>
+            <div id="catDetailBadges" class="badges"></div>
+          </div>
+          <p id="catDetailBrief" class="scheme-summary"></p>
+          <div id="catDetailMeta" class="doc-meta-grid"></div>
+          <div id="catDetailLinks" class="doc-links-row"></div>
+        </div>
+
+        <div class="disclaimer-banner">
+          Always confirm eligibility and documents on the official myScheme page before applying.
+        </div>
+
+        <div class="card doc-list-card">
+          <h3>Eligibility Criteria</h3>
+          <div id="catDetailEligibility" class="pre-text"></div>
+        </div>
+
+        <div id="catDetailExclusionsCard" class="card doc-list-card hidden">
+          <h3>Exclusions</h3>
+          <div id="catDetailExclusions" class="pre-text"></div>
+        </div>
+
+        <div class="card doc-list-card">
+          <h3>Documents Required</h3>
+          <div id="catDetailDocTags" class="criteria-chips" style="margin-bottom:10px;"></div>
+          <div id="catDetailDocuments" class="pre-text"></div>
+        </div>
+
+        <div class="bottom-actions-bar">
+          <button type="button" id="openCatChecklistBtn" class="btn-forward">Checklist</button>
+          <button type="button" id="backToPrevBottomBtn" class="btn-back">&larr; Previous page</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 5: MINIMAL CHECKLIST SCREEN (ONLY document names + checkboxes + red back button) -->
+    <section id="viewChecklist" class="checklist-screen hidden" aria-live="polite">
+      <h2 id="checklistTitle" class="checklist-title">Checklist</h2>
+      <ul id="checklistItems" class="checklist-list"></ul>
+      <div>
+        <button type="button" id="checklistBackBtn" class="btn-back">Go back to the previous page</button>
       </div>
     </section>
   </main>
 
-  <script src="/static/app.js"></script>
+  <script src="/static/app.js?v=5"></script>
+  <script src="/static/features.js?v=1"></script>
 </body>
 </html>

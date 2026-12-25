@@ -1,0 +1,6 @@
+frozen_at=2026-12-22T18:50:56.093035+00:00
+prompt=prompts/extract_v3.md
+prompt_sha256=b2fa856776f3fc321e4465ce681d169c8f55dc9a815cfb724c86c15a6fd9abbf
+validator_sha256=d3c0747549a943c1c754ff44f71e38e639eae625a73227a460891366f8cffdc2
+model_a=gemini-3.5-flash-lite
+model_b=gemini-3.1-flash-lite

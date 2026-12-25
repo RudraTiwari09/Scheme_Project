@@ -57,30 +57,6 @@ PILOT_RULE_SETS: dict[int, dict] = {
                     "This JSY institutional delivery benefit tier applies only to Low Performing States (LPS).",
                     "Confirm whether your state is classified as a Low Performing State (LPS) under JSY.",
                 ),
-                {
-                    "any_of": [
-                        _leaf(
-                            "R3a",
-                            "evaluable",
-                            "delivery_preference",
-                            "==",
-                            "government_facility",
-                            "for delivery in government / private accredited health facilities.",
-                            "Delivery must take place in a government or private accredited health facility.",
-                            "Confirm whether delivery is at a government health facility or private accredited facility.",
-                        ),
-                        _leaf(
-                            "R3b",
-                            "evaluable",
-                            "delivery_preference",
-                            "==",
-                            "private_accredited_facility",
-                            "for delivery in government / private accredited health facilities.",
-                            "Delivery must take place in a government or private accredited health facility.",
-                            "Confirm whether delivery is at a government health facility or private accredited facility.",
-                        ),
-                    ]
-                },
             ],
             "any_of": [],
             "none_of": [],
@@ -134,30 +110,6 @@ PILOT_RULE_SETS: dict[int, dict] = {
                         ),
                     ]
                 },
-                {
-                    "any_of": [
-                        _leaf(
-                            "R4a",
-                            "evaluable",
-                            "delivery_preference",
-                            "==",
-                            "government_facility",
-                            "for delivery in government / private accredited health facilities.",
-                            "Delivery must take place in a government or private accredited health facility.",
-                            "Confirm whether delivery is at a government or private accredited health facility.",
-                        ),
-                        _leaf(
-                            "R4b",
-                            "evaluable",
-                            "delivery_preference",
-                            "==",
-                            "private_accredited_facility",
-                            "for delivery in government / private accredited health facilities.",
-                            "Delivery must take place in a government or private accredited health facility.",
-                            "Confirm whether delivery is at a government or private accredited health facility.",
-                        ),
-                    ]
-                },
             ],
             "any_of": [],
             "none_of": [],
@@ -186,16 +138,6 @@ PILOT_RULE_SETS: dict[int, dict] = {
                     "Available only to BPL women (regardless of age and number of children)",
                     "JSY home delivery assistance is available only to women from Below Poverty Line (BPL) households.",
                     "Confirm whether your household holds BPL status.",
-                ),
-                _leaf(
-                    "R3",
-                    "evaluable",
-                    "delivery_preference",
-                    "==",
-                    "home",
-                    "who prefer to deliver at home.",
-                    "This JSY benefit covers home deliveries only (use institutional delivery JSY otherwise).",
-                    "Confirm whether childbirth delivery is planned at home.",
                 ),
                 _leaf(
                     "R4",

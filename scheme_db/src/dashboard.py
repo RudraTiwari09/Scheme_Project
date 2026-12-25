@@ -296,39 +296,53 @@ init();
 
 
 def query_summary(conn: sqlite3.Connection) -> dict:
-    total = conn.execute("SELECT COUNT(*) FROM schemes").fetchone()[0]
+    total = conn.execute(
+        "SELECT COUNT(*) FROM myscheme_schemes WHERE source = 'myscheme_api'"
+    ).fetchone()[0]
     by_level = {
         (row["level"] or "Unspecified"): row["cnt"]
-        for row in conn.execute("SELECT level, COUNT(*) AS cnt FROM schemes GROUP BY level").fetchall()
+        for row in conn.execute(
+            "SELECT level, COUNT(*) AS cnt FROM myscheme_schemes WHERE source = 'myscheme_api' GROUP BY level"
+        ).fetchall()
     }
     with_elig = conn.execute(
-        "SELECT COUNT(*) FROM schemes WHERE eligibility IS NOT NULL AND TRIM(eligibility) != ''"
+        "SELECT COUNT(*) FROM myscheme_schemes WHERE source = 'myscheme_api' AND TRIM(eligibility) != ''"
     ).fetchone()[0]
-    with_ben = conn.execute(
-        "SELECT COUNT(*) FROM schemes WHERE benefits IS NOT NULL AND TRIM(benefits) != ''"
+    with_docs = conn.execute(
+        "SELECT COUNT(*) FROM myscheme_schemes WHERE source = 'myscheme_api' AND TRIM(documents_text) != ''"
     ).fetchone()[0]
     sources = [
-        dict(row)
-        for row in conn.execute(
-            """
-            SELECT s.*, COUNT(sc.id) AS rows_stored
-            FROM sources s
-            LEFT JOIN schemes sc ON sc.source_id = s.id
-            GROUP BY s.id
-            ORDER BY s.id
-            """
+        {
+            "name": "myscheme_api",
+            "rows_stored": total,
+        }
+    ]
+    levels = [
+        r[0]
+        for r in conn.execute(
+            "SELECT DISTINCT level FROM myscheme_schemes WHERE source = 'myscheme_api' AND level IS NOT NULL AND level != '' ORDER BY level"
         ).fetchall()
     ]
-    levels = [r[0] for r in conn.execute("SELECT DISTINCT level FROM schemes WHERE level IS NOT NULL ORDER BY level").fetchall()]
-    states = [r[0] for r in conn.execute("SELECT DISTINCT state FROM schemes WHERE state IS NOT NULL ORDER BY state").fetchall()]
-    categories = [r[0] for r in conn.execute("SELECT DISTINCT category FROM schemes WHERE category IS NOT NULL ORDER BY category").fetchall()]
+    states_set: set[str] = set()
+    cats_set: set[str] = set()
+    for r in conn.execute(
+        "SELECT states, categories FROM myscheme_schemes WHERE source = 'myscheme_api'"
+    ).fetchall():
+        for st in json.loads(r[0] or "[]"):
+            if st and st.upper() != "ALL":
+                states_set.add(st)
+        cats_set.update(json.loads(r[1] or "[]"))
     return {
         "total_schemes": total,
         "by_level": by_level,
         "with_eligibility": with_elig,
-        "with_benefits": with_ben,
+        "with_benefits": with_docs,
         "sources": sources,
-        "facets": {"levels": levels, "states": states, "categories": categories},
+        "facets": {
+            "levels": levels,
+            "states": sorted(states_set),
+            "categories": sorted(cats_set),
+        },
     }
 
 
@@ -337,44 +351,41 @@ def query_schemes(conn: sqlite3.Connection, params: dict[str, list[str]]) -> dic
     level = (params.get("level") or [""])[0].strip()
     state = (params.get("state") or [""])[0].strip()
     category = (params.get("category") or [""])[0].strip()
-    source = (params.get("source") or [""])[0].strip()
     has_elig = (params.get("has_elig") or ["0"])[0] == "1"
     limit = min(100, max(1, int((params.get("limit") or ["25"])[0])))
     offset = max(0, int((params.get("offset") or ["0"])[0]))
 
-    where = []
+    where = ["s.source = 'myscheme_api'"]
     args: list = []
-    join_fts = ""
     if q:
         tokens = [t for t in q.replace('"', "").split() if t]
         if tokens:
             fts_query = " ".join(f'"{t}"*' for t in tokens)
-            join_fts = "JOIN schemes_fts ON schemes_fts.rowid = s.id"
-            where.append("schemes_fts MATCH ?")
+            where.append(
+                "s.slug IN (SELECT slug FROM myscheme_schemes_fts WHERE myscheme_schemes_fts MATCH ?)"
+            )
             args.append(fts_query)
     if level:
         where.append("s.level = ?")
         args.append(level)
     if state:
-        where.append("s.state = ?")
-        args.append(state)
+        where.append("(s.states LIKE ? OR s.states LIKE '%\"ALL\"%' OR LOWER(COALESCE(s.level, '')) = 'central')")
+        args.append(f'%"{state}"%')
     if category:
-        where.append("s.category = ?")
-        args.append(category)
-    if source:
-        where.append("src.name = ?")
-        args.append(source)
+        where.append("s.categories LIKE ?")
+        args.append(f'%"{category}"%')
     if has_elig:
-        where.append("s.eligibility IS NOT NULL AND TRIM(s.eligibility) != ''")
+        where.append("TRIM(s.eligibility) != ''")
 
-    where_sql = ("WHERE " + " AND ".join(where)) if where else ""
-    base_from = f"FROM schemes s JOIN sources src ON src.id = s.source_id {join_fts} {where_sql}"
+    where_sql = "WHERE " + " AND ".join(where)
+    base_from = f"FROM myscheme_schemes s {where_sql}"
 
     total = conn.execute(f"SELECT COUNT(*) {base_from}", args).fetchone()[0]
     rows = conn.execute(
         f"""
-        SELECT s.id, s.name, s.level, s.state, s.ministry_department, s.category,
-               s.eligibility, s.source_key, src.name AS source_name
+        SELECT s.id, s.slug AS source_key, s.name, s.level, s.states_text AS state,
+               COALESCE(s.ministry, s.department) AS ministry_department,
+               s.categories_text AS category, s.eligibility, s.source AS source_name
         {base_from}
         ORDER BY s.id
         LIMIT ? OFFSET ?
@@ -387,10 +398,11 @@ def query_schemes(conn: sqlite3.Connection, params: dict[str, list[str]]) -> dic
 def query_scheme_detail(conn: sqlite3.Connection, scheme_id: int) -> dict | None:
     row = conn.execute(
         """
-        SELECT s.*, src.name AS source_name
-        FROM schemes s
-        JOIN sources src ON src.id = s.source_id
-        WHERE s.id = ?
+        SELECT s.*, s.source AS source_name, s.states_text AS state,
+               COALESCE(s.ministry, s.department) AS ministry_department,
+               s.categories_text AS category
+        FROM myscheme_schemes s
+        WHERE s.id = ? AND s.source = 'myscheme_api'
         """,
         (scheme_id,),
     ).fetchone()

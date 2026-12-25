@@ -2,6 +2,15 @@
 .env
 scheme_db/.env
 
+# OS & backup files
+.DS_Store
+*.db.bak
+*.db.*_bak
+*.db-shm
+*.db-wal
+scheme_db/data/*.bak
+data/warning_reports.jsonl
+
 # Hand-pasted template
 scheme_db/import/raw_pastes.txt
 import/raw_pastes.txt
@@ -12,3 +21,23 @@ __pycache__/
 .pytest_cache/
 .venv/
 scheme_db/.venv/
+schemes_documents.jsonl
+schemes_*.jsonl
+schemes_*.json
+schemes_*.csv
+schemes_full.json
+failed_documents.txt
+failed_slugs.txt
+scheme.db.bak
+*.db.bak
+scheme_db/data/catalog.db
+scheme_db/data/catalog.db-*
+
+# Structured eligibility extraction artifacts (contain copied scheme text)
+gold/
+eval/
+review_exports/
+extracted_rules*
+models/
+gold_ml/
+eval_ml/

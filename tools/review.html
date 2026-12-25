@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Gold Labelling &amp; Rule Review (Local Only)</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: #0f172a; color: #e2e8f0; margin: 0; padding: 20px; line-height: 1.5; }
+    .bar { display: flex; gap: 10px; align-items: center; margin-bottom: 14px; flex-wrap: wrap; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 16px; margin-bottom: 14px; }
+    button, select, input, textarea { background: #0b1220; color: #e2e8f0; border: 1px solid #475569; border-radius: 6px; padding: 6px 10px; font-size: 13px; }
+    button.primary { background: #facc15; color: #0f172a; border-color: #facc15; font-weight: 700; cursor: pointer; }
+    button { cursor: pointer; }
+    pre { white-space: pre-wrap; background: #0b1220; padding: 10px; border-radius: 6px; border: 1px solid #334155; }
+    .cond-row { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0; align-items: center; background: #0b1220; padding: 8px; border-radius: 6px; border: 1px solid #334155; }
+    .track-box { border: 1px dashed #64748b; padding: 10px; border-radius: 8px; margin: 8px 0; }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <strong>Local Labelling &amp; Review Tool (Stage 3 Blind Dropdowns)</strong>
+    <select id="mode"><option value="gold">Gold (blind)</option><option value="review">Review extracted rules</option></select>
+    <select id="split"><option value="dev">dev (18)</option><option value="test">test (42)</option></select>
+    <button id="loadBtn" class="primary">Load Queue</button>
+    <span id="status"></span>
+  </div>
+  <div id="main" class="card">Click "Load Queue" to begin.</div>
+
+  <script>
+    let varsMeta = null;
+    let queue = [];
+    let idx = 0;
+    let draft = { common: [], tracks: [], exclusions: [], open_items: [] };
+
+    async function init() {
+      varsMeta = await (await fetch('/api/variables')).json();
+    }
+    init();
+
+    document.getElementById('loadBtn').onclick = async () => {
+      const mode = document.getElementById('mode').value;
+      const split = document.getElementById('split').value;
+      const data = await (await fetch(`/api/queue?mode=${mode}&split=${split}`)).json();
+      queue = data.items || [];
+      idx = 0;
+      resetDraft();
+      render();
+    };
+
+    function resetDraft() {
+      draft = { common: [], tracks: [], exclusions: [], open_items: [] };
+    }
+
+    function varOptionsHtml(sel) {
+      return (varsMeta?.variables || []).map(v => `<option value="${v.name}" ${v.name===sel?'selected':''}>${v.name} (${v.type})</option>`).join('');
+    }
+    function opOptionsHtml(vname, sel) {
+      const v = (varsMeta?.variables || []).find(x => x.name === vname) || { type: 'num' };
+      const ops = (varsMeta?.allowed_ops?.[v.type]) || ['eq'];
+      return ops.map(o => `<option value="${o}" ${o===sel?'selected':''}>${o}</option>`).join('');
+    }
+
+    function makeCondRow(list, ci, isExcl) {
+      const c = list[ci];
+      const div = document.createElement('div');
+      div.className = 'cond-row';
+      div.innerHTML = `
+        <select class="c-var">${varOptionsHtml(c.var)}</select>
+        <select class="c-op">${opOptionsHtml(c.var, c.op)}</select>
+        <input class="c-val" type="text" placeholder="value (e.g. 18 or SC,ST)" value="${c.value ?? ''}" style="min-width:140px;" />
+        <select class="c-subj">
+          <option value="applicant" ${c.subject==='applicant'?'selected':''}>Subject: applicant</option>
+          <option value="family_member" ${c.subject==='family_member'?'selected':''}>Subject: family member</option>
+        </select>
+        <input class="c-grp" type="text" placeholder="${isExcl?'and_group (opt)':'or_group (opt)'}" value="${c.group_id || ''}" style="width:110px;" />
+        <button type="button" class="c-del">✕</button>
+      `;
+      div.querySelector('.c-var').onchange = (e) => { c.var = e.target.value; div.querySelector('.c-op').innerHTML = opOptionsHtml(c.var, c.op); c.op = div.querySelector('.c-op').value; };
+      div.querySelector('.c-op').onchange = (e) => { c.op = e.target.value; };
+      div.querySelector('.c-val').oninput = (e) => { c.value = e.target.value; };
+      div.querySelector('.c-subj').onchange = (e) => { c.subject = e.target.value; };
+      div.querySelector('.c-grp').oninput = (e) => { c.group_id = e.target.value.trim(); };
+      div.querySelector('.c-del').onclick = () => { list.splice(ci, 1); render(); };
+      return div;
+    }
+
+    function addEmptyCond(list) {
+      const firstVar = varsMeta?.variables?.[0]?.name || 'age';
+      const firstOp = (varsMeta?.allowed_ops?.num || ['gte'])[0];
+      list.push({ var: firstVar, op: firstOp, value: '', subject: 'applicant', group_id: '' });
+      render();
+    }
+
+    function render() {
+      const el = document.getElementById('main');
+      const st = document.getElementById('status');
+      if (!queue.length) { el.innerHTML = 'No items in queue.'; st.textContent = ''; return; }
+      const item = queue[idx];
+      const mode = document.getElementById('mode').value;
+      st.textContent = `Item ${idx + 1} / ${queue.length} ${item.labelled ? '(already labelled)' : ''}`;
+
+      el.innerHTML = `
+        <h3>${item.name} (<code>${item.slug}</code>)</h3>
+        <h4>Eligibility</h4><pre>${item.eligibility || '(empty)'}</pre>
+        <h4>Exclusions</h4><pre>${item.exclusions || '(empty)'}</pre>
+        ${mode === 'review' ? `<h4>Extracted Rules (review mode only)</h4><pre>${item.rules_json || 'null'}</pre>` : ''}
+        <div class="bar">
+          <label>Applicant type:
+            <select id="applicantType">
+              <option value="individual">individual</option>
+              <option value="organisation">organisation</option>
+              <option value="both">both (mixed)</option>
+            </select>
+          </label>
+          <label><input type="checkbox" id="forFamily" /> This scheme is for a child or family member, not the user</label>
+          <label><input type="checkbox" id="noHard" /> No hard conditions</label>
+        </div>
+        <p style="font-size:12px;color:#94a3b8;margin:4px 0 10px;">
+          <strong>Accept:</strong> age range/limit, family income limit, gender, SC/ST/OBC/EWS/Minority, govt-employee exclusion, OR group (60+ or 40% disability).<br/>
+          <strong>Do NOT make a rule from:</strong> preference (&rarr; preferences), vague/no form field/BC-MBC-DNC-SBC-EBC/another-person attribute (&rarr; open item),
+          plain state residence / process / document / after-approval duty (&rarr; no rule). Orgs &rarr; <code>organisation</code>; mid-band classes &rarr; open item.
+        </p>
+        <div><strong>Common conditions (AND):</strong> <button type="button" id="addCommon">+ Add common rule</button><div id="commonBox"></div></div>
+        <div style="margin-top:10px;"><strong>Tracks (OR — alternative routes):</strong> <button type="button" id="addTrack">+ Add track</button><div id="tracksBox"></div></div>
+        <div style="margin-top:10px;"><strong>Exclusions (NOT):</strong> <button type="button" id="addExcl">+ Add exclusion</button><div id="exclBox"></div></div>
+        <div style="margin-top:10px;"><strong>Open items (one per line, uncheckable requirements):</strong>
+          <textarea id="openBox" rows="3" style="width:100%;" placeholder="Any condition our variables cannot express..."></textarea>
+        </div>
+        <div class="bar" style="margin-top:12px;">
+          <button id="prevBtn">Prev</button>
+          <button id="nextBtn">Next</button>
+          ${mode === 'gold'
+            ? '<button id="saveBtn" class="primary">Save Gold Label</button>'
+            : '<button id="approveBtn" class="primary">Approve (verified)</button><button id="rejectBtn">Reject</button>'}
+        </div>
+      `;
+
+      const commonBox = document.getElementById('commonBox');
+      draft.common.forEach((_, i) => commonBox.appendChild(makeCondRow(draft.common, i, false)));
+      const tracksBox = document.getElementById('tracksBox');
+      draft.tracks.forEach((tr, ti) => {
+        const tb = document.createElement('div');
+        tb.className = 'track-box';
+        tb.innerHTML = `<div class="bar"><input class="t-name" value="${tr.name}" placeholder="Track name (e.g. Polytechnic)" /><button type="button" class="t-add">+ Condition</button><button type="button" class="t-del">Remove Track</button></div>`;
+        tb.querySelector('.t-name').oninput = (e) => { tr.name = e.target.value; };
+        tb.querySelector('.t-add').onclick = () => addEmptyCond(tr.conditions);
+        tb.querySelector('.t-del').onclick = () => { draft.tracks.splice(ti, 1); render(); };
+        tr.conditions.forEach((_, ci) => tb.appendChild(makeCondRow(tr.conditions, ci, false)));
+        tracksBox.appendChild(tb);
+      });
+      const exclBox = document.getElementById('exclBox');
+      draft.exclusions.forEach((_, i) => exclBox.appendChild(makeCondRow(draft.exclusions, i, true)));
+
+      document.getElementById('addCommon').onclick = () => addEmptyCond(draft.common);
+      document.getElementById('addTrack').onclick = () => { draft.tracks.push({ name: `Track ${draft.tracks.length + 1}`, conditions: [] }); render(); };
+      document.getElementById('addExcl').onclick = () => addEmptyCond(draft.exclusions);
+      document.getElementById('prevBtn').onclick = () => { idx = Math.max(0, idx - 1); resetDraft(); render(); };
+      document.getElementById('nextBtn').onclick = () => { idx = Math.min(queue.length - 1, idx + 1); resetDraft(); render(); };
+
+      const saveBtn = document.getElementById('saveBtn');
+      if (saveBtn) saveBtn.onclick = async () => {
+        const applicantType = document.getElementById('applicantType').value;
+        const noHard = document.getElementById('noHard').checked;
+        const forFamily = document.getElementById('forFamily').checked;
+        const openLines = document.getElementById('openBox').value.split('\n').map(s => s.trim()).filter(Boolean);
+        const totalRules = draft.common.length + draft.exclusions.length + draft.tracks.reduce((a, t) => a + t.conditions.length, 0);
+        if (!noHard && applicantType !== 'organisation' && totalRules === 0) {
+          alert('Add at least one rule using the dropdowns, choose "organisation", or tick "No hard conditions".');
+          return;
+        }
+        const rules = {
+          version: 3,
+          applicant_type: applicantType,
+          for_family_member: forFamily,
+          include: draft.common,
+          common: draft.common,
+          tracks: draft.tracks,
+          exclude: draft.exclusions,
+          exclusions: draft.exclusions,
+          open_items: openLines.map(s => ({ sentence: s, reason: 'human_open_item' })),
+          preferences: [],
+        };
+        const resp = await fetch('/api/gold', {
+          method: 'POST', headers: {'Content-Type':'application/json'},
+          body: JSON.stringify({ slug: item.slug, applicant_type: applicantType, no_hard_conditions: noHard, for_family_member: forFamily, rules })
+        });
+        if (!resp.ok) { const err = await resp.json(); alert(err.error || 'Error saving'); return; }
+        item.labelled = true;
+        idx = Math.min(queue.length - 1, idx + 1);
+        resetDraft();
+        render();
+      };
+    }
+  </script>
+</body>
+</html>

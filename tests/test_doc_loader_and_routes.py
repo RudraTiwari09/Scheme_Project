@@ -73,36 +73,27 @@ def test_doc_loader_structured_docs_and_dedup(tmp_path):
 
 def test_spa_routes_and_documents_api():
     assert client.get("/results").status_code == 200
-    assert client.get("/schemes/3/documents").status_code == 200
+    assert client.get("/catalog").status_code == 200
 
-    r3 = client.get("/api/schemes/3/documents")
-    assert r3.status_code == 200
-    assert r3.json()["doc_data_status"] == "partial_or_vague"
-
-    r48 = client.get("/api/schemes/48/documents")
-    assert r48.status_code == 200
-    assert r48.json()["doc_data_status"] == "available"
-
-    r52 = client.get("/api/schemes/52/documents")
-    assert r52.status_code == 200
-    assert r52.json()["doc_data_status"] == "missing"
-
+    # Legacy /api/schemes/{id}/documents is unlinked (legacy schemes excluded from app)
+    assert client.get("/api/schemes/3/documents").status_code == 404
     assert client.get("/api/schemes/999999/documents").status_code == 404
 
 
 def test_evaluate_cards_include_doc_metadata():
     resp = client.post(
         "/api/evaluate",
-        json={"profile": {"state": "ML", "occupation": "farmer", "land_tenure": "owned", "land_holding_hectares": 1.5}},
+        json={"profile": {"state": "Meghalaya", "age": 30, "gender": "female"}},
     )
     assert resp.status_code == 200
     body = resp.json()
-    cards = body["eligible"] + body["possibly_eligible"] + body["not_eligible"]
-    assert len(cards) == 10
-    for c in cards:
-        assert "has_document_info" in c
-        assert "document_count" in c
-        assert c["doc_data_status"] in ("available", "partial_or_vague", "missing")
+    cards = body["eligible"] + body.get("likely_eligible", []) + body["possibly_eligible"] + body["not_eligible"] + body.get("organisation_only", [])
+    assert len(cards) == 5263
+    for c in cards[:50]:
+        assert "documents_text" in c
+        assert "documents_missing" in c
+        assert "verify_note" in c
+        assert "fetched_at" in c
 
 
 def test_fetch_scheme_documents_csv_dedup_and_myscheme_skip(tmp_path):

@@ -4,23 +4,23 @@
     {
       "case_id": "s48_clear_eligible_govt",
       "scheme_id": 48,
-      "profile": {"state": "UP", "gender": "female", "jsy_state_tier": "LPS", "delivery_preference": "government_facility"},
+      "profile": {"state": "UP", "gender": "female", "jsy_state_tier": "LPS"},
       "expected_status": "eligible",
-      "expected_reason_substring": "government_facility",
-      "guideline_rationale": "JSY LPS institutional delivery applies to all women delivering in a government facility."
+      "expected_reason_substring": "jsy_state_tier == LPS",
+      "guideline_rationale": "JSY LPS institutional delivery applies to all women in an LPS state."
     },
     {
       "case_id": "s48_any_of_private_accredited",
       "scheme_id": 48,
-      "profile": {"state": "UP", "gender": "female", "jsy_state_tier": "LPS", "delivery_preference": "private_accredited_facility"},
+      "profile": {"state": "UP", "gender": "female", "jsy_state_tier": "LPS"},
       "expected_status": "eligible",
-      "expected_reason_substring": "private_accredited_facility",
-      "guideline_rationale": "Single-branch any_of pass for delivery in a private accredited health facility."
+      "expected_reason_substring": "gender == female",
+      "guideline_rationale": "JSY LPS applies to eligible women in an LPS state."
     },
     {
       "case_id": "s48_not_eligible_male",
       "scheme_id": 48,
-      "profile": {"state": "UP", "gender": "male", "jsy_state_tier": "LPS", "delivery_preference": "government_facility"},
+      "profile": {"state": "UP", "gender": "male", "jsy_state_tier": "LPS"},
       "expected_status": "not_eligible",
       "expected_reason_substring": "only for women",
       "guideline_rationale": "Core gender mismatch: JSY is available only to women."
@@ -28,7 +28,7 @@
     {
       "case_id": "s48_not_eligible_hps_tier",
       "scheme_id": 48,
-      "profile": {"state": "MH", "gender": "female", "jsy_state_tier": "HPS", "delivery_preference": "government_facility"},
+      "profile": {"state": "MH", "gender": "female", "jsy_state_tier": "HPS"},
       "expected_status": "not_eligible",
       "expected_reason_substring": "Low Performing States (LPS)",
       "guideline_rationale": "LPS institutional delivery row does not apply to HPS states."
@@ -36,7 +36,7 @@
     {
       "case_id": "s48_prefer_not_to_say_tier",
       "scheme_id": 48,
-      "profile": {"state": "ML", "gender": "female", "jsy_state_tier": "prefer_not_to_say", "delivery_preference": "government_facility"},
+      "profile": {"state": "ML", "gender": "female", "jsy_state_tier": "prefer_not_to_say"},
       "expected_status": "possibly_eligible",
       "expected_reason_substring": "Low Performing State (LPS)",
       "guideline_rationale": "prefer_not_to_say on jsy_state_tier yields UNKNOWN -> possibly_eligible."
@@ -45,7 +45,7 @@
     {
       "case_id": "s49_any_of_bpl_only_general",
       "scheme_id": 49,
-      "profile": {"state": "MH", "gender": "female", "jsy_state_tier": "HPS", "is_bpl": true, "social_category": "General", "delivery_preference": "government_facility"},
+      "profile": {"state": "MH", "gender": "female", "jsy_state_tier": "HPS", "is_bpl": true, "social_category": "General"},
       "expected_status": "eligible",
       "expected_reason_substring": "is_bpl == True",
       "guideline_rationale": "Single-branch any_of pass via BPL status even for General category in HPS."
@@ -53,7 +53,7 @@
     {
       "case_id": "s49_any_of_sc_non_bpl",
       "scheme_id": 49,
-      "profile": {"state": "MH", "gender": "female", "jsy_state_tier": "HPS", "is_bpl": false, "social_category": "SC", "delivery_preference": "private_accredited_facility"},
+      "profile": {"state": "MH", "gender": "female", "jsy_state_tier": "HPS", "is_bpl": false, "social_category": "SC"},
       "expected_status": "eligible",
       "expected_reason_substring": "social_category in ['SC', 'ST']",
       "guideline_rationale": "Single-branch any_of pass via SC social_category even when is_bpl is false."
@@ -61,7 +61,7 @@
     {
       "case_id": "s49_not_eligible_apl_general",
       "scheme_id": 49,
-      "profile": {"state": "MH", "gender": "female", "jsy_state_tier": "HPS", "is_bpl": false, "social_category": "General", "delivery_preference": "government_facility"},
+      "profile": {"state": "MH", "gender": "female", "jsy_state_tier": "HPS", "is_bpl": false, "social_category": "General"},
       "expected_status": "not_eligible",
       "expected_reason_substring": "requires BPL, SC, or ST status",
       "guideline_rationale": "Both any_of branches (BPL and SC/ST) fail -> not_eligible."
@@ -69,15 +69,15 @@
     {
       "case_id": "s49_not_eligible_home_delivery",
       "scheme_id": 49,
-      "profile": {"state": "MH", "gender": "female", "jsy_state_tier": "HPS", "is_bpl": true, "social_category": "ST", "delivery_preference": "home"},
-      "expected_status": "not_eligible",
-      "expected_reason_substring": "government or private accredited health facility",
-      "guideline_rationale": "Institutional delivery scheme rejects home delivery."
+      "profile": {"state": "MH", "gender": "female", "jsy_state_tier": "HPS", "is_bpl": true, "social_category": "ST"},
+      "expected_status": "eligible",
+      "expected_reason_substring": "is_bpl == True",
+      "guideline_rationale": "Delivery setting condition removed; BPL/SC/ST HPS woman evaluates eligible."
     },
     {
       "case_id": "s49_prefer_not_to_say_bpl_with_failed_cat",
       "scheme_id": 49,
-      "profile": {"state": "MH", "gender": "female", "jsy_state_tier": "HPS", "is_bpl": "prefer_not_to_say", "social_category": "OBC", "delivery_preference": "government_facility"},
+      "profile": {"state": "MH", "gender": "female", "jsy_state_tier": "HPS", "is_bpl": "prefer_not_to_say", "social_category": "OBC"},
       "expected_status": "possibly_eligible",
       "expected_reason_substring": "BPL household or SC/ST",
       "guideline_rationale": "Kleene any_of(UNKNOWN, FAIL) -> UNKNOWN -> possibly_eligible."
@@ -86,15 +86,15 @@
     {
       "case_id": "s50_clear_eligible",
       "scheme_id": 50,
-      "profile": {"state": "UP", "gender": "female", "is_bpl": true, "delivery_preference": "home", "jsy_state_tier": "LPS"},
+      "profile": {"state": "UP", "gender": "female", "is_bpl": true, "jsy_state_tier": "LPS"},
       "expected_status": "eligible",
-      "expected_reason_substring": "delivery_preference == home",
-      "guideline_rationale": "BPL woman delivering at home in an LPS state is eligible."
+      "expected_reason_substring": "is_bpl == True",
+      "guideline_rationale": "BPL woman in an LPS state is eligible."
     },
     {
       "case_id": "s50_not_eligible_non_bpl",
       "scheme_id": 50,
-      "profile": {"state": "UP", "gender": "female", "is_bpl": false, "delivery_preference": "home", "jsy_state_tier": "LPS"},
+      "profile": {"state": "UP", "gender": "female", "is_bpl": false, "jsy_state_tier": "LPS"},
       "expected_status": "not_eligible",
       "expected_reason_substring": "Below Poverty Line (BPL)",
       "guideline_rationale": "JSY home delivery is restricted to BPL women."
@@ -102,15 +102,15 @@
     {
       "case_id": "s50_not_eligible_institutional",
       "scheme_id": 50,
-      "profile": {"state": "UP", "gender": "female", "is_bpl": true, "delivery_preference": "government_facility", "jsy_state_tier": "LPS"},
-      "expected_status": "not_eligible",
-      "expected_reason_substring": "home deliveries only",
-      "guideline_rationale": "Home delivery tier does not cover facility delivery."
+      "profile": {"state": "UP", "gender": "female", "is_bpl": true, "jsy_state_tier": "LPS"},
+      "expected_status": "eligible",
+      "expected_reason_substring": "jsy_state_tier == LPS",
+      "guideline_rationale": "Delivery setting condition removed; BPL woman in LPS state evaluates eligible."
     },
     {
       "case_id": "s50_not_eligible_male",
       "scheme_id": 50,
-      "profile": {"state": "UP", "gender": "male", "is_bpl": true, "delivery_preference": "home", "jsy_state_tier": "LPS"},
+      "profile": {"state": "UP", "gender": "male", "is_bpl": true, "jsy_state_tier": "LPS"},
       "expected_status": "not_eligible",
       "expected_reason_substring": "only for women",
       "guideline_rationale": "Core gender mismatch."
@@ -118,7 +118,7 @@
     {
       "case_id": "s50_prefer_not_to_say_bpl",
       "scheme_id": 50,
-      "profile": {"state": "UP", "gender": "female", "is_bpl": "prefer_not_to_say", "delivery_preference": "home", "jsy_state_tier": "LPS"},
+      "profile": {"state": "UP", "gender": "female", "is_bpl": "prefer_not_to_say", "jsy_state_tier": "LPS"},
       "expected_status": "possibly_eligible",
       "expected_reason_substring": "BPL status",
       "guideline_rationale": "prefer_not_to_say on BPL yields UNKNOWN -> possibly_eligible."

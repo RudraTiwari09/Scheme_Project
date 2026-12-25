@@ -18,6 +18,7 @@
       "tier": "core",
       "show_if": null,
       "allow_prefer_not_to_say": false,
+      "required": true,
       "help_text": "Select the Indian state or UT where you reside so state-specific schemes can be filtered.",
       "used_by_schemes": [3, 5, 12, 21, 22, 39, 41]
     },
@@ -30,6 +31,7 @@
       "tier": "core",
       "show_if": null,
       "allow_prefer_not_to_say": true,
+      "required": true,
       "help_text": "Enter your current age in whole years (collected in Stage 1 core profile for age-gated schemes).",
       "used_by_schemes": []
     },
@@ -46,6 +48,7 @@
       "tier": "core",
       "show_if": null,
       "allow_prefer_not_to_say": true,
+      "required": true,
       "help_text": "Select your gender as recorded on official identity documents.",
       "used_by_schemes": [48, 49, 50]
     },
@@ -123,23 +126,6 @@
       "show_if": {"field": "gender", "op": "==", "value": "female"},
       "allow_prefer_not_to_say": true,
       "help_text": "Janani Suraksha Yojana classifies states into Low Performing (LPS) or High Performing (HPS) groups; choose 'prefer_not_to_say' if unsure.",
-      "used_by_schemes": [48, 49, 50]
-    },
-    {
-      "name": "delivery_preference",
-      "label": "Planned or actual childbirth delivery setting",
-      "type": "enum",
-      "unit": null,
-      "allowed_values": [
-        {"value": "government_facility", "label": "Government health facility"},
-        {"value": "private_accredited_facility", "label": "Private accredited health facility"},
-        {"value": "home", "label": "Home delivery"},
-        {"value": "other", "label": "Other non-accredited facility"}
-      ],
-      "tier": "conditional",
-      "show_if": {"field": "gender", "op": "==", "value": "female"},
-      "allow_prefer_not_to_say": true,
-      "help_text": "Select whether delivery takes place at a government facility, private accredited facility, or at home.",
       "used_by_schemes": [48, 49, 50]
     },
     {

@@ -193,11 +193,7 @@ def _extract_doc_info_from_conn(conn: sqlite3.Connection, scheme_row: sqlite3.Ro
             "Check the official scheme notification, PDF guideline, or portal before applying."
         )
     elif doc_data_status == "partial_or_vague":
-        guideline_notice = (
-            "Only partial or vague application-mode text is available in the local database (no full "
-            "supporting-document checklist is stored). Verify exact required certificates and proofs "
-            "against the official scheme guideline or implementing office."
-        )
+        guideline_notice = ""
     elif not scheme_verified:
         guideline_notice = (
             "Listed documents come from unverified local records (verified=0). "

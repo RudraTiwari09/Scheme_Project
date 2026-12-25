@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>भाषा चुनें — सरकारी योजना पात्रता जांचकर्ता</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --panel-left: #0d1324;
+      --panel-right: #111936;
+      --border: #2a3454;
+      --text: #f1f5f9;
+      --accent: #facc15;
+      --accent-text: #0f172a;
+      --focus: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Nirmala UI', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.65;
+    }
+    .split {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 100vh;
+    }
+    .half {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 48px 32px;
+      text-align: center;
+      gap: 28px;
+    }
+    .half-left {
+      background: var(--panel-left);
+      border-right: 1px solid var(--border);
+    }
+    .half-right {
+      background: var(--panel-right);
+    }
+    h1 {
+      font-size: clamp(1.5rem, 2.8vw, 2.2rem);
+      font-weight: 600;
+      max-width: 18ch;
+      line-height: 1.5;
+    }
+    .choice-btn {
+      display: inline-block;
+      min-width: 220px;
+      padding: 18px 36px;
+      font-size: 1.25rem;
+      font-weight: 700;
+      border-radius: 12px;
+      border: 2px solid var(--accent);
+      background: var(--accent);
+      color: var(--accent-text);
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+    .choice-btn:hover {
+      opacity: 0.92;
+      transform: translateY(-2px);
+    }
+    .choice-btn:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 4px;
+    }
+    @media (max-width: 720px) {
+      .split {
+        grid-template-columns: 1fr;
+      }
+      .half-left {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="split">
+    <section class="half half-left">
+      <h1 id="leftHeading"></h1>
+      <a id="leftBtn" class="choice-btn" href="/en"></a>
+    </section>
+    <section class="half half-right">
+      <h1 id="rightHeading"></h1>
+      <a id="rightBtn" class="choice-btn" href="/hi"></a>
+    </section>
+  </main>
+
+  <script>
+    // Editable constants block (all 4 landing page strings)
+    const LANDING_STRINGS = {
+      leftHeading: "Would you like to continue in this language?",
+      leftButton: "English",
+      rightHeading: "क्या आप शुरू करना चाहेंगे?",
+      rightButton: "हिंदी में",
+    };
+
+    document.getElementById("leftHeading").textContent = LANDING_STRINGS.leftHeading;
+    document.getElementById("leftBtn").textContent = LANDING_STRINGS.leftButton;
+    document.getElementById("rightHeading").textContent = LANDING_STRINGS.rightHeading;
+    document.getElementById("rightBtn").textContent = LANDING_STRINGS.rightButton;
+
+    document.getElementById("leftBtn").addEventListener("click", () => {
+      try { sessionStorage.setItem("app_lang", "en"); } catch (_) {}
+    });
+    document.getElementById("rightBtn").addEventListener("click", () => {
+      try { sessionStorage.setItem("app_lang", "hi"); } catch (_) {}
+    });
+  </script>
+</body>
+</html>

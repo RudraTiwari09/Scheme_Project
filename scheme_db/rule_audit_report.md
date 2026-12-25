@@ -8,8 +8,6 @@ Human audit table for all 10 compiled pilot schemes (`rule_version = 1`, `is_ver
 |---|---|---|---|---|---|
 | `R1` | `all_of` | Available to all women regardless of age and number of children | `gender == "female"` | Requires gender == "female" | PASS (exact ==) |
 | `R2` | `all_of` | Low Performing States (LPS) | `jsy_state_tier == "LPS"` | Requires jsy_state_tier == "LPS" | PASS (exact ==) |
-| `R3a` | `all_of.any_of` | for delivery in government / private accredited health facilities. | `delivery_preference == "government_facility"` | Requires delivery_preference == "government_facility" | PASS (exact ==) |
-| `R3b` | `all_of.any_of` | for delivery in government / private accredited health facilities. | `delivery_preference == "private_accredited_facility"` | Requires delivery_preference == "private_accredited_facility" | PASS (exact ==) |
 
 ## Scheme 49: Janani Suraksha Yojana (JSY) - Financial Assistance for Institutional Delivery (High Performing States (HPS)) (Central / All India)
 
@@ -19,8 +17,6 @@ Human audit table for all 10 compiled pilot schemes (`rule_version = 1`, `is_ver
 | `R2` | `all_of` | High Performing States (HPS) | `jsy_state_tier == "HPS"` | Requires jsy_state_tier == "HPS" | PASS (exact ==) |
 | `R3a` | `all_of.any_of` | Available only to BPL/SC/ST women | `is_bpl == true` | Requires is_bpl == true | PASS (exact ==) |
 | `R3b` | `all_of.any_of` | Available only to BPL/SC/ST women | `social_category in ["SC", "ST"]` | Requires social_category in ["SC", "ST"] | PASS (exact in) |
-| `R4a` | `all_of.any_of` | for delivery in government / private accredited health facilities. | `delivery_preference == "government_facility"` | Requires delivery_preference == "government_facility" | PASS (exact ==) |
-| `R4b` | `all_of.any_of` | for delivery in government / private accredited health facilities. | `delivery_preference == "private_accredited_facility"` | Requires delivery_preference == "private_accredited_facility" | PASS (exact ==) |
 
 ## Scheme 50: Janani Suraksha Yojana (JSY) - Financial Assistance for Home Delivery (Low Performing States (LPS)) (Central / All India)
 
@@ -28,7 +24,6 @@ Human audit table for all 10 compiled pilot schemes (`rule_version = 1`, `is_ver
 |---|---|---|---|---|---|
 | `R1` | `all_of` | Available only to BPL women (regardless of age and number of children) | `gender == "female"` | Requires gender == "female" | PASS (exact ==) |
 | `R2` | `all_of` | Available only to BPL women (regardless of age and number of children) | `is_bpl == true` | Requires is_bpl == true | PASS (exact ==) |
-| `R3` | `all_of` | who prefer to deliver at home. | `delivery_preference == "home"` | Requires delivery_preference == "home" | PASS (exact ==) |
 | `R4` | `all_of` | Low Performing States (LPS) | `jsy_state_tier == "LPS"` | Requires jsy_state_tier == "LPS" | PASS (exact ==) |
 
 ## Scheme 3: Supply of Power Tillers Pumps etc (State / Meghalaya)

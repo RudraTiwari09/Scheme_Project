@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "variables": [
+    {"name": "age", "type": "num", "unit": "completed years", "allowed_values": null, "form_field": "age"},
+    {"name": "gender", "type": "enum", "unit": null, "allowed_values": ["male", "female", "transgender"], "form_field": "gender"},
+    {"name": "marital_status", "type": "enum", "unit": null, "allowed_values": ["unmarried", "married", "widowed", "divorced_separated"], "form_field": "marital_status"},
+    {"name": "annual_family_income", "type": "num", "unit": "INR/year", "allowed_values": null, "form_field": "annual_family_income"},
+    {"name": "annual_individual_income", "type": "num", "unit": "INR/year", "allowed_values": null, "form_field": "annual_individual_income"},
+    {"name": "category", "type": "set", "unit": null, "allowed_values": ["SC", "ST", "OBC", "General", "EWS", "Minority"], "form_field": "social_category+ews+minority"},
+    {"name": "has_disability", "type": "bool", "unit": null, "allowed_values": null, "form_field": "disability"},
+    {"name": "disability_percent", "type": "num", "unit": "percent", "allowed_values": null, "form_field": "disability_percent"},
+    {"name": "bpl_status", "type": "bool", "unit": null, "allowed_values": null, "form_field": "is_bpl"},
+    {"name": "area_type", "type": "enum", "unit": null, "allowed_values": ["rural", "urban"], "form_field": "residence_area"},
+    {"name": "occupation", "type": "enum", "unit": null, "allowed_values": ["farmer", "agricultural_labourer", "construction_or_unorganised_worker", "self_employed_or_entrepreneur", "private_employee", "government_employee", "student", "unemployed", "homemaker", "retired_or_pensioner", "artisan_or_craftsperson", "fisherman", "other"], "form_field": "occupation"},
+    {"name": "is_student", "type": "bool", "unit": null, "allowed_values": null, "form_field": "student_status"},
+    {"name": "current_education_level", "type": "ordinal", "unit": null, "allowed_values": ["class_1_8", "class_9_10", "class_11_12", "diploma_iti", "undergraduate", "postgraduate", "doctoral"], "form_field": "current_education_level"},
+    {"name": "highest_education_completed", "type": "ordinal", "unit": null, "allowed_values": ["none", "class_5", "class_8", "class_10", "class_12", "diploma_iti", "graduate", "postgraduate", "doctorate"], "form_field": "highest_education_completed"},
+    {"name": "land_hectares", "type": "num", "unit": "hectares", "allowed_values": null, "form_field": "land_hectares"},
+    {"name": "is_pregnant_or_lactating", "type": "bool", "unit": null, "allowed_values": null, "form_field": "is_pregnant_or_lactating"},
+    {"name": "number_of_children", "type": "num", "unit": "count", "allowed_values": null, "form_field": "number_of_children"},
+    {"name": "has_bank_account", "type": "bool", "unit": null, "allowed_values": null, "form_field": "has_bank_account"},
+    {"name": "ex_serviceman", "type": "bool", "unit": null, "allowed_values": null, "form_field": "ex_serviceman"},
+    {"name": "is_income_tax_payer", "type": "bool", "unit": null, "allowed_values": null, "form_field": "is_income_tax_payer"},
+    {"name": "years_of_residence_in_state", "type": "num", "unit": "years", "allowed_values": null, "form_field": "years_of_residence_in_state"},
+    {"name": "owns_pucca_house", "type": "bool", "unit": null, "allowed_values": null, "form_field": "owns_pucca_house"}
+  ],
+  "allowed_ops": {
+    "num": ["gte", "lte", "gt", "lt", "eq"],
+    "enum": ["eq", "neq", "in", "not_in"],
+    "ordinal": ["eq", "in", "gte", "lte"],
+    "bool": ["is_true", "is_false"],
+    "set": ["any_of", "none_of"]
+  }
+}
